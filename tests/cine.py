@@ -3,6 +3,24 @@ import json
 from smoke import ROOT, run_offline
 
 
+def check_reopen(page):
+    # A native close event is queued. Reopen immediately, before it arrives.
+    reopened = page.evaluate("""()=>new Promise(resolve=>{
+        const modal=document.getElementById('modal');
+        modal.addEventListener('close',()=>{
+            resolve([modal.open, !!modal.querySelector('#raNormal')]);
+        },{once:true});
+        document.getElementById('close').click();
+        document.getElementById('contrastOpen').click();
+    })""")
+    assert reopened == [True, True], ('Previous close cleared reopened study', reopened)
+    page.wait_for_selector('#raStudy[data-ready="1"]')
+    assert page.locator('#raPlay').get_attribute('data-playing') == '1'
+    page.click('#close')
+    page.wait_for_function("()=>!document.querySelector('#inside').childElementCount")
+    print('PASS immediately reopened study survives queued close and cleans up on final close')
+
+
 def check_cine(page):
     series = json.loads((ROOT / 'assets/cine/series.json').read_bytes())
     atlas = {v['id']: v for v in series}
@@ -219,7 +237,7 @@ def check_cine(page):
         assert loc('#cineCard').get_attribute('data-structure') == structure
     page.goto((ROOT / 'dist/index.html').as_uri() + '#contrast')
     page.wait_for_selector('#raStudy[data-ready="1"]')
-    click('#close')
+    check_reopen(page)
     page.goto((ROOT / 'dist/index.html').as_uri() + '#contrast-healthy')
     page.wait_for_selector('#raStudy[data-ready="1"]')
     assert loc('#raNormal').get_attribute('aria-pressed') == 'true'

@@ -62,7 +62,10 @@ function dialog(title, html) {
   $('modal').scrollTop = 0;
 }
 $('close').onclick = () => $('modal').close();
-$('modal').onclose = () => $('inside').replaceChildren();
+// The native close event can arrive after another study has already opened.
+$('modal').onclose = () => {
+  if (!$('modal').open) $('inside').replaceChildren();
+};
 const link = (url, text) =>
   '<a target="_blank" rel="noopener noreferrer" href="' + esc(url) + '">' + esc(text) + '</a>';
 function credit(s, fig) {
@@ -138,7 +141,7 @@ function about() {
             '</li>'
         )
         .join('') +
-      '</ul><hr><details><summary>爱膝 · OpenKnee Atlas · MIT · v0.7.1</summary><pre>' +
+      '</ul><hr><details><summary>爱膝 · OpenKnee Atlas · MIT · v0.7.2</summary><pre>' +
       esc(DATA.license) +
       '</pre></details><details><summary>Three.js r160 · MIT</summary><pre>' +
       esc(DATA.threeLicense) +

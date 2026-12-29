@@ -771,7 +771,12 @@ async function contrastCine(compareHealthy = false) {
     i = Math.max(0, Math.min(frames - 1, iNew));
     draw();
   }
-  $('modal').addEventListener('close', () => play(false), { once: true });
+  function stopStudy() {
+    if (box.isConnected && $('modal').open) return;
+    $('modal').removeEventListener('close', stopStudy);
+    play(false);
+  }
+  $('modal').addEventListener('close', stopStudy);
   play(false);
   mode(compareHealthy);
   try {

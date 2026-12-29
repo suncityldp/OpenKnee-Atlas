@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Licenses](NOTICE.md) · [Local import](docs/IMPORT.md) · [Contribute](CONTRIBUTING.md)
 
-**0.7.1** · An offline, bilingual viewer for knee anatomy. Find a structure in the whole left knee, locate it on MRI, then follow it through walking, running, squatting or skiing. You can explore all the examples without personal scans.
+**0.7.2** · An offline, bilingual viewer for knee anatomy. Find a structure in the whole left knee, locate it on MRI, then follow it through walking, running, squatting or skiing. You can explore all the examples without personal scans.
 
 ![Lateral meniscus in the whole knee, with its MRI reference](docs/preview.png)
 
