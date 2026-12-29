@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse
 import hashlib
+import json
 import re
 import subprocess
 import zipfile
@@ -70,7 +71,25 @@ def source_list():
     return sorted(paths)
 
 
+def check_coverage():
+    records = json.loads(read('assets/cine/pairs.json'))
+    counts = [sum(len(s['direct']) for s in records if s['sampling'] == kind)
+              for kind in ('serial', 'selected')]
+    counts.append(sum(len(s['related']) for s in records))
+    tracks, steps = len(records), sum(len(s['frames']) for s in records)
+    report = read('docs/PAIRS.md')
+    totals = re.findall(r'^\| (?:同类连续切片|同类同次选层|相关病例) \| (\d+) \|', report, re.M)
+    require(list(map(int, totals)) == counts and f'{tracks} 组，{steps} 对图像' in report,
+            f'Update paired MRI report: {tracks} tracks, {steps} pairs, coverage {counts}')
+    for path, pattern in [('README.md', r'(\d+) 组真实病例图像和 (\d+) 对层面.*?(\d+) 项有连续切片，(\d+) 项有同次检查选层，(\d+) 项仅有相关病例'),
+                          ('README.en.md', r'(\d+) curated sets with (\d+) paired views.*?(\d+) of the \d+ articles have serial panels, (\d+) have same-exam selections.*?and (\d+) offer')]:
+        match = re.search(pattern, read(path))
+        require(match and list(map(int, match.groups())) == [tracks, steps, *counts],
+                f'Update coverage in {path}')
+
+
 def check_build():
+    check_coverage()
     result = OUT.read_bytes()
     require(result == html(), 'Stale or modified bundle. Run tools/build.py first.')
     require(b"connect-src 'none'" in result and b"script-src 'sha256-" in result, 'CSP missing')

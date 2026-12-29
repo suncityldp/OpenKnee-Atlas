@@ -138,7 +138,7 @@ function about() {
             '</li>'
         )
         .join('') +
-      '</ul><hr><details><summary>爱膝 · OpenKnee Atlas · MIT · v0.7.0</summary><pre>' +
+      '</ul><hr><details><summary>爱膝 · OpenKnee Atlas · MIT · v0.7.1</summary><pre>' +
       esc(DATA.license) +
       '</pre></details><details><summary>Three.js r160 · MIT</summary><pre>' +
       esc(DATA.threeLicense) +

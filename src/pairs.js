@@ -198,7 +198,7 @@ function bindPairs(e, enter) {
     $('pairOther').hidden = !extra;
     if (extra) {
       const alt = s===main ? extra : main;
-      $('pairOther').textContent = tr('换看 ','Switch to ') + planeName(alt.plane) + ' · ' + sampleName(alt);
+      $('pairOther').textContent = (alt.different ? tr('相关病例 · ','Related · ') : tr('换看 ','Switch to ')) + planeName(alt.plane) + ' · ' + sampleName(alt);
       $('pairOther').onclick = () => start(alt);
     }
     local = slot;
@@ -215,7 +215,7 @@ function bindPairs(e, enter) {
     $('pairReverse').hidden = !local;
     $('pairCards').hidden = $('pairDeck').hidden = true;
     $('pairFoot').hidden = false;
-    $('pairTitle').textContent = (!local && s.related.includes(e.id) ? tr('相关病例 · ','Related case · ') : '') + t(s.title);
+    $('pairTitle').textContent = (!local && (s.different || s.related.includes(e.id)) ? tr('相关病例 · ','Related case · ') : '') + t(s.title);
     panel.dataset.sampling = local ? 'local' : s.sampling;
     $('pairPlane').textContent = (local ? '' : sampleName(s) + ' · ') + planeName(s.plane) + ' · ' + s.frames.length + tr(' 组',' pairs');
     $('pairWarning').textContent = (s.sampling==='selected' ? tr('同一次检查，未确认层层相邻。','Same examination. Adjacency unconfirmed. ') : '') + t(s.note);

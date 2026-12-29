@@ -85,6 +85,7 @@ def check_pairs(page):
         click('#pairOther')
         page.wait_for_selector('#paired[data-ready="1"][data-track='+s['id']+']')
         click('#pairHome')
+        assert ('相关病例' in loc('#pairTitle').inner_text()) == bool(s.get('different'))
         tested.add(s['id'])
         for j, f in enumerate(s['frames']):
             if j:
@@ -112,7 +113,7 @@ def check_pairs(page):
             assert a['x']+a['width'] < b['x'] and abs(a['y']-b['y']) < 3
     click('#clearQuery')
     click('[data-injury=effusion]')
-    click('[data-injury=hoffa]')
+    click('[data-injury=plica]')
     assert loc('#example').is_visible() and not loc('#paired').is_visible()
     page.goto((ROOT / 'tests/importer.html').as_uri())
     page.wait_for_selector('body[data-result="pass"]')

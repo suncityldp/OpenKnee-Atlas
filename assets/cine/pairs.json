@@ -4183,7 +4183,6 @@
     "id": "infraganglion",
     "direct": [],
     "related": [
-      "hoffa",
       "ganglion"
     ],
     "title": [
@@ -5097,9 +5096,7 @@
   {
     "id": "arthritis",
     "direct": [],
-    "related": [
-      "synovitis"
-    ],
+    "related": [],
     "title": [
       "类风湿关节炎 · 髌周增强影像",
       "Rheumatoid arthritis · postcontrast views"
@@ -5292,6 +5289,281 @@
         }
       }
     ],
-    "sampling": "serial"
+    "sampling": "serial",
+    "extra": [
+      "synovitis"
+    ],
+    "different": true
+  },
+  {
+    "id": "fatpad",
+    "direct": [
+      "hoffa"
+    ],
+    "related": [],
+    "sampling": "serial",
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "mirrored": false,
+    "title": [
+      "髌下脂肪垫水肿 · 合并皱襞扭伤",
+      "Hoffa fat pad edema with a plica sprain"
+    ],
+    "note": [
+      "文献为两张连续斜矢状位，参考为常规矢状位。原图白箭头指皱襞，橙色指针提示周围脂肪垫。",
+      "Serial oblique sagittal panels vs standard sagittal views. White arrows identify the plica. The orange pointer highlights the surrounding pad."
+    ],
+    "figure": "Fig. 5 a–b · PD FS",
+    "frames": [
+      {
+        "label": "a",
+        "ref": 10,
+        "caseAt": [
+          27,
+          51
+        ],
+        "normalAt": [
+          25,
+          50
+        ],
+        "caseNote": [
+          "沿髌骨下方找三角形脂肪区，两支箭头间的亮带周围还有模糊亮影。",
+          "Below the patella, look for hazy signal around the bright stripe between the two arrows."
+        ],
+        "normalNote": [
+          "髌下三角区以较暗的组织为主，未见同样的大片模糊亮影。",
+          "The infrapatellar triangle is mostly dark without the same broad haze."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              18,
+              39,
+              12,
+              39
+            ],
+            [
+              59,
+              66,
+              41,
+              56
+            ],
+            [
+              7,
+              25,
+              5,
+              26
+            ]
+          ]
+        }
+      },
+      {
+        "label": "b",
+        "ref": 11,
+        "caseAt": [
+          26,
+          55
+        ],
+        "normalAt": [
+          26,
+          52
+        ],
+        "caseNote": [
+          "亮带走向胫骨前缘，周围纹理变得不均匀。注意与关节间隙分开。",
+          "The bright stripe approaches the front of the tibia. Surrounding mottling lies apart from the joint line."
+        ],
+        "normalNote": [
+          "靠近胫骨前缘可见细线，周围脂肪垫信号较均匀。",
+          "Fine lines near the anterior tibial edge are surrounded by more even signal."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              15,
+              39,
+              12,
+              40
+            ],
+            [
+              56,
+              62,
+              40,
+              56
+            ],
+            [
+              6,
+              25,
+              4,
+              26
+            ]
+          ]
+        }
+      }
+    ],
+    "source": {
+      "author": "Singh et al.",
+      "url": "https://doi.org/10.4102/sajr.v25i1.1973",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "lining",
+    "direct": [
+      "synovitis"
+    ],
+    "related": [],
+    "sampling": "selected",
+    "plane": "axial",
+    "reference": "normal-ax",
+    "mirrored": false,
+    "title": [
+      "髌周滑膜炎 · 增强 MRI",
+      "Peripatellar synovitis on contrast MRI"
+    ],
+    "note": [
+      "从髌骨上极、中部看到下极。原文长箭头指增强的增厚滑膜。健康参考未增强，比较组织形态，不能直接比较亮度。",
+      "Upper pole, midpoint and lower pole of the patella. Long arrows mark thickened enhancing synovium. Compare shape only with the noncontrast reference."
+    ],
+    "figure": "Fig. 1b · 1–3 · T1 FS CE",
+    "frames": [
+      {
+        "label": "1",
+        "ref": 18,
+        "caseAt": [
+          18,
+          29
+        ],
+        "normalAt": [
+          35,
+          23
+        ],
+        "caseNote": [
+          "髌骨上极附近，左侧箭头下方有一条弯曲增厚的亮边。",
+          "Near the upper pole a curved thick rim lies under the left arrow."
+        ],
+        "normalNote": [
+          "髌骨上方边缘较薄，沿轮廓寻找对应的转折处。",
+          "Follow the thinner margin to the corresponding bend at the upper pole."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              26,
+              41,
+              20,
+              46
+            ],
+            [
+              71,
+              40,
+              80,
+              44
+            ],
+            [
+              47,
+              28,
+              50,
+              23
+            ]
+          ]
+        }
+      },
+      {
+        "label": "2",
+        "ref": 14,
+        "caseAt": [
+          68,
+          27
+        ],
+        "normalAt": [
+          66,
+          25
+        ],
+        "caseNote": [
+          "到髌骨中部，右侧箭头附近的滑膜呈不规则增厚。",
+          "At mid-patella look by the right arrow for irregularly thickened synovium."
+        ],
+        "normalNote": [
+          "相应边缘较平滑，亮线也可来自正常关节面。",
+          "The corresponding contour is smoother. A normal articular surface can also look bright."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              20,
+              44,
+              17,
+              54
+            ],
+            [
+              78,
+              43,
+              83,
+              50
+            ],
+            [
+              46,
+              30,
+              50,
+              26
+            ]
+          ]
+        }
+      },
+      {
+        "label": "3",
+        "ref": 10,
+        "caseAt": [
+          21,
+          29
+        ],
+        "normalAt": [
+          29,
+          32
+        ],
+        "caseNote": [
+          "到髌骨下极，左侧前方仍可见沿关节边缘延伸的强化带。",
+          "Near the lower pole an enhancing band continues along the front left joint margin."
+        ],
+        "normalNote": [
+          "参考层的髌骨轮廓较小，边缘未见同样宽的组织带。",
+          "The patellar profile is smaller here without a similarly broad marginal band."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              17,
+              49,
+              17,
+              53
+            ],
+            [
+              83,
+              50,
+              83,
+              48
+            ],
+            [
+              45,
+              28,
+              50,
+              34
+            ]
+          ]
+        }
+      }
+    ],
+    "source": {
+      "author": "Treutlein et al.",
+      "url": "https://doi.org/10.1186/s12891-020-3122-y",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
   }
 ]
