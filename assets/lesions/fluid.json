@@ -1,0 +1,482 @@
+[
+  {
+    "id": "effusion",
+    "part": "patella",
+    "title": [
+      "关节积液",
+      "Joint effusion"
+    ],
+    "plane": "sagittal",
+    "file": "fluid-effusion.webp",
+    "box": [
+      800,
+      1,
+      251,
+      318
+    ],
+    "marks": [
+      [
+        32.3,
+        25.8,
+        "髌上囊积液",
+        "Suprapatellar fluid"
+      ],
+      [
+        21.5,
+        42.8,
+        "髌骨",
+        "Patella"
+      ],
+      [
+        51.0,
+        44.0,
+        "股骨",
+        "Femur"
+      ]
+    ],
+    "text": [
+      "从侧面看，髌骨上端和股骨之间的髌上囊被亮白的液体撑开。红线是作者在这张示例图上的测量，不能用来给其他人的积液分级。",
+      "Above the kneecap, bright fluid expands the joint recess in front of the femur. The red line measures this example only. It cannot grade another knee."
+    ],
+    "source": {
+      "author": "Jiebin Huang et al. (2026)",
+      "title": "Joint effusion after anterior cruciate ligament reconstruction: Associations with higher postoperative physical activity, patella alta and increased quadriceps tension",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12966962/#jeo270678-fig-0001",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 1 (Grade 3)"
+    }
+  },
+  {
+    "id": "baker",
+    "part": "femur",
+    "title": [
+      "腘窝囊肿（Baker 囊肿）",
+      "Baker’s cyst"
+    ],
+    "plane": "axial",
+    "file": "fluid-baker.jpg",
+    "box": [
+      0,
+      0,
+      290,
+      286
+    ],
+    "marks": [
+      [
+        57.9,
+        20.3,
+        "分隔状囊肿",
+        "Septated cyst"
+      ],
+      [
+        47.2,
+        59.8,
+        "股骨",
+        "Femur"
+      ],
+      [
+        44.8,
+        83.6,
+        "髌骨",
+        "Patella"
+      ]
+    ],
+    "text": [
+      "这张横切图的下方是膝盖正面。看股骨后方两枚白色箭头之间，灰色囊腔内有细暗隔。仅凭这一层无法判断囊肿是否破裂。",
+      "The kneecap at the bottom marks the front. Behind the femur, the arrowheads bracket a gray fluid pocket with a thin dark partition. This slice alone cannot establish rupture."
+    ],
+    "source": {
+      "author": "Kevin C. McGill et al. (2022)",
+      "title": "Ultrasound-guided bursal injections",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10027639/#Fig6",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 6A"
+    }
+  },
+  {
+    "id": "synovitis",
+    "part": "patella",
+    "title": [
+      "髌周滑膜炎",
+      "Peripatellar synovitis"
+    ],
+    "plane": "axial",
+    "file": "fluid-synovitis.jpg",
+    "box": [
+      1,
+      26,
+      193,
+      234
+    ],
+    "marks": [
+      [
+        19.2,
+        37.2,
+        "增厚的滑膜",
+        "Thickened synovium"
+      ],
+      [
+        42.0,
+        25.6,
+        "髌骨",
+        "Patella"
+      ],
+      [
+        50.8,
+        48.3,
+        "股骨",
+        "Femur"
+      ]
+    ],
+    "text": [
+      "髌骨两侧沿关节内壁走行的红色轮廓是研究者在增强 MRI 上标出的滑膜。红色来自人工标注，不能按颜色深浅判断炎症轻重。",
+      "The red overlay follows the joint lining on both sides of the kneecap. The authors outlined the synovium on a contrast-enhanced MRI. Color intensity does not measure inflammation."
+    ],
+    "source": {
+      "author": "Christoph Treutlein et al. (2020)",
+      "title": "Comprehensive assessment of knee joint synovitis at 7 T MRI using contrast-enhanced and non-enhanced sequences",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7035667/#Fig2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 2a (CE T1 FS)"
+    }
+  },
+  {
+    "id": "prepatellar",
+    "part": "patella",
+    "title": [
+      "髌前滑囊炎伴脓肿",
+      "Prepatellar bursitis with abscess"
+    ],
+    "plane": "sagittal",
+    "file": "fluid-prepatellar.jpg",
+    "box": [
+      250,
+      0,
+      315,
+      329
+    ],
+    "marks": [
+      [
+        11.4,
+        39.8,
+        "髌前滑囊炎",
+        "Inflamed bursa"
+      ],
+      [
+        21.9,
+        53.2,
+        "髌骨",
+        "Patella"
+      ],
+      [
+        17.5,
+        70.2,
+        "本例伴脓肿",
+        "Abscess in this case"
+      ]
+    ],
+    "text": [
+      "膝盖前方在左。蓝箭头指向髌骨和皮肤之间肿胀的滑囊，红箭头标出了这例感染伴发的脓肿。普通滑囊积液本身不能证明感染。",
+      "The front of the knee is on the left. The blue arrow points to the swollen bursa under the skin. The red arrow identifies an abscess in this infected case. Bursal fluid alone does not prove infection."
+    ],
+    "source": {
+      "author": "Sachin M. Patil et al. (2021)",
+      "title": "Prepatellar Bursitis with Abscess due to Corynebacterium ulcerans",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8331316/#fig3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 3b"
+    }
+  },
+  {
+    "id": "hoffa",
+    "part": "fat",
+    "title": [
+      "髌下脂肪垫水肿",
+      "Hoffa fat pad edema"
+    ],
+    "plane": "axial",
+    "file": "fluid-hoffa.jpg",
+    "box": [
+      0,
+      0,
+      307,
+      293
+    ],
+    "marks": [
+      [
+        61.2,
+        13.7,
+        "脂肪垫水肿",
+        "Fat pad edema"
+      ],
+      [
+        45.3,
+        15.7,
+        "邻近脂肪垫",
+        "Adjacent fat pad"
+      ],
+      [
+        42.7,
+        38.9,
+        "股骨",
+        "Femur"
+      ]
+    ],
+    "text": [
+      "看白箭头右边。髌下脂肪垫的上外侧比旁边的脂肪更亮，原文将其描述为水肿。单独这处亮斑不能证实夹挤，也不能确定疼痛来源。",
+      "Just to the right of the arrow, the upper outer part of the fat pad is brighter than the adjacent fat. This edema alone cannot prove impingement or identify a source of pain."
+    ],
+    "source": {
+      "author": "F. Draghi et al. (2016)",
+      "title": "Hoffa’s fat pad abnormalities, knee pain and magnetic resonance imaging in daily practice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877349/#Fig7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 7"
+    }
+  },
+  {
+    "id": "plica",
+    "part": "patella",
+    "title": [
+      "髌下滑膜皱襞增厚",
+      "Thickened infrapatellar plica"
+    ],
+    "plane": "sagittal",
+    "file": "fluid-plica.jpg",
+    "box": [
+      260,
+      0,
+      260,
+      287
+    ],
+    "marks": [
+      [
+        36.2,
+        53.7,
+        "增厚的皱襞",
+        "Thickened plica"
+      ],
+      [
+        50.8,
+        36.2,
+        "股骨",
+        "Femur"
+      ],
+      [
+        60.8,
+        78.0,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "沿两支白箭头寻找股骨前下方的暗带，那是增厚的滑膜皱襞。周围脂肪垫也变亮。皱襞本身是常见结构，图上的增厚是否引起症状还需要结合查体。",
+      "The two white arrows point to a dark fold below the front of the femur. Surrounding fat pad edema appears bright. A fold can occur normally. Examination helps determine if thickening matters."
+    ],
+    "source": {
+      "author": "F. Draghi et al. (2016)",
+      "title": "Hoffa’s fat pad abnormalities, knee pain and magnetic resonance imaging in daily practice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877349/#Fig3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 3b"
+    }
+  },
+  {
+    "id": "meniscalcyst",
+    "part": "ml",
+    "title": [
+      "外侧半月板旁囊肿",
+      "Lateral parameniscal cyst"
+    ],
+    "plane": "sagittal",
+    "file": "fluid-meniscalcyst.jpg",
+    "box": [
+      0,
+      0,
+      307,
+      327
+    ],
+    "marks": [
+      [
+        37.8,
+        71.3,
+        "半月板旁囊肿",
+        "Parameniscal cyst"
+      ],
+      [
+        46.6,
+        67.9,
+        "外侧半月板前角",
+        "Anterior horn"
+      ],
+      [
+        56.0,
+        78.6,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "胫骨上方的暗色小三角是外侧半月板前角。白箭头指向紧贴它的亮白小囊，向前伸进脂肪垫。不能据此确定半月板是否撕裂或裂口形状。",
+      "The dark triangle above the tibia is the front of the lateral meniscus. The arrow points to a bright adjacent cyst extending into the fat pad. This view cannot establish a meniscal tear or its pattern."
+    ],
+    "source": {
+      "author": "F. Draghi et al. (2016)",
+      "title": "Hoffa’s fat pad abnormalities, knee pain and magnetic resonance imaging in daily practice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877349/#Fig16",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 16"
+    }
+  },
+  {
+    "id": "ganglion",
+    "part": "pcl",
+    "title": [
+      "后交叉韧带旁囊肿",
+      "Ganglion cyst beside the PCL"
+    ],
+    "plane": "sagittal",
+    "file": "fluid-ganglion.jpg",
+    "box": [
+      338,
+      0,
+      339,
+      368
+    ],
+    "marks": [
+      [
+        57.8,
+        49.2,
+        "分隔状囊肿",
+        "Septated ganglion"
+      ],
+      [
+        60.2,
+        55.7,
+        "后交叉韧带",
+        "Posterior cruciate ligament"
+      ],
+      [
+        40.4,
+        73.1,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "白色三角箭头指向后交叉韧带旁的小亮团，囊内可见细暗隔。旁边较暗的弧形带是韧带。囊肿贴近韧带不能说明韧带已撕裂。",
+      "The white arrowhead points to a bright, partitioned cyst beside the curved dark posterior cruciate ligament. A cyst next to the ligament does not establish a tear."
+    ],
+    "source": {
+      "author": "Jun Tsukamoto et al. (2025)",
+      "title": "Imaging findings of intra-articular tumor/tumor-like lesions based on pathologic correlation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13144220/#Fig16",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 16b"
+    }
+  },
+  {
+    "id": "chondromatosis",
+    "part": "patella",
+    "title": [
+      "滑膜软骨瘤病伴游离体",
+      "Synovial chondromatosis with loose bodies"
+    ],
+    "plane": "sagittal",
+    "file": "fluid-chondromatosis.jpg",
+    "box": [
+      0,
+      0,
+      307,
+      460
+    ],
+    "marks": [
+      [
+        47.2,
+        75.0,
+        "液体中的游离体",
+        "Loose body in fluid"
+      ],
+      [
+        30.3,
+        26.5,
+        "髌上囊积液",
+        "Suprapatellar fluid"
+      ],
+      [
+        59.3,
+        49.6,
+        "股骨",
+        "Femur"
+      ]
+    ],
+    "text": [
+      "看下方白色箭头，亮白积液衬出一枚暗色小体。上方髌上囊也被液体撑开。这是原文确诊病例的一层，单看暗点不能确定成分或病因。",
+      "At the lower arrow, bright fluid outlines a small dark loose body. Fluid also distends the recess above the kneecap. The diagnosis comes from the source paper. A dark spot alone cannot establish composition or cause."
+    ],
+    "source": {
+      "author": "F. Draghi et al. (2016)",
+      "title": "Hoffa’s fat pad abnormalities, knee pain and magnetic resonance imaging in daily practice",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877349/#Fig18",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 18"
+    }
+  },
+  {
+    "id": "cyclops",
+    "part": "tibia",
+    "title": [
+      "前交叉韧带术后结节",
+      "Cyclops lesion after ACL surgery"
+    ],
+    "plane": "sagittal",
+    "file": "fluid-cyclops.jpg",
+    "box": [
+      339,
+      0,
+      338,
+      426
+    ],
+    "marks": [
+      [
+        38.2,
+        53.8,
+        "术后结节",
+        "Cyclops nodule"
+      ],
+      [
+        43.5,
+        29.6,
+        "股骨",
+        "Femur"
+      ],
+      [
+        40.5,
+        66.7,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "这是前交叉韧带手术后的膝关节。白色三角箭头指向股骨髁间窝前方、靠近胫骨上端的灰色结节。仅看结节无法判断伸膝是否受限。",
+      "After ACL surgery, a gray nodule sits at the front of the notch between the femoral condyles, just above the tibia. The white arrowhead marks it. A still image cannot show whether it blocks knee extension."
+    ],
+    "source": {
+      "author": "Jun Tsukamoto et al. (2025)",
+      "title": "Imaging findings of intra-articular tumor/tumor-like lesions based on pathologic correlation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13144220/#Fig17",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 17b"
+    }
+  }
+]

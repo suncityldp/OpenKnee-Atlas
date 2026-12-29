@@ -1,0 +1,777 @@
+{
+  "sources": {
+    "acl": [
+      "Anterior Cruciate Ligament (ACL) Injuries - OrthoInfo - AAOS",
+      "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/"
+    ],
+    "pcl": [
+      "Posterior Cruciate Ligament Injuries - OrthoInfo - AAOS",
+      "https://orthoinfo.aaos.org/en/diseases--conditions/posterior-cruciate-ligament-injuries/"
+    ],
+    "collateral": [
+      "Collateral Ligament Injuries - OrthoInfo - AAOS",
+      "https://orthoinfo.aaos.org/en/diseases--conditions/collateral-ligament-injuries/"
+    ],
+    "pfps": [
+      "Patellofemoral Pain Syndrome - OrthoInfo - AAOS",
+      "https://orthoinfo.aaos.org/en/diseases--conditions/patellofemoral-pain-syndrome/"
+    ],
+    "oa": [
+      "Arthritis of the Knee - OrthoInfo - AAOS",
+      "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-knee/"
+    ],
+    "ocd": [
+      "Osteochondritis Dissecans - OrthoInfo - AAOS",
+      "https://orthoinfo.aaos.org/en/diseases--conditions/osteochondritis-dissecans/"
+    ],
+    "fracture": [
+      "Fractures of the Proximal Tibia (Shinbone) - OrthoInfo - AAOS",
+      "https://orthoinfo.aaos.org/en/diseases--conditions/fractures-of-the-proximal-tibia-shinbone/"
+    ],
+    "baker": [
+      "Baker's Cyst (Popliteal Cyst) - OrthoInfo - AAOS",
+      "https://orthoinfo.aaos.org/en/diseases--conditions/bakers-cyst-popliteal-cyst/"
+    ],
+    "bruise": [
+      "Bone Bruise (Bone Contusion): What It Is & Recovery Time",
+      "https://my.clevelandclinic.org/health/diseases/bone-bruise-bone-contusion"
+    ],
+    "marrow": [
+      "Bone Marrow Edema: Diagnosis & Treatment",
+      "https://my.clevelandclinic.org/health/diseases/24622-bone-marrow-edema"
+    ],
+    "synovitis": [
+      "Synovitis (Synovial Inflammation): Symptoms & Causes",
+      "https://my.clevelandclinic.org/health/diseases/synovitis"
+    ],
+    "effusion": [
+      "Joint Effusion (Swollen Joint): Symptoms, Causes, and Treatment",
+      "https://my.clevelandclinic.org/health/diseases/21908-joint-effusion"
+    ],
+    "urgent": [
+      "Knee pain - NHS",
+      "https://www.nhs.uk/symptoms/knee-pain/"
+    ],
+    "meniscus": [
+      "Mayo Clinic · Torn meniscus",
+      "https://www.mayoclinic.org/diseases-conditions/torn-meniscus/symptoms-causes/syc-20354818"
+    ],
+    "root": [
+      "Posterior meniscal root injuries",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5016902/"
+    ],
+    "tears": [
+      "Reporting knee meniscal tears",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877346/"
+    ],
+    "patellar": [
+      "Cleveland Clinic · Patellar instability",
+      "https://my.clevelandclinic.org/health/diseases/21571-patellar-instability"
+    ],
+    "dislocation": [
+      "NHS · Dislocated kneecap",
+      "https://www.nhs.uk/conditions/dislocated-kneecap/"
+    ],
+    "prepatellar": [
+      "Cleveland Clinic · Prepatellar bursitis",
+      "https://my.clevelandclinic.org/health/diseases/22189-prepatellar-bursitis"
+    ],
+    "cartilage": [
+      "Stanford Health Care · Cartilage injuries",
+      "https://stanfordhealthcare.org/medical-conditions/bones-joints-and-muscles/cartilage-injuries.html"
+    ],
+    "sifk": [
+      "Subchondral insufficiency fracture of the knee",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9068663/"
+    ],
+    "hoffa": [
+      "NHS Dorset · Hoffa’s fat pad",
+      "https://mskdorset.nhs.uk/knee-pain/knee-pain-hoffas-fat-pad-syndrome/"
+    ],
+    "fat": [
+      "Hoffa’s fat pad on MRI",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877349/"
+    ],
+    "ganglion": [
+      "Intra-articular ganglion cysts",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470538/"
+    ],
+    "meniscyst": [
+      "Meniscal cysts · systematic review",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8455512/"
+    ],
+    "chondro": [
+      "Cleveland Clinic · Synovial chondromatosis",
+      "https://my.clevelandclinic.org/health/diseases/synovial-chondromatosis"
+    ],
+    "plica": [
+      "Cleveland Clinic · Plica syndrome",
+      "https://my.clevelandclinic.org/health/diseases/21705-plica-syndrome"
+    ],
+    "cyclops": [
+      "Cyclops lesion after ACL reconstruction",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2963754/"
+    ],
+    "bursae": [
+      "Bursae around the knee",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3354353/"
+    ],
+    "mri": [
+      "ESSR · MRI of the knee",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399221/"
+    ],
+    "knee": [
+      "Magnetic resonance imaging of the knee",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7571514/"
+    ],
+    "segond": [
+      "Avulsion injuries · imaging review",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688780/"
+    ],
+    "bruiseMRI": [
+      "Traumatic bone bruises in the athlete’s knee",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3445054/"
+    ]
+  },
+  "profiles": [
+    {
+      "id": "acl",
+      "keys": [
+        "acl",
+        "aclpartial"
+      ],
+      "related": [
+        "acl"
+      ],
+      "group": "韧带",
+      "terms": "ACL 前叉 前十字韧带 扭伤 水肿 肿胀 断裂 打软腿",
+      "symptoms": [
+        "急停变向或落地扭伤时可能听到一声响。接着膝盖肿起来，转身时感觉撑不住。",
+        "After a pivot or landing, there may be a pop, swelling and a feeling that the knee gives way when turning."
+      ],
+      "caution": [
+        "先找膝中央的斜带。信号变亮可能伴有水肿。能看见部分连续纤维，也不能说明整条韧带张力正常。",
+        "Find the oblique band in the centre. Increased signal can reflect swelling. Visible fibres alone do not establish normal tension."
+      ],
+      "links": [
+        "acl",
+        "mri"
+      ]
+    },
+    {
+      "id": "pcl",
+      "keys": [
+        "pcltear",
+        "pclavulsion"
+      ],
+      "related": [
+        "pcl"
+      ],
+      "group": "韧带",
+      "terms": "PCL 后叉 后十字韧带 膝后痛 后方",
+      "symptoms": [
+        "屈膝时小腿前方受到撞击后，可能肿胀、发僵，走路一瘸一拐或觉得膝盖不稳。",
+        "A blow to the shin with the knee bent can be followed by swelling, stiffness, a limp or instability."
+      ],
+      "caution": [
+        "沿膝后方的弧形暗带一直追到胫骨。损伤可能出现在韧带中段，也可能在骨附着点。",
+        "Trace the posterior curved band to the tibia. Inspect the ligament and the bone attachment separately."
+      ],
+      "links": [
+        "pcl",
+        "mri"
+      ]
+    },
+    {
+      "id": "mcl",
+      "keys": [
+        "mcltear",
+        "mcldeep"
+      ],
+      "related": [
+        "mcl"
+      ],
+      "group": "韧带",
+      "terms": "MCL 内侧痛 内侧疼 内侧副韧带 扭伤 拉伤 外翻",
+      "symptoms": [
+        "膝盖内侧受压痛，局部可能肿起来。膝外侧受到撞击后尤其要留意内侧不稳感。",
+        "Tenderness and swelling on the inner side may follow a blow from the outside. The knee can feel unstable."
+      ],
+      "caution": [
+        "内侧副韧带有深浅不同的层次。周围一圈亮信号和纤维真正中断的含义不同。",
+        "The medial ligament has superficial and deep layers. Fluid around a band differs from a break in its fibres."
+      ],
+      "links": [
+        "collateral",
+        "mri"
+      ]
+    },
+    {
+      "id": "lcl",
+      "keys": [
+        "lcltear"
+      ],
+      "related": [
+        "lcl",
+        "fibula"
+      ],
+      "group": "韧带",
+      "terms": "LCL FCL 外侧痛 外侧疼 内翻 腓骨头",
+      "symptoms": [
+        "膝外侧疼痛、局部肿胀或打软腿，有时发生在膝盖内侧受到撞击后。",
+        "Pain and swelling on the outside of the knee, sometimes with giving way, may follow a blow from the inside."
+      ],
+      "caution": [
+        "先找小腿外侧的腓骨头，再向上找细暗带。还要结合其他切面观察外后方的邻近结构。",
+        "Start at the fibular head and follow the thin dark band upward. Other planes help assess nearby posterolateral structures."
+      ],
+      "links": [
+        "collateral",
+        "mri"
+      ]
+    },
+    {
+      "id": "mm",
+      "keys": [
+        "mmhorizontal",
+        "mmradial",
+        "mmbucket",
+        "mmramp"
+      ],
+      "related": [
+        "mm"
+      ],
+      "group": "半月板",
+      "terms": "内侧痛 内侧疼 卡住 卡锁 交锁 弹响 Ramp 旋转",
+      "symptoms": [
+        "内侧关节缝疼，蹲下或扭转时更明显。肿胀可能隔一段时间才出现，有时伸不直或卡住。",
+        "The inner joint line can hurt during twisting or squatting. Swelling can be delayed. Some tears catch or block extension."
+      ],
+      "caution": [
+        "先辨认夹在两骨间的暗三角。看亮线是否到达表面、有没有移位的碎片。撕裂形状需要连续切片确认。",
+        "Locate the dark wedge. Check whether a line reaches a surface and whether tissue has moved. Tear shape requires multiple slices."
+      ],
+      "links": [
+        "meniscus",
+        "tears"
+      ]
+    },
+    {
+      "id": "ml",
+      "keys": [
+        "ml",
+        "mlposterior",
+        "mlhorizontal"
+      ],
+      "related": [
+        "ml"
+      ],
+      "group": "半月板",
+      "terms": "外侧痛 外侧疼 卡住 卡锁 关节缝 斑点状高信号 半月板损伤 后角 退变 半月板后角见斑点状高信号",
+      "symptoms": [
+        "外侧关节缝可能在转身、蹲起时疼痛，伴肿胀或卡顿。有些影像变化没有明显症状。",
+        "Twisting or rising from a squat may cause outer joint-line pain, catching or swelling. Imaging changes may also be silent."
+      ],
+      "caution": [
+        "小亮点如果只在半月板内部，不能直接判定为撕裂。还要看它是否到达关节面，以及半月板外形有无改变。",
+        "An isolated bright dot inside the meniscus does not prove a tear. Surface contact and altered shape matter."
+      ],
+      "links": [
+        "meniscus",
+        "tears"
+      ]
+    },
+    {
+      "id": "roots",
+      "keys": [
+        "mmroot",
+        "mlroot"
+      ],
+      "related": [
+        "mm",
+        "ml"
+      ],
+      "group": "半月板",
+      "terms": "后根 膝后痛 膝窝痛 挤出 外突 root",
+      "symptoms": [
+        "膝后方或关节缝附近疼，蹲起时有时会突然响一下。没有响声也可能有后根损伤。",
+        "Pain may be felt posteriorly or at the joint line. A pop during a squat can occur, but is not required."
+      ],
+      "caution": [
+        "后根把半月板固定在胫骨上。要追踪到固定点，并在多个方向核对，不能只看最外侧的三角形。",
+        "The root anchors the meniscus to the tibia. Follow it to its attachment in multiple planes, beyond the outer wedge."
+      ],
+      "links": [
+        "root",
+        "tears"
+      ]
+    },
+    {
+      "id": "bruise",
+      "keys": [
+        "bruise"
+      ],
+      "related": [
+        "marrow",
+        "femur",
+        "tibia"
+      ],
+      "group": "骨与软骨",
+      "terms": "骨挫伤 骨撞伤 骨水肿 骨髓水肿 骨挫裂 负重痛",
+      "symptoms": [
+        "扭伤或撞击后，痛感像在骨头深处，负重可能更疼，也可能伴肿胀。",
+        "After a twist or impact there may be a deep ache, tenderness, pain with loading or swelling."
+      ],
+      "caution": [
+        "骨挫伤发生在骨内。要结合外伤经过和多种序列看骨髓信号、关节面与骨折线。",
+        "A bone bruise is within bone. Trauma history and multiple sequences help assess marrow signal, the joint surface and fracture lines."
+      ],
+      "links": [
+        "bruise",
+        "bruiseMRI"
+      ]
+    },
+    {
+      "id": "marrow",
+      "keys": [
+        "marrow"
+      ],
+      "related": [
+        "marrow",
+        "femur"
+      ],
+      "group": "骨与软骨",
+      "terms": "骨水肿 骨内信号异常 骨髓水肿 软骨下 高信号",
+      "symptoms": [
+        "有的人负重时深部疼痛，也有人因其他原因做 MRI 才偶然发现。",
+        "There may be a deep ache on loading, or the finding may be incidental."
+      ],
+      "caution": [
+        "“骨髓水肿样信号”是影像描述。外伤、过度负荷和关节疾病等均可出现，不能全部称为骨挫伤。",
+        "Marrow edema-like signal describes an appearance. Trauma, repetitive stress and joint disease are possible causes."
+      ],
+      "links": [
+        "marrow",
+        "mri"
+      ]
+    },
+    {
+      "id": "fracture",
+      "keys": [
+        "fracture"
+      ],
+      "related": [
+        "tibia",
+        "acl"
+      ],
+      "group": "骨与软骨",
+      "terms": "胫骨平台 骨折 外侧痛 撕脱",
+      "symptoms": [
+        "扭转受伤后膝关节可能疼痛、肿胀，站立负重时更明显。症状也可能来自同时受伤的韧带。",
+        "A twisting injury may cause swelling and pain on standing. A concurrent ligament injury may also contribute."
+      ],
+      "caution": [
+        "这是胫骨边缘的一种特定撕脱骨折。即使骨片很小，也要结合完整影像评估其他结构。",
+        "This is a specific rim avulsion. Even a small fragment calls for assessment of associated injuries."
+      ],
+      "links": [
+        "fracture",
+        "segond"
+      ]
+    },
+    {
+      "id": "sifk",
+      "keys": [
+        "sifk"
+      ],
+      "related": [
+        "femur",
+        "cartMed",
+        "marrow"
+      ],
+      "group": "骨与软骨",
+      "terms": "膝内侧痛 负重痛 夜间痛 SIFK 不全骨折 隐匿性骨折",
+      "symptoms": [
+        "没有明显撞击也可突然出现膝内侧痛。走路负重时加重，有时休息或夜间也痛。",
+        "Pain can start abruptly without a major impact. It may worsen on loading and persist at rest or at night."
+      ],
+      "caution": [
+        "留意软骨下面的细暗线。早期普通 X 线片可能不明显，新发剧烈负重痛值得尽快就医。",
+        "Look just beneath the cartilage for a low-signal line. Early radiographs can be unrevealing. Seek prompt assessment for new severe weight-bearing pain."
+      ],
+      "links": [
+        "sifk"
+      ]
+    },
+    {
+      "id": "cart",
+      "keys": [
+        "cartilage",
+        "osteochondral"
+      ],
+      "related": [
+        "cartFemur",
+        "femur",
+        "cartMed",
+        "cartLat"
+      ],
+      "group": "骨与软骨",
+      "terms": "软骨损伤 缺损 软骨磨损 软骨下骨 游离体 骨软骨损伤 卡住",
+      "symptoms": [
+        "关节活动时疼痛、反复肿胀，可能伴摩擦感、弹响或卡顿。",
+        "Activity-related pain and recurrent swelling may accompany grinding, clicking or catching."
+      ],
+      "caution": [
+        "沿关节面的薄层看缺口深度。损伤累及下方骨质时称骨软骨损伤。单一切面不能量出完整范围。",
+        "Follow the thin surface layer. An osteochondral injury involves the underlying bone too. A single view cannot show the full extent."
+      ],
+      "links": [
+        "cartilage",
+        "knee"
+      ]
+    },
+    {
+      "id": "ocd",
+      "keys": [
+        "ocd"
+      ],
+      "related": [
+        "femur",
+        "cartFemur"
+      ],
+      "group": "骨与软骨",
+      "terms": "OCD 青少年 骨软骨剥脱 卡住 卡锁",
+      "symptoms": [
+        "常见于青少年。运动后关节疼痛或肿胀，有时出现卡住或活动受限。",
+        "Often seen in adolescents. Activity may provoke pain or swelling. Catching or locking can occur."
+      ],
+      "caution": [
+        "观察关节面下局部骨块和周边界面。是否稳定要结合年龄、症状及完整影像。",
+        "Inspect the margins of the bone fragment beneath the joint surface. Age, symptoms and the full examination inform stability."
+      ],
+      "links": [
+        "ocd",
+        "knee"
+      ]
+    },
+    {
+      "id": "oa",
+      "keys": [
+        "oa"
+      ],
+      "related": [
+        "cartMed",
+        "cartLat",
+        "cartFemur",
+        "tibia",
+        "femur"
+      ],
+      "group": "骨与软骨",
+      "terms": "骨质增生 骨缘变尖 骨质边缘稍变尖 骨刺 骨赘 退行性改变 退变 关节间隙狭窄 内侧痛 部分骨质边缘稍变尖",
+      "symptoms": [
+        "久坐后起身发僵，走远路、上下楼或负重时疼，有时会肿。影像变化和疼痛程度未必一致。",
+        "Stiffness after sitting and pain with stairs or longer walks are common. Swelling may occur. Imaging and pain need not match."
+      ],
+      "caution": [
+        "骨赘位于关节边缘。报告中的“边缘稍变尖”要结合软骨、关节间隙及症状理解，不能直接套用重度病例。",
+        "Osteophytes form at joint margins. Mild marginal sharpening must be considered alongside cartilage, joint space and symptoms."
+      ],
+      "links": [
+        "oa",
+        "mri"
+      ]
+    },
+    {
+      "id": "patcart",
+      "keys": [
+        "cartPatella"
+      ],
+      "related": [
+        "cartPatella",
+        "patella"
+      ],
+      "group": "髌股关节",
+      "terms": "膝前痛 髌骨软化 髌股疼痛 下楼 爬楼 软骨磨损 上楼 蹲起",
+      "symptoms": [
+        "膝前或髌骨后方可能酸痛，爬楼、蹲起或屈膝久坐时加重。仅凭这些症状不能确认软骨裂隙。",
+        "Anterior or retropatellar aching may worsen with stairs, squatting or prolonged sitting. Symptoms alone cannot identify a cartilage fissure."
+      ],
+      "caution": [
+        "在横轴位找髌骨背面的软骨层。裂隙描述的是局部形态，不能单凭它判断疼痛来源。",
+        "On the axial view inspect the cartilage behind the kneecap. A fissure describes local shape and may not explain the pain."
+      ],
+      "links": [
+        "pfps",
+        "cartilage"
+      ]
+    },
+    {
+      "id": "patella",
+      "keys": [
+        "patelladislocation",
+        "maltracking"
+      ],
+      "related": [
+        "patella",
+        "cartPatella",
+        "cartFemur"
+      ],
+      "group": "髌股关节",
+      "terms": "髌骨不稳 关节对位关系欠佳 对位不良 膝前痛 错位 髌骨外移 打软腿 脱位 滑车发育不良",
+      "symptoms": [
+        "髌骨像要向外滑出，屈伸时有不稳感。急性脱位时可突然疼痛、肿胀，甚至外形改变。",
+        "The kneecap may feel as if it slides outward. Acute dislocation can cause sudden pain, swelling or deformity."
+      ],
+      "caution": [
+        "对照髌骨和股骨滑车的相对位置。报告若只写“对位欠佳”，要先确认指哪一组关节面。怀疑脱位请及时就医，勿自行复位。",
+        "Compare patella and trochlea. A general alignment comment may concern another joint surface. Suspected dislocation needs urgent care. Do not reduce it yourself."
+      ],
+      "links": [
+        "patellar",
+        "dislocation"
+      ]
+    },
+    {
+      "id": "effusion",
+      "keys": [
+        "effusion"
+      ],
+      "related": [
+        "patella",
+        "femur",
+        "capsule",
+        "synovium"
+      ],
+      "group": "滑膜与积液",
+      "terms": "关节积液 髌上囊 积水 液性信号 膝盖肿了 肿胀",
+      "symptoms": [
+        "膝盖变得饱满、发胀，弯到底时紧，活动范围可能缩小。",
+        "The knee may feel full, tight on bending or difficult to move through its usual range."
+      ],
+      "caution": [
+        "先找关节囊内液体所在的位置。受伤、炎症等都可能出现积液，仅看多少不能确定原因。",
+        "Find the fluid within the joint. Injury and inflammation can both lead to an effusion. Volume alone does not identify the cause."
+      ],
+      "links": [
+        "effusion",
+        "knee"
+      ]
+    },
+    {
+      "id": "synovitis",
+      "keys": [
+        "synovitis"
+      ],
+      "related": [
+        "patella",
+        "femur",
+        "synovium",
+        "capsule"
+      ],
+      "group": "滑膜与积液",
+      "terms": "滑膜增厚 积液 肿胀 发热 僵硬",
+      "symptoms": [
+        "关节疼、肿、发僵，也可能摸起来较热。伴发热或明显红热时应尽快就医。",
+        "Pain, swelling, stiffness or warmth can occur. A hot red knee or fever needs prompt medical care."
+      ],
+      "caution": [
+        "滑膜是关节囊的内衬。常规非增强 MRI 上，滑膜增厚与关节内液体有时很难分开。",
+        "Synovium lines the joint. Thickened synovium can be hard to distinguish from fluid on routine non-contrast MRI."
+      ],
+      "links": [
+        "synovitis",
+        "knee"
+      ]
+    },
+    {
+      "id": "baker",
+      "keys": [
+        "baker"
+      ],
+      "related": [
+        "femur",
+        "tibia",
+        "capsule"
+      ],
+      "group": "滑膜与积液",
+      "terms": "腘窝囊肿 膝窝 腿弯 后方 膝后痛 贝克 Baker 肿块",
+      "symptoms": [
+        "膝后方有鼓包或紧绷感，伸屈时不舒服，也可能没有症状。",
+        "A lump or tightness behind the knee may limit motion. Some cysts cause no symptoms."
+      ],
+      "caution": [
+        "看膝后方的液性囊，而非关节面。如果小腿新发或加重肿痛，应及时就医排除血栓。",
+        "Look for the fluid pocket behind the knee. New or increasing calf pain and swelling need urgent assessment to rule out a blood clot."
+      ],
+      "links": [
+        "baker"
+      ]
+    },
+    {
+      "id": "prepatellar",
+      "keys": [
+        "prepatellar"
+      ],
+      "related": [
+        "patella"
+      ],
+      "group": "滑膜与积液",
+      "terms": "髌前滑囊 髌骨前方 膝前痛 跪地 肿包",
+      "symptoms": [
+        "髌骨正前方局部鼓起，跪地时压痛。若明显发红、发热或伴发烧，应及时就医。",
+        "Swelling sits directly over the kneecap and can hurt on kneeling. Redness, marked warmth or fever needs prompt care."
+      ],
+      "caution": [
+        "滑囊在髌骨与皮肤之间。示例伴感染，不能从外观看出其他人的滑囊是否感染。",
+        "The bursa is between the skin and kneecap. This infected example cannot determine whether another person has an infection."
+      ],
+      "links": [
+        "prepatellar",
+        "bursae"
+      ]
+    },
+    {
+      "id": "hoffa",
+      "keys": [
+        "hoffa"
+      ],
+      "related": [
+        "patella",
+        "tibia",
+        "fat"
+      ],
+      "group": "滑膜与积液",
+      "terms": "髌下脂肪垫 Hoffa 膝前痛 水肿 夹挤",
+      "symptoms": [
+        "髌骨下方一侧或两侧疼，膝盖伸到底时可能更明显。",
+        "Pain just below the kneecap can be one-sided or bilateral and may worsen near full extension."
+      ],
+      "caution": [
+        "脂肪垫位于膝前方。局部水肿样信号也可能偶然出现，需结合疼痛位置与诱发动作。",
+        "The fat pad sits in front of the joint. Edema-like signal can be incidental. Pain location and provoking movements matter."
+      ],
+      "links": [
+        "hoffa",
+        "fat"
+      ]
+    },
+    {
+      "id": "plica",
+      "keys": [
+        "plica"
+      ],
+      "related": [
+        "patella",
+        "femur",
+        "synovium"
+      ],
+      "group": "滑膜与积液",
+      "terms": "滑膜皱襞 滑膜襞 弹响 膝内侧痛 膝前痛",
+      "symptoms": [
+        "膝前内侧疼，反复弯伸时可能有弹响、摩擦或卡顿。",
+        "Front or inner knee pain may accompany clicking, rubbing or catching during repeated bending."
+      ],
+      "caution": [
+        "滑膜皱襞是关节内的一道褶皱。能看见皱襞，不足以判断它就是疼痛来源。",
+        "A plica is a fold of the joint lining. Merely seeing the fold does not establish that it causes pain."
+      ],
+      "links": [
+        "plica",
+        "knee"
+      ]
+    },
+    {
+      "id": "ganglion",
+      "keys": [
+        "ganglion"
+      ],
+      "related": [
+        "pcl"
+      ],
+      "group": "滑膜与积液",
+      "terms": "关节内囊肿 屈伸受限 腱鞘囊肿",
+      "symptoms": [
+        "可能完全没有不适。囊肿所在位置不同，可能出现深部疼痛或屈伸到某个角度受限。",
+        "Some are incidental. Depending on position, a cyst can cause deep pain or limit bending or extension."
+      ],
+      "caution": [
+        "先辨认囊性结构和邻近组织的位置关系。单凭圆形亮区不能判断病因。",
+        "Inspect the cyst in relation to its neighbours. A rounded bright area alone does not identify its cause."
+      ],
+      "links": [
+        "ganglion",
+        "knee"
+      ]
+    },
+    {
+      "id": "meniscalcyst",
+      "keys": [
+        "meniscalcyst"
+      ],
+      "related": [
+        "ml",
+        "mm"
+      ],
+      "group": "半月板",
+      "terms": "半月板旁囊肿 关节缝 肿块 外侧痛",
+      "symptoms": [
+        "关节缝附近局部痛或有小包，部分囊肿只在影像上发现。",
+        "There may be a tender lump at the joint line. Some cysts are incidental."
+      ],
+      "caution": [
+        "看囊肿是否贴近半月板，再找相邻半月板的形态和信号变化。两者范围未必相同。",
+        "Find where the cyst touches the meniscus and inspect the adjacent meniscus separately. The two findings can differ in extent."
+      ],
+      "links": [
+        "meniscyst",
+        "tears"
+      ]
+    },
+    {
+      "id": "chondromatosis",
+      "keys": [
+        "chondromatosis"
+      ],
+      "related": [
+        "patella",
+        "femur"
+      ],
+      "group": "滑膜与积液",
+      "terms": "滑膜软骨瘤 滑膜骨软骨瘤病 游离体 卡住 肿胀",
+      "symptoms": [
+        "膝盖可反复肿痛、变僵，活动时可能卡住或有摩擦感。",
+        "The knee may swell repeatedly, ache, stiffen or catch with movement."
+      ],
+      "caution": [
+        "滑膜产生的软骨结节有时会脱落到关节内。多发小结节和单纯积液不同，需要医生综合判断。",
+        "Cartilage nodules arising from the synovium may separate into the joint. Multiple nodules require evaluation beyond the surrounding fluid."
+      ],
+      "links": [
+        "chondro"
+      ]
+    },
+    {
+      "id": "cyclops",
+      "keys": [
+        "cyclops"
+      ],
+      "related": [
+        "acl",
+        "tibia"
+      ],
+      "group": "韧带",
+      "terms": "前叉术后 重建术后 伸不直 纤维结节 独眼畸形 cyclops",
+      "symptoms": [
+        "前交叉韧带重建后，膝盖伸直到最后几度受阻，有时伴疼痛或弹响。",
+        "After ACL reconstruction the last degrees of extension may be limited, sometimes with pain or a clunk."
+      ],
+      "caution": [
+        "术后前方纤维结节可造成机械阻挡。是否引起症状，需结合伸膝活动度判断。",
+        "A fibrous nodule can block extension after surgery. Correlate the image with the actual loss of motion."
+      ],
+      "links": [
+        "cyclops"
+      ]
+    }
+  ]
+}

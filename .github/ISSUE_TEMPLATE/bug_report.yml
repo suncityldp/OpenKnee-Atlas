@@ -1,0 +1,28 @@
+name: Bug report · 问题反馈
+description: Reproduce using the public demo or synthetic files only.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿附上个人影像、报告、取片链接、二维码、病历、日志或含个人信息的截图。
+        Do not attach personal medical files, screenshots of private studies, links, access codes or logs.
+  - type: input
+    id: version
+    attributes:
+      label: Browser and atlas version · 浏览器与图谱版本
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps using the built-in demo · 内置示例复现步骤
+      description: Include the structure, comparison or motion preset, expected result and actual result.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy · 隐私
+      options:
+        - label: I have excluded private data. 我已排除个人资料。
+          required: true

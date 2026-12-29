@@ -1,0 +1,434 @@
+[
+  {
+    "id": "bruise",
+    "part": "marrow",
+    "title": [
+      "外伤性骨挫伤",
+      "Traumatic bone bruise"
+    ],
+    "plane": "sagittal",
+    "file": "bone-pmc11399221-f1.jpg",
+    "box": [
+      229,
+      24,
+      255,
+      267
+    ],
+    "marks": [
+      [
+        47.06,
+        49.81,
+        "股骨外侧髁内亮区",
+        "Bright lateral femoral condyle"
+      ],
+      [
+        68.63,
+        82.02,
+        "胫骨平台后方亮区",
+        "Bright posterior tibial plateau"
+      ],
+      [
+        49.8,
+        65.92,
+        "股骨表面小凹陷",
+        "Small femoral impaction"
+      ]
+    ],
+    "text": [
+      "膝盖前方在图左。上方股骨和下方胫骨后部都出现边界模糊的亮斑，蓝色三角指向股骨关节面下的小凹陷。原病例有外伤史，单看骨内亮斑不能确定致伤动作。",
+      "The front of the knee is on the left. Look for hazy bright patches in the femur above and the back of the tibia below. The blue arrowhead marks a small dent under the joint surface. This case followed trauma. The bright patches alone cannot tell how the injury happened."
+    ],
+    "source": {
+      "author": "Anagha P. Parkar, Miraude E. A. P. M. Adriaensen",
+      "title": "ESR essentials: MRI of the knee—practice recommendations by ESSR",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399221/#Fig1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 1B"
+    }
+  },
+  {
+    "id": "fracture",
+    "part": "tibia",
+    "title": [
+      "胫骨外侧缘撕脱骨折（Segond）",
+      "Segond fracture of the lateral tibial rim"
+    ],
+    "plane": "coronal",
+    "file": "bone-pmc11399221-f2.jpg",
+    "box": [
+      551,
+      102,
+      244,
+      242
+    ],
+    "marks": [
+      [
+        93.44,
+        67.77,
+        "外侧缘撕脱处",
+        "Rim avulsion"
+      ],
+      [
+        77.46,
+        40.91,
+        "股骨外侧髁",
+        "Lateral femoral condyle"
+      ],
+      [
+        44.67,
+        73.97,
+        "胫骨平台下方",
+        "Below tibial plateau"
+      ]
+    ],
+    "text": [
+      "顺着下方胫骨的上缘向图右看。黄箭头尖指向外侧骨皮质被牵拉剥离的位置，旁边有一小片亮区。这张图无法单独判断前交叉韧带是否撕裂。",
+      "Follow the top of the tibia to the right edge. The yellow arrow marks where a small piece of the outer bone layer pulled away, next to a bright patch. This view alone does not establish an ACL tear."
+    ],
+    "source": {
+      "author": "Anagha P. Parkar, Miraude E. A. P. M. Adriaensen",
+      "title": "ESR essentials: MRI of the knee—practice recommendations by ESSR",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399221/#Fig2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 2C"
+    }
+  },
+  {
+    "id": "sifk",
+    "part": "femur",
+    "title": [
+      "股骨内侧髁软骨下不全骨折",
+      "Subchondral insufficiency fracture"
+    ],
+    "plane": "coronal",
+    "file": "bone-pmc11399221-f5.jpg",
+    "box": [
+      2,
+      36,
+      279,
+      286
+    ],
+    "marks": [
+      [
+        29.03,
+        61.19,
+        "关节面下的暗线",
+        "Dark line below the surface"
+      ],
+      [
+        33.33,
+        44.41,
+        "股骨内大片亮区",
+        "Bright marrow in the femur"
+      ],
+      [
+        31.18,
+        72.73,
+        "下方胫骨平台",
+        "Tibial plateau below"
+      ]
+    ],
+    "text": [
+      "沿上方股骨内侧髁的弧面往骨内看，蓝箭头指向一条很细的暗线，虚线圈内是范围更大的水肿样亮区。原文还用另一序列确认骨折线，不能把所有亮区都当成骨折。",
+      "Just inside the rounded end of the femur, the blue arrow points to a fine dark line. The dotted outline encloses much more extensive bright marrow. The authors confirmed the fracture line on another sequence. Bright marrow alone does not establish a fracture."
+    ],
+    "source": {
+      "author": "Anagha P. Parkar, Miraude E. A. P. M. Adriaensen",
+      "title": "ESR essentials: MRI of the knee—practice recommendations by ESSR",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399221/#Fig5",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 5A"
+    }
+  },
+  {
+    "id": "cartilage",
+    "part": "cartFemur",
+    "title": [
+      "股骨关节软骨缺损",
+      "Femoral cartilage defect"
+    ],
+    "plane": "sagittal",
+    "file": "bone-pmc11399221-f4.jpg",
+    "box": [
+      296,
+      139,
+      220,
+      223
+    ],
+    "marks": [
+      [
+        40.91,
+        56.95,
+        "软骨缺口",
+        "Cartilage gap"
+      ],
+      [
+        49.55,
+        48.43,
+        "软骨下骨髓水肿",
+        "Marrow oedema beneath cartilage"
+      ],
+      [
+        47.73,
+        69.96,
+        "胫骨平台下方",
+        "Below tibial plateau"
+      ]
+    ],
+    "text": [
+      "看上方股骨表面的弧线。紫色星号处本该连续的软骨出现缺口，上方黄箭头指向骨内水肿。这是同一跌伤病例的侧面切片，单层图像可能低估缺损范围。",
+      "Trace the curved surface of the femur. The purple star marks a gap in the cartilage, and yellow arrows point to marrow oedema above it. This side view of the fall injury may underestimate the extent of the defect."
+    ],
+    "source": {
+      "author": "Anagha P. Parkar, Miraude E. A. P. M. Adriaensen",
+      "title": "ESR essentials: MRI of the knee—practice recommendations by ESSR",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399221/#Fig4",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 4B"
+    }
+  },
+  {
+    "id": "osteochondral",
+    "part": "femur",
+    "title": [
+      "骨软骨损伤伴碎片移位",
+      "Displaced osteochondral fragment"
+    ],
+    "plane": "coronal",
+    "file": "bone-pmc11399221-f4.jpg",
+    "box": [
+      2,
+      111,
+      275,
+      277
+    ],
+    "marks": [
+      [
+        33.45,
+        54.51,
+        "骨软骨缺损处",
+        "Osteochondral defect"
+      ],
+      [
+        58.55,
+        55.96,
+        "移位的骨软骨片",
+        "Displaced fragment"
+      ],
+      [
+        37.45,
+        75.45,
+        "下方胫骨",
+        "Tibia below"
+      ]
+    ],
+    "text": [
+      "上方股骨关节面在紫色星号处缺了一块。向图右看，紫色三角指向已移位的骨软骨片。它和“股骨关节软骨缺损”来自同次跌伤，碎片能否活动需结合其他切片判断。",
+      "At the purple star a piece is missing from the joint surface of the femur. To its right, the purple triangle points to the displaced piece of bone and cartilage. This is the same case as the cartilage defect. A single still image cannot show whether the piece moves."
+    ],
+    "source": {
+      "author": "Anagha P. Parkar, Miraude E. A. P. M. Adriaensen",
+      "title": "ESR essentials: MRI of the knee—practice recommendations by ESSR",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11399221/#Fig4",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 4A"
+    }
+  },
+  {
+    "id": "ocd",
+    "part": "femur",
+    "title": [
+      "剥脱性骨软骨炎",
+      "Osteochondritis dissecans"
+    ],
+    "plane": "sagittal",
+    "file": "bone-pmc9068663-f13.jpg",
+    "box": [
+      15,
+      29,
+      606,
+      606
+    ],
+    "marks": [
+      [
+        33.99,
+        51.82,
+        "病灶边缘亮线",
+        "Bright rim around lesion"
+      ],
+      [
+        50.66,
+        44.88,
+        "邻近骨内小囊肿",
+        "Adjacent bone cyst"
+      ],
+      [
+        42.24,
+        38.61,
+        "周围水肿样信号",
+        "Surrounding oedema-like signal"
+      ]
+    ],
+    "text": [
+      "上方股骨内侧髁靠近关节面的地方，白箭头指向病灶边缘的液体样亮线。白三角旁还有圆形小亮点。原文判为不稳定病灶，单凭这张图不能给其他病例分级。",
+      "Near the joint surface of the medial femoral condyle, the white arrow points to a thin rim as bright as fluid. A small round cyst lies beside the white arrowhead. The paper describes this lesion as unstable. Other cases need their own assessment."
+    ],
+    "source": {
+      "author": "Junko Ochi, Taiki Nozaki, Akimoto Nimura, Takehiko Yamaguchi, Nobuto Kitamura",
+      "title": "Subchondral insufficiency fracture of the knee: review of current concepts and radiological differential diagnoses",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9068663/#Fig13",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 13"
+    }
+  },
+  {
+    "id": "patelladislocation",
+    "part": "patella",
+    "title": [
+      "一过性髌骨向外脱位后改变",
+      "Signs after transient lateral patellar dislocation"
+    ],
+    "plane": "axial",
+    "file": "bone-pmc6570735-f7.jpg",
+    "box": [
+      5,
+      5,
+      496,
+      496
+    ],
+    "marks": [
+      [
+        40.32,
+        19.96,
+        "髌骨内侧挫伤",
+        "Medial patellar bruise"
+      ],
+      [
+        24.4,
+        56.85,
+        "股骨外侧髁挫伤",
+        "Lateral femoral bruise"
+      ],
+      [
+        50.81,
+        17.54,
+        "内侧髌股韧带损伤",
+        "Medial patellofemoral ligament injury"
+      ]
+    ],
+    "text": [
+      "图上方的小骨是髌骨。髌骨内侧和下方股骨外侧各有一片挫伤亮区，空心箭头处的韧带也受损。原文记录的是近期发生过脱位，不能据此说拍片时仍完全脱位。",
+      "The smaller bone at the top is the kneecap. Bright bruises involve its inner edge and the outer part of the femur below. The hollow arrow points to ligament injury. These findings followed a recent dislocation and do not show that the kneecap remains fully dislocated."
+    ],
+    "source": {
+      "author": "Zaid Jibri, Paul Jamieson, Kawan S. Rakhra, Marcos L. Sampaio, Geoffrey Dervin",
+      "title": "Patellar maltracking: an update on the diagnosis and treatment strategies",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6570735/#Fig7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 7"
+    }
+  },
+  {
+    "id": "maltracking",
+    "part": "patella",
+    "title": [
+      "髌骨对位不良与半脱位",
+      "Patellar malalignment and subluxation"
+    ],
+    "plane": "axial",
+    "file": "bone-pmc5014770-f3.jpg",
+    "box": [
+      18,
+      18,
+      320,
+      320
+    ],
+    "marks": [
+      [
+        57.19,
+        29.06,
+        "偏向一侧的髌骨",
+        "Off-centre patella"
+      ],
+      [
+        42.5,
+        37.81,
+        "扁平的股骨滑车沟",
+        "Flattened trochlear groove"
+      ],
+      [
+        46.88,
+        50.94,
+        "下方股骨",
+        "Femur below"
+      ]
+    ],
+    "text": [
+      "从横断面看，上方的髌骨偏向图右，下方承托它的股骨凹槽较平。原文描述为髌骨半脱位伴滑车发育不良。静态片能显示当时的对位，无法还原屈伸时的运动轨迹。",
+      "In cross-section, the kneecap sits to the right of centre over a shallow groove in the femur. The authors describe subluxation with trochlear dysplasia. This still image shows alignment at one position. It cannot show how the kneecap tracks during bending."
+    ],
+    "source": {
+      "author": "Hülya Kurtul Yildiz, Elif Evrim Ekin",
+      "title": "Patellar malalignment: a new method on knee MRI",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5014770/#Fig3",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 3a"
+    }
+  },
+  {
+    "id": "oa",
+    "part": "cartMed",
+    "title": [
+      "内侧间室骨关节炎与骨赘",
+      "Medial knee osteoarthritis with bone spurs"
+    ],
+    "plane": "coronal",
+    "file": "bone-pmc9068663-f14.jpg",
+    "box": [
+      3,
+      32,
+      375,
+      375
+    ],
+    "marks": [
+      [
+        32.53,
+        54.67,
+        "内侧软骨受损区",
+        "Medial cartilage damage"
+      ],
+      [
+        16.53,
+        56.0,
+        "内侧骨缘与骨赘",
+        "Medial rim and spur"
+      ],
+      [
+        28.53,
+        50.67,
+        "软骨下小囊肿",
+        "Subchondral cyst"
+      ]
+    ],
+    "text": [
+      "比较图左、右两侧的关节间隙。图左是这例左膝的内侧，软骨层明显受损，边缘有突起，白箭头指向骨内小囊肿。这是病变较重的实例，不能用它估算轻微骨缘变尖的程度。",
+      "Compare the two sides of the joint. On the left of this image the medial compartment has severe cartilage damage and a bony projection at the rim. White arrows mark small cysts beneath the surface. This advanced example cannot grade a subtly pointed bone edge."
+    ],
+    "source": {
+      "author": "Junko Ochi, Taiki Nozaki, Akimoto Nimura, Takehiko Yamaguchi, Nobuto Kitamura",
+      "title": "Subchondral insufficiency fracture of the knee: review of current concepts and radiological differential diagnoses",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9068663/#Fig14",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 14a"
+    }
+  }
+]

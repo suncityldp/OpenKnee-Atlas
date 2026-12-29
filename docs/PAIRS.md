@@ -1,0 +1,112 @@
+# 双侧同步阅片 / Paired MRI
+
+在离线网页的伤情库中使用「连续切片」筛选作者标明层序的病例。「同类同步」包含连续切片与同次选层。相关病例保留原始静态图，手动选择「相关病例同步」才会另开。每个条目都可以通过地址片段访问，如 `#paired/mmbucket`。
+
+| 范围 | 条目 | 播放方式 |
+| --- | ---: | --- |
+| 同类连续切片 | 10 | 作者明确按顺序展示的相邻层面或原序列中的连续片段。部分仅有两层，实际层距因来源而异。 |
+| 同类同次选层 | 11 | 同一检查同一切面方向，原文未确认每层都相邻。图注会标明选层。 |
+| 相关病例 | 16 | 同一部位、相关病种或需要区分的另一表现。不能用它代替标题中的具体分型。 |
+
+32 组，102 对图像。一个病例可能覆盖多个伴随表现，两项可能共用同一组图。组数和条目数均不代表独立患者数。相关病例有的有连续切片，但不算入标题病种的连续片覆盖数。
+
+## 对齐与原图
+
+选择「解剖对齐」时，病例保持不动。勾选「显示配准点」后，两图的 1、2、3 对应三处解剖参照。橙色和青色的圆形指针标出要读的结构或差异。对齐后的参考片可能有黑边，部分周边组织可能移出窗口。选「看原图」可在同一层查看未配准的教学图。关节积液与股骨髁骨髓水肿还可切换到原来的横轴位选层。水肿与深层内侧副韧带损伤共用一个病例，第一层定位，第二层显示骨内水肿。
+
+每对图的 `fit.points` 含三行，每行为病例 x、y 和参考 x、y，单位为图宽百分比。标志为编辑在已裁切图上目视选择的轮廓位置，视野相近的相邻图可共用点位。矢状位参照髌骨、股骨下缘或平台前后缘，冠状位多取两侧平台边缘和髁间区，横轴位多取股骨髁和滑车。局部放大图仅比较图内可见的轮廓。平面内用最小二乘相似变换进行平移、旋转和等比缩放。没有非刚性变形或生成切片。
+
+公开版 102 对标志点的均方根距离中位数由画宽的 8.28% 降至 1.51%，最大拟合残差约 5.99%。计算用的就是拟合点，不能外推为独立定位精度。超过 4% 的数值用琥珀色提醒复看原图。8% 是构建时拦截严重异常的工程阈值，没有临床阈值含义。病灶或关节的其他位置仍可能错位，尤其是局部放大和不同斜度的切面。个人导入序列只按层序同步，无自动配准。
+
+## 如何读图
+
+- 两侧共用进度条，可逐层前后、暂停、回到首层、选速或放大。系统启用减少动态效果时，点击「同步播放」开始。专注阅片可用 Esc 退出。
+- 左上标识病例来源图号，右上为志愿者选层编号。原文箭头留在原图，橙色和青色指针及中英文逐层说明为教学编辑添加，未经独立临床审核。指针标示观察区域，不勾画病灶范围。
+- 病例和健康参考来自不同人。按解剖标志选择方向一致的参考层，双侧层数、层厚、膝屈曲角、视野和对比度可不同。皱襞参考为常规矢状位，相关文献病例为斜矢状位。仅做平面内近似对齐，不能比较亮度绝对值、测量两人的关节间隙差或判断个体病情。
+- 「配对本机序列」使用「导入 MRI」里选好的有方向信息的多层 DICOM 或 NIfTI。取当前位置附近最多 24 个连续层面，可反转本机层序。请先核对扫描方向和侧别。本机片只显示同一结构下添加的手动标记，导入不会自动诊断。无方向序列、单帧、截图和合成练习片不能用于此模式。
+- [健康参考与重建参数](CINE.md)记录了各视图的采样次序。层号为用户界面从 1 起算的选层编号，清单中 `ref` 从 0 起算。参考用同一位志愿者的左膝，不能用来推断每一位健康者的正常范围。
+
+## 37 项对照范围
+
+| 条目 | 入口 | 证据与实际播放内容 | 层面数 | 方向 |
+| --- | --- | --- | ---: | --- |
+| 前交叉韧带完全撕裂 | `#paired/acl` | 连续切片 · 前交叉韧带重度损伤 | 8 | 矢状 |
+| 前交叉韧带部分撕裂 | `#paired/aclpartial` | 同次选层 · 前交叉韧带部分撕裂与伴随骨挫伤 | 2 | 矢状 |
+| 后交叉韧带完全撕裂 | `#paired/pcltear` | 连续切片 · 后交叉韧带 · 股骨端脱离 | 3 | 矢状 |
+| 后交叉韧带胫骨止点撕脱 | `#paired/pclavulsion` | 相关病例 · 后交叉韧带 · 股骨端脱离 | 3 | 矢状 |
+| 内侧副韧带近端完全撕裂 | `#paired/mcltear` | 相关病例 · 内侧副韧带浅层胫骨端损伤 | 2 | 冠状 |
+| 内侧副韧带深层撕裂 | `#paired/mcldeep` | 连续切片 · 内侧副韧带深层损伤与股骨内侧髁水肿 | 2 | 冠状 |
+| 外侧副韧带中段部分撕裂 | `#paired/lcltear` | 相关病例 · 外侧副韧带 · 后外侧角撕脱伤 | 2 | 冠状 |
+| 内侧半月板后角水平撕裂 | `#paired/mmhorizontal` | 相关病例 · 盘状内侧半月板 · 体部水平撕裂 | 3 | 冠状 |
+| 内侧半月板后角放射状撕裂 | `#paired/mmradial` | 相关病例 · 内侧半月板后根断裂与外突 | 2 | 冠状 |
+| 内侧半月板桶柄样撕裂 | `#paired/mmbucket` | 连续切片 · 内侧半月板桶柄样撕裂 | 2 | 横轴 |
+| 内侧半月板后角与关节囊连接撕裂 | `#paired/mmramp` | 连续切片 · 内侧半月板后角 · 连接处撕裂 | 3 | 矢状 |
+| 外侧半月板形态与信号改变 | `#paired/ml` | 连续切片 · 外侧半月板 · 后角撕裂 | 5 | 矢状 |
+| 外侧半月板后角放射状垂直撕裂 | `#paired/mlposterior` | 相关病例 · 外侧半月板 · 后角撕裂 | 5 | 矢状 |
+| 外侧半月板水平撕裂伴囊肿 | `#paired/mlhorizontal` | 相关病例 · 盘状外侧半月板 · 水平撕裂 | 3 | 冠状 |
+| 内侧半月板后根撕裂 | `#paired/mmroot` | 同次选层 · 内侧半月板后根断裂与外突 | 2 | 冠状 |
+| 外侧半月板后根撕裂的裂隙征 | `#paired/mlroot` | 连续切片 · 外侧半月板后根撕裂 | 2 | 矢状 |
+| 外伤性骨挫伤 | `#paired/bruise` | 同次选层 · 外伤性骨挫伤 · 胫骨外侧平台 | 8 | 冠状 |
+| 股骨髁骨髓水肿 | `#paired/marrow` | 连续切片 · 内侧副韧带深层损伤与股骨内侧髁水肿 | 2 | 冠状 |
+| 胫骨外侧缘撕脱骨折（Segond） | `#paired/fracture` | 同次选层 · Segond 骨折 · 外侧小骨片 | 2 | 冠状 |
+| 股骨内侧髁软骨下不全骨折 | `#paired/sifk` | 相关病例 · 胫骨内侧平台软骨下不全骨折 | 2 | 冠状 |
+| 股骨关节软骨缺损 | `#paired/cartilage` | 同次选层 · 股骨内侧髁软骨缺损与移位软骨片 | 2 | 矢状 |
+| 骨软骨损伤伴碎片移位 | `#paired/osteochondral` | 同次选层 · 髌骨脱位后 · 骨软骨片脱落 | 2 | 横轴 |
+| 剥脱性骨软骨炎 | `#paired/ocd` | 相关病例 · 股骨内侧髁软骨缺损与移位软骨片 | 2 | 矢状 |
+| 内侧间室骨关节炎与骨赘 | `#paired/oa` | 连续切片 · 骨关节炎 · 内侧关节间隙 | 6 | 冠状 |
+| 髌骨软骨全层裂隙 | `#paired/cartPatella` | 相关病例 · 髌骨软骨软化 · 治疗前 | 3 | 横轴 |
+| 一过性髌骨向外脱位后改变 | `#paired/patelladislocation` | 同次选层 · 髌骨脱位后 · 骨软骨片脱落 | 2 | 横轴 |
+| 髌骨对位不良与半脱位 | `#paired/maltracking` | 同次选层 · 髌骨外移 · 伸膝位 | 3 | 横轴 |
+| 关节积液 | `#paired/effusion` | 连续切片 · 关节积液 · 髌上隐窝 | 6 | 矢状 |
+| 髌周滑膜炎 | `#paired/synovitis` | 相关病例 · 类风湿关节炎 · 髌周增强影像 | 4 | 冠状 |
+| 腘窝囊肿（Baker 囊肿） | `#paired/baker` | 同次选层 · 腘窝囊肿 · 后内侧 | 2 | 横轴 |
+| 髌前滑囊炎伴脓肿 | `#paired/prepatellar` | 相关病例 · 髌前闭合性脱套伤积液 | 2 | 横轴 |
+| 髌下脂肪垫水肿 | `#paired/hoffa` | 相关病例 · 髌下脂肪垫内囊肿 | 2 | 矢状 |
+| 髌下滑膜皱襞增厚 | `#paired/plica` | 相关病例 · 髌下皱襞撕裂 · 斜矢状位 | 2 | 矢状 |
+| 后交叉韧带旁囊肿 | `#paired/ganglion` | 相关病例 · 髌下脂肪垫内囊肿 | 2 | 矢状 |
+| 外侧半月板旁囊肿 | `#paired/meniscalcyst` | 相关病例 · 内侧半月板旁囊肿 | 2 | 横轴 |
+| 滑膜软骨瘤病伴游离体 | `#paired/chondromatosis` | 同次选层 · 滑膜软骨瘤病 · 多发游离体 | 2 | 矢状 |
+| 前交叉韧带术后结节 | `#paired/cyclops` | 同次选层 · 前交叉韧带术后结节 | 2 | 冠状 |
+
+## 影像来源 / Credits
+
+The [manifest](../assets/cine/pairs.json) records article links, original figure labels, mirroring, per-slice pointers, bilingual captions and corresponding positions in a separate healthy [Barbieri et al.](https://doi.org/10.5281/zenodo.7034725) left knee under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The atlas contributors selected and cropped source panels, rescaled them to 320 px, mirrored only the indicated panels horizontally, encoded WebP strips and added separate teaching pointers and notes. No synthetic transition frames were inserted. Each adaptation retains its listed terms. The OA strip is shared under CC BY-SA 4.0. The rheumatoid contrast strip uses the same acquisition and processing as the [contrast viewer](CINE.md).
+
+| Strip | Source and figure / 原始图号 | Sampling / 选层 | Mirror | License |
+| --- | --- | --- | --- | --- |
+| `pair-acl.webp` | [Angoorani et al. · Fig. 2 E–L · PD FS](https://doi.org/10.1002/ccr3.73465) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-bone.webp` | [Angoorani et al. · Fig. 3 A–H · PD FS](https://doi.org/10.1002/ccr3.73465) | selected | yes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-marrow.webp` | [Angoorani et al. · Fig. 5 E–H · FS](https://doi.org/10.1002/ccr3.73465) | selected | yes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-recess.webp` | [Angoorani et al. · Fig. 2 A–F · PD FS](https://doi.org/10.1002/ccr3.73465) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-fluid.webp` | [Angoorani et al. · Fig. 4 F–L · T2 FS](https://doi.org/10.1002/ccr3.73465) | selected | yes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-pcl.webp` | [Wilson et al. · Fig. 1 A-i · PD FS](https://doi.org/10.1186/s40634-019-0188-2) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-ramp.webp` | [Taneja et al. · Fig. 5 a–c · T2 FS](https://doi.org/10.1186/s13244-021-01080-9) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-ml.webp` | [Ebert et al. · Fig. 3 1A–1E · T2 FS](https://doi.org/10.1016/j.jor.2025.08.015) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-deep.webp` | [Willinger et al. · Fig. 1 a–b · PD FS](https://doi.org/10.1007/s00167-021-06514-x) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-superficial.webp` | [Willinger et al. · Fig. 2 a–b · PD FS](https://doi.org/10.1007/s00167-021-06514-x) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-mdisc.webp` | [Hodge et al. · Fig. 1 A–C](https://doi.org/10.7759/cureus.113879) | serial | yes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-ldisc.webp` | [Lu et al. · Fig. 1 a–c](https://doi.org/10.3390/bioengineering13091063) | serial | yes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-oa.webp` | [Ptrump16 · T2 FS · 8–13](https://commons.wikimedia.org/wiki/File:Knee_MRI_osteoarthritis_t2_tse_fs_cor_320.ogg) | serial | yes | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `pair-medialbucket.webp` | [Pereira et al. · Fig. 5 A–B · T2 SPAIR](https://doi.org/10.1055/s-0045-1809336) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-root.webp` | [Tamura et al. · Fig. 3 c–d · pre-op](https://doi.org/10.1155/2022/9776388) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-tracking.webp` | [Frings et al. · Fig. 5 · t4 · 1–3](https://doi.org/10.3390/diagnostics12112761) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-medroot.webp` | [Spinnato et al. · Fig. 6 a–b · PD FS](https://doi.org/10.3390/clinpract15060109) | selected | yes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-flake.webp` | [Swietek et al. · Fig. 1 a–b](https://doi.org/10.1002/jeo2.70981) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-baker.webp` | [Kim et al. · Fig. 1 A–B · T2](https://doi.org/10.5334/jbsr.3258) | selected | yes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-loose.webp` | [Goyal et al. · Fig. 2 A–B · T2](https://doi.org/10.7759/cureus.56901) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-patellar.webp` | [Pak et al. · Fig. 2 A,C,E · T2](https://doi.org/10.1371/journal.pone.0064569) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-plica.webp` | [Singh et al. · Fig. 8 a–b · oblique PD FS](https://doi.org/10.4102/sajr.v25i1.1973) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-lateral.webp` | [Shahare et al. · Fig. 2 A–B](https://doi.org/10.7759/cureus.106046) | selected | yes | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-infraganglion.webp` | [Nikolopoulos et al. · Fig. 2 C–D · T2](https://doi.org/10.1186/1752-1947-5-351) | serial | no | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| `pair-segond.webp` | [Wang et al. · Fig. 3 c–d · PD FS](https://doi.org/10.1007/s00256-026-05346-5) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-aclpart.webp` | [Grassi et al. · Fig. 7 a–b](https://doi.org/10.1002/jeo2.70194) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-chondral.webp` | [Nischal et al. · Fig. 11 a,c · PD FS](https://doi.org/10.3390/life13020363) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-cyclops.webp` | [Singh et al. · Fig. 1 A,C](https://doi.org/10.1016/j.ijscr.2021.106554) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-sifk.webp` | [Vanhoenacker et al. · Fig. 12 A–B · T2 FS](https://doi.org/10.5334/jbr-btr.1206) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-prepatellar.webp` | [Retal et al. · Fig. 4 A–B · PD FS](https://doi.org/10.7759/cureus.59129) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-cyst.webp` | [Vanka et al. · Fig. 1 B–C](https://doi.org/10.7759/cureus.119062) | selected | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `pair-arthritis.webp` | [Daniel Gut · KNEE_1 · postcontrast 5–8](https://doi.org/10.17632/425fcppvkn.1) | serial | no | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## 复验 / Verification
+
+Public data stay outside private import paths. Adding a case requires an individual data source, sequence evidence, reuse terms, three pairs of image landmarks, two separate pointers, per-layer captions and an unambiguous coverage category. Preserve the original still if the clinical subtype differs. See [tests/pairs.py](../tests/pairs.py) for actual pixel, control, local import and mobile checks and [tests/release.py](../tests/release.py) for mismatch and duplicate rejection.

@@ -1,0 +1,5297 @@
+[
+  {
+    "id": "acl",
+    "direct": [
+      "acl"
+    ],
+    "related": [],
+    "title": [
+      "前交叉韧带重度损伤",
+      "High-grade ACL injury"
+    ],
+    "note": [
+      "原文倾向完全断裂，仍不能排除重度部分撕裂。向外侧逐层追踪髁间窝内的斜行纤维。",
+      "The authors favor complete rupture but cannot exclude a high-grade partial tear. Follow the notch laterally."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Angoorani et al.",
+      "url": "https://doi.org/10.1002/ccr3.73465",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 2 E–L · PD FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "E",
+        "ref": 8,
+        "caseAt": [
+          62,
+          56
+        ],
+        "normalAt": [
+          58,
+          53
+        ],
+        "caseNote": [
+          "内侧髁后缘进入髁间窝，先找后方深色弧线。",
+          "Start at the dark posterior curve by the medial condyle."
+        ],
+        "normalNote": [
+          "内侧髁仍占大部分画面，后方可见弯曲的暗带。",
+          "The medial condyle dominates, with a curved band behind."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              32,
+              39,
+              23,
+              40
+            ],
+            [
+              82,
+              71,
+              70,
+              65
+            ],
+            [
+              53,
+              58,
+              46,
+              59
+            ]
+          ]
+        }
+      },
+      {
+        "label": "F",
+        "ref": 9,
+        "caseAt": [
+          59,
+          57
+        ],
+        "normalAt": [
+          54,
+          54
+        ],
+        "caseNote": [
+          "窝内前下方逐渐显露，暗带边界不清。",
+          "The lower notch comes into view with an indistinct band."
+        ],
+        "normalNote": [
+          "对照窝内前下缘，暗组织与亮边分得开。",
+          "The lower notch has a distinct dark and light boundary."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              32,
+              39,
+              22,
+              39
+            ],
+            [
+              80,
+              71,
+              68,
+              66
+            ],
+            [
+              53,
+              58,
+              43,
+              57
+            ]
+          ]
+        }
+      },
+      {
+        "label": "G",
+        "ref": 10,
+        "caseAt": [
+          57,
+          56
+        ],
+        "normalAt": [
+          53,
+          54
+        ],
+        "caseNote": [
+          "胫骨上方是较宽的灰影，难以追成细束。",
+          "A broad gray area above the tibia is hard to follow as a band."
+        ],
+        "normalNote": [
+          "胫骨前上方开始露出短斜行轮廓。",
+          "Look for a short oblique contour above the anterior tibia."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              32,
+              39,
+              21,
+              39
+            ],
+            [
+              79,
+              71,
+              68,
+              67
+            ],
+            [
+              51,
+              58,
+              41,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "H",
+        "ref": 11,
+        "caseAt": [
+          55,
+          55
+        ],
+        "normalAt": [
+          52,
+          52
+        ],
+        "caseNote": [
+          "注意灰白组织偏平，走向较模糊。",
+          "The pale tissue looks flattened with an indistinct course."
+        ],
+        "normalNote": [
+          "沿胫骨前缘向后上方找较整齐的斜边。",
+          "Trace the more defined slope up and back from the tibia."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              31,
+              39,
+              21,
+              40
+            ],
+            [
+              79,
+              71,
+              69,
+              66
+            ],
+            [
+              51,
+              57,
+              40,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "I",
+        "ref": 12,
+        "caseAt": [
+          58,
+          55
+        ],
+        "normalAt": [
+          50,
+          51
+        ],
+        "caseNote": [
+          "窝内灰影增宽，缺少一条清楚贯通的暗带。",
+          "Wider gray tissue lacks a clearly traceable dark band."
+        ],
+        "normalNote": [
+          "可沿较暗的斜带从前下向后上追踪。",
+          "Follow the darker oblique band upward and back."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              31,
+              39,
+              22,
+              40
+            ],
+            [
+              79,
+              71,
+              70,
+              66
+            ],
+            [
+              51,
+              57,
+              41,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "J",
+        "ref": 13,
+        "caseAt": [
+          60,
+          54
+        ],
+        "normalAt": [
+          49,
+          51
+        ],
+        "caseNote": [
+          "斜行组织粗细不一，后上方夹有亮线。",
+          "The tissue varies in width, with a bright line posteriorly."
+        ],
+        "normalNote": [
+          "看暗带的上缘，轮廓较平顺。",
+          "The upper border of the band is relatively smooth."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              30,
+              39,
+              22,
+              40
+            ],
+            [
+              78,
+              71,
+              70,
+              65
+            ],
+            [
+              50,
+              57,
+              41,
+              57
+            ]
+          ]
+        }
+      },
+      {
+        "label": "K",
+        "ref": 14,
+        "caseAt": [
+          62,
+          52
+        ],
+        "normalAt": [
+          50,
+          51
+        ],
+        "caseNote": [
+          "靠近股骨一端有斑驳亮影，纤维方向难辨。",
+          "Patchy signal obscures the direction near the femur."
+        ],
+        "normalNote": [
+          "接近外侧髁时斜带逐渐变窄。",
+          "The band narrows toward the lateral condyle."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              30,
+              39,
+              21,
+              40
+            ],
+            [
+              78,
+              71,
+              70,
+              64
+            ],
+            [
+              50,
+              57,
+              41,
+              57
+            ]
+          ]
+        }
+      },
+      {
+        "label": "L",
+        "ref": 15,
+        "caseAt": [
+          59,
+          52
+        ],
+        "normalAt": [
+          49,
+          51
+        ],
+        "caseNote": [
+          "外侧髁边缘重叠，单看本层无法判断断裂程度。",
+          "The lateral condyle overlaps. This slice cannot grade the tear."
+        ],
+        "normalNote": [
+          "同样进入外侧髁边缘，完整束也逐渐离开切面。",
+          "The intact bundle also leaves the plane at the condylar edge."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              30,
+              39,
+              20,
+              41
+            ],
+            [
+              78,
+              71,
+              70,
+              63
+            ],
+            [
+              50,
+              57,
+              41,
+              57
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "bone",
+    "direct": [
+      "bruise"
+    ],
+    "related": [],
+    "title": [
+      "外伤性骨挫伤 · 胫骨外侧平台",
+      "Traumatic contusion · lateral tibial plateau"
+    ],
+    "note": [
+      "沿外侧平台向后看骨内片状亮影。关节面下方的骨髓和关节间隙是两个位置。",
+      "Follow patchy marrow signal posteriorly below the lateral plateau, separate from the joint space."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Angoorani et al.",
+      "url": "https://doi.org/10.1002/ccr3.73465",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 3 A–H · PD FS",
+    "mirrored": true,
+    "frames": [
+      {
+        "label": "A",
+        "ref": 10,
+        "caseAt": [
+          70,
+          66
+        ],
+        "normalAt": [
+          65,
+          68
+        ],
+        "caseNote": [
+          "从平台下面的零散亮点开始。",
+          "Start with mottled signal below the plateau."
+        ],
+        "normalNote": [
+          "关节线下以均匀暗色为主。",
+          "Marrow beneath the joint line is mostly dark."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              22,
+              64,
+              28,
+              63
+            ],
+            [
+              86,
+              57,
+              76,
+              61
+            ],
+            [
+              51,
+              52,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "ref": 11,
+        "caseAt": [
+          71,
+          66
+        ],
+        "normalAt": [
+          66,
+          68
+        ],
+        "caseNote": [
+          "外半部可见浅灰斑，边界模糊。",
+          "A hazy pale patch sits in the outer half."
+        ],
+        "normalNote": [
+          "薄亮边贴着关节面，深部仍暗。",
+          "A thin bright rim hugs the surface, with darker marrow deep to it."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              21,
+              64,
+              26,
+              64
+            ],
+            [
+              86,
+              57,
+              78,
+              61
+            ],
+            [
+              51,
+              52,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "C",
+        "ref": 12,
+        "caseAt": [
+          73,
+          66
+        ],
+        "normalAt": [
+          67,
+          68
+        ],
+        "caseNote": [
+          "对照上方细线，片状亮影位于线下。",
+          "The patch lies below the thin joint line."
+        ],
+        "normalNote": [
+          "平台外缘下方没有成团亮影。",
+          "No bright cluster under the lateral rim."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              21,
+              64,
+              25,
+              65
+            ],
+            [
+              86,
+              57,
+              81,
+              62
+            ],
+            [
+              51,
+              52,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "D",
+        "ref": 13,
+        "caseAt": [
+          74,
+          66
+        ],
+        "normalAt": [
+          68,
+          68
+        ],
+        "caseNote": [
+          "浅灰影向平台外缘延伸。",
+          "Pale signal extends toward the outer rim."
+        ],
+        "normalNote": [
+          "对应外缘可见细弧，下方仍均匀。",
+          "A fine arc overlies fairly uniform marrow."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              20,
+              64,
+              25,
+              66
+            ],
+            [
+              86,
+              57,
+              83,
+              62
+            ],
+            [
+              51,
+              52,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "E",
+        "ref": 14,
+        "caseAt": [
+          72,
+          65
+        ],
+        "normalAt": [
+          69,
+          68
+        ],
+        "caseNote": [
+          "暗色半月板下方仍能看到斑片。",
+          "Mottling persists below the dark meniscus."
+        ],
+        "normalNote": [
+          "半月板下的骨内暗区较连续。",
+          "The dark marrow underneath remains continuous."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              21,
+              64,
+              24,
+              66
+            ],
+            [
+              86,
+              57,
+              84,
+              62
+            ],
+            [
+              51,
+              52,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "F",
+        "ref": 15,
+        "caseAt": [
+          72,
+          64
+        ],
+        "normalAt": [
+          69,
+          68
+        ],
+        "caseNote": [
+          "外侧骨内亮斑比前几层集中。",
+          "Signal is more concentrated laterally."
+        ],
+        "normalNote": [
+          "从平台中心到外缘亮度较一致。",
+          "The plateau looks even from center to edge."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              22,
+              64,
+              24,
+              66
+            ],
+            [
+              86,
+              57,
+              85,
+              62
+            ],
+            [
+              51,
+              52,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "G",
+        "ref": 16,
+        "caseAt": [
+          74,
+          65
+        ],
+        "normalAt": [
+          70,
+          68
+        ],
+        "caseNote": [
+          "后外侧亮区成片，位置低于软骨。",
+          "Confluent posterolateral signal lies below cartilage."
+        ],
+        "normalNote": [
+          "对应处的亮线主要沿关节面分布。",
+          "Bright signal is largely confined to the surface."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              22,
+              64,
+              24,
+              66
+            ],
+            [
+              86,
+              57,
+              85,
+              62
+            ],
+            [
+              51,
+              52,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "H",
+        "ref": 17,
+        "caseAt": [
+          74,
+          65
+        ],
+        "normalAt": [
+          70,
+          68
+        ],
+        "caseNote": [
+          "切到后方，片状高信号仍在骨内。",
+          "Posteriorly, increased signal remains within bone."
+        ],
+        "normalNote": [
+          "后缘弯曲，深部骨髓仍较均匀。",
+          "The rim curves but underlying marrow remains even."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              22,
+              64,
+              24,
+              66
+            ],
+            [
+              86,
+              57,
+              85,
+              62
+            ],
+            [
+              51,
+              52,
+              51,
+              57
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "marrow",
+    "direct": [],
+    "related": [],
+    "title": [
+      "股骨髁骨髓水肿",
+      "Femoral condyle marrow edema"
+    ],
+    "note": [
+      "同一外伤病例。观察股骨内斑片与髌旁亮液之间的骨皮质边界。",
+      "Same traumatic injury. Use the bone outline to separate marrow signal from adjacent fluid."
+    ],
+    "plane": "axial",
+    "reference": "normal-ax",
+    "source": {
+      "author": "Angoorani et al.",
+      "url": "https://doi.org/10.1002/ccr3.73465",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 5 E–H · FS",
+    "mirrored": true,
+    "frames": [
+      {
+        "label": "E",
+        "ref": 11,
+        "caseAt": [
+          73,
+          33
+        ],
+        "normalAt": [
+          68,
+          45
+        ],
+        "caseNote": [
+          "股骨外侧前方有一小块不规则亮影。",
+          "Look for a small irregular patch anteriorly in the lateral condyle."
+        ],
+        "normalNote": [
+          "软骨亮弧后面是较均匀的暗区。",
+          "A smooth dark region lies behind the cartilage arc."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              10,
+              51,
+              17,
+              53
+            ],
+            [
+              89,
+              50,
+              83,
+              49
+            ],
+            [
+              50,
+              21,
+              50,
+              31
+            ]
+          ]
+        }
+      },
+      {
+        "label": "F",
+        "ref": 12,
+        "caseAt": [
+          72,
+          36
+        ],
+        "normalAt": [
+          68,
+          44
+        ],
+        "caseNote": [
+          "骨内亮影在两侧髁前部都可见。",
+          "Pale signal appears anteriorly in both condyles."
+        ],
+        "normalNote": [
+          "两侧前部都能看到清楚的暗色骨内轮廓。",
+          "Both anterior contours enclose darker marrow."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              10,
+              51,
+              17,
+              54
+            ],
+            [
+              89,
+              50,
+              83,
+              49
+            ],
+            [
+              50,
+              21,
+              50,
+              29
+            ]
+          ]
+        }
+      },
+      {
+        "label": "G",
+        "ref": 13,
+        "caseAt": [
+          71,
+          38
+        ],
+        "normalAt": [
+          67,
+          44
+        ],
+        "caseNote": [
+          "亮斑更宽，与关节边缘外的液体分开。",
+          "The wider patch is separate from fluid outside the cortex."
+        ],
+        "normalNote": [
+          "对照外侧弧线，亮度变化集中在表面。",
+          "Signal change follows the outer surface."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              10,
+              51,
+              17,
+              54
+            ],
+            [
+              89,
+              50,
+              83,
+              50
+            ],
+            [
+              50,
+              21,
+              50,
+              27
+            ]
+          ]
+        }
+      },
+      {
+        "label": "H",
+        "ref": 14,
+        "caseAt": [
+          68,
+          39
+        ],
+        "normalAt": [
+          66,
+          44
+        ],
+        "caseNote": [
+          "更高处斑片边缘变淡，不能按面积估计损伤等级。",
+          "The patch fades at this level. Area alone cannot grade injury."
+        ],
+        "normalNote": [
+          "同层面前方亮线细，线后为骨内暗影。",
+          "A thin line overlies dark marrow at this level."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              11,
+              50,
+              17,
+              54
+            ],
+            [
+              88,
+              49,
+              83,
+              50
+            ],
+            [
+              50,
+              21,
+              50,
+              26
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected",
+    "extra": [
+      "marrow"
+    ]
+  },
+  {
+    "id": "recess",
+    "direct": [
+      "effusion"
+    ],
+    "related": [],
+    "sampling": "serial",
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "mirrored": false,
+    "source": {
+      "author": "Angoorani et al.",
+      "url": "https://doi.org/10.1002/ccr3.73465",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 2 A–F · PD FS",
+    "title": [
+      "关节积液 · 髌上隐窝",
+      "Effusion · suprapatellar recess"
+    ],
+    "note": [
+      "从内侧向外追踪髌骨后上方。亮液带逐层变窄是切面变化，六张图来自同一次检查。",
+      "Follow the fluid behind and above the patella, medial to lateral. Changing width reflects slice position in one exam."
+    ],
+    "frames": [
+      {
+        "label": "A",
+        "ref": 7,
+        "caseAt": [
+          30,
+          40
+        ],
+        "normalAt": [
+          20,
+          33
+        ],
+        "caseNote": [
+          "先找左侧椭圆的髌骨，后方有一条很宽的亮带。",
+          "Locate the patella at left. A broad bright band lies behind it."
+        ],
+        "normalNote": [
+          "髌骨内缘后方只见窄亮边，先认清关节面。",
+          "Start at the narrow bright margin behind the medial patellar edge."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              21,
+              54,
+              15,
+              33
+            ],
+            [
+              54,
+              82,
+              49,
+              60
+            ],
+            [
+              11,
+              42,
+              11,
+              23
+            ]
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "ref": 8,
+        "caseAt": [
+          32,
+          32
+        ],
+        "normalAt": [
+          21,
+          25
+        ],
+        "caseNote": [
+          "髌骨上缘后方，亮液向上延伸，轮廓向前鼓起。",
+          "The fluid extends above the upper patellar margin and bulges forward."
+        ],
+        "normalNote": [
+          "同一区域间隙较薄，局部也可有少量亮信号。",
+          "The corresponding space is thinner. A little bright signal can also occur here."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              21,
+              54,
+              12,
+              36
+            ],
+            [
+              54,
+              82,
+              46,
+              59
+            ],
+            [
+              11,
+              42,
+              7,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "label": "C",
+        "ref": 9,
+        "caseAt": [
+          32,
+          37
+        ],
+        "normalAt": [
+          18,
+          30
+        ],
+        "caseNote": [
+          "亮带与髌骨后缘平行，注意它在骨轮廓外。",
+          "The bright column follows the back of the patella, outside bone."
+        ],
+        "normalNote": [
+          "沿髌骨后缘向下看，未见同样宽的液体柱。",
+          "Following the posterior patellar edge downward reveals no similar broad fluid column."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              21,
+              54,
+              12,
+              37
+            ],
+            [
+              54,
+              82,
+              43,
+              57
+            ],
+            [
+              10,
+              42,
+              6,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "label": "D",
+        "ref": 10,
+        "caseAt": [
+          31,
+          32
+        ],
+        "normalAt": [
+          19,
+          29
+        ],
+        "caseNote": [
+          "亮液中部收窄，下端仍延伸到髌股间隙。",
+          "The column narrows centrally but still reaches the patellofemoral space."
+        ],
+        "normalNote": [
+          "参考层后方亮线贴近髌面，未见同样的局部膨隆。",
+          "The bright line hugs the patellar surface without the same focal bulge."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              21,
+              54,
+              12,
+              39
+            ],
+            [
+              53,
+              80,
+              41,
+              56
+            ],
+            [
+              9,
+              42,
+              5,
+              26
+            ]
+          ]
+        }
+      },
+      {
+        "label": "E",
+        "ref": 11,
+        "caseAt": [
+          31,
+          30
+        ],
+        "normalAt": [
+          20,
+          24
+        ],
+        "caseNote": [
+          "观察髌骨上极附近的细长液带，它与上方隐窝相通。",
+          "A slim fluid stripe by the upper pole continues into the recess above."
+        ],
+        "normalNote": [
+          "上极后方的软组织更靠拢，比较间隙宽度。",
+          "Compare how closely the tissues meet behind the upper pole."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              20,
+              54,
+              12,
+              40
+            ],
+            [
+              52,
+              78,
+              40,
+              56
+            ],
+            [
+              9,
+              42,
+              4,
+              26
+            ]
+          ]
+        }
+      },
+      {
+        "label": "F",
+        "ref": 12,
+        "caseAt": [
+          32,
+          39
+        ],
+        "normalAt": [
+          22,
+          34
+        ],
+        "caseNote": [
+          "较外侧仅余细亮线，不能用这一层推断总体积液量。",
+          "Farther laterally only a fine line remains. One slice cannot establish volume."
+        ],
+        "normalNote": [
+          "髌后软骨和少量关节液都可显亮，不能只看颜色。",
+          "Cartilage and a small amount of joint fluid can both look bright here."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              20,
+              54,
+              12,
+              41
+            ],
+            [
+              52,
+              78,
+              41,
+              56
+            ],
+            [
+              9,
+              42,
+              4,
+              26
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "fluid",
+    "direct": [],
+    "related": [],
+    "title": [
+      "关节积液 · 髌旁隐窝",
+      "Effusion · parapatellar recesses"
+    ],
+    "note": [
+      "先找上方髌骨，再看髌骨两侧的亮液如何沿关节腔延伸。两边扫描序列不同，只比较形态。",
+      "Find the patella at the top, then trace fluid along its sides. Compare shape across different sequences."
+    ],
+    "plane": "axial",
+    "reference": "normal-ax",
+    "source": {
+      "author": "Angoorani et al.",
+      "url": "https://doi.org/10.1002/ccr3.73465",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 4 F–L · T2 FS",
+    "mirrored": true,
+    "frames": [
+      {
+        "label": "F",
+        "ref": 10,
+        "caseAt": [
+          23,
+          37
+        ],
+        "normalAt": [
+          27,
+          37
+        ],
+        "caseNote": [
+          "髌骨下缘内侧出现弯月形亮带。",
+          "A crescent appears by the lower medial margin."
+        ],
+        "normalNote": [
+          "对照仅见较细的弧形边界。",
+          "A thinner curve outlines the margin."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              11,
+              56,
+              17,
+              53
+            ],
+            [
+              87,
+              54,
+              83,
+              48
+            ],
+            [
+              50,
+              30,
+              50,
+              34
+            ]
+          ]
+        }
+      },
+      {
+        "label": "G",
+        "ref": 11,
+        "caseAt": [
+          24,
+          36
+        ],
+        "normalAt": [
+          27,
+          34
+        ],
+        "caseNote": [
+          "亮带沿股骨表面向侧方延长。",
+          "The crescent extends along the femoral surface."
+        ],
+        "normalNote": [
+          "关节边缘没有相似的宽液带。",
+          "No comparably broad fluid band along the edge."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              11,
+              56,
+              17,
+              53
+            ],
+            [
+              87,
+              54,
+              83,
+              49
+            ],
+            [
+              50,
+              30,
+              50,
+              31
+            ]
+          ]
+        }
+      },
+      {
+        "label": "H",
+        "ref": 12,
+        "caseAt": [
+          24,
+          35
+        ],
+        "normalAt": [
+          29,
+          33
+        ],
+        "caseNote": [
+          "内侧亮区呈楔形，另一侧也可见亮线。",
+          "A medial wedge and a thin opposite line are visible."
+        ],
+        "normalNote": [
+          "髌骨下方的亮弧紧贴软骨轮廓。",
+          "The arc closely follows the cartilage contour."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              11,
+              55,
+              17,
+              54
+            ],
+            [
+              87,
+              53,
+              83,
+              49
+            ],
+            [
+              50,
+              28,
+              50,
+              29
+            ]
+          ]
+        }
+      },
+      {
+        "label": "I",
+        "ref": 13,
+        "caseAt": [
+          25,
+          34
+        ],
+        "normalAt": [
+          29,
+          30
+        ],
+        "caseNote": [
+          "亮液从髌骨一侧向周围凹陷铺开。",
+          "Fluid expands into the recess beside the patella."
+        ],
+        "normalNote": [
+          "对应边缘两侧组织相距较近。",
+          "The adjacent tissues remain closer together."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              11,
+              55,
+              17,
+              54
+            ],
+            [
+              87,
+              53,
+              83,
+              50
+            ],
+            [
+              50,
+              26,
+              50,
+              27
+            ]
+          ]
+        }
+      },
+      {
+        "label": "J",
+        "ref": 14,
+        "caseAt": [
+          26,
+          32
+        ],
+        "normalAt": [
+          30,
+          28
+        ],
+        "caseNote": [
+          "髌旁亮区变宽，沿着髌骨后缘转弯。",
+          "The recess widens and curves behind the patella."
+        ],
+        "normalNote": [
+          "关节表面间的亮层仍然较薄。",
+          "The bright layer between surfaces is thin."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              11,
+              54,
+              17,
+              54
+            ],
+            [
+              87,
+              52,
+              83,
+              50
+            ],
+            [
+              50,
+              26,
+              50,
+              26
+            ]
+          ]
+        }
+      },
+      {
+        "label": "K",
+        "ref": 15,
+        "caseAt": [
+          26,
+          30
+        ],
+        "normalAt": [
+          31,
+          26
+        ],
+        "caseNote": [
+          "液体在髌骨内侧缘形成较宽的亮角。",
+          "A wider bright angle forms medially."
+        ],
+        "normalNote": [
+          "内侧边缘没有同样饱满的亮角。",
+          "The medial corner is less distended."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              11,
+              54,
+              17,
+              54
+            ],
+            [
+              87,
+              52,
+              83,
+              50
+            ],
+            [
+              50,
+              26,
+              50,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "label": "L",
+        "ref": 16,
+        "caseAt": [
+          30,
+          26
+        ],
+        "normalAt": [
+          32,
+          24
+        ],
+        "caseNote": [
+          "到髌骨上部仍见较饱满的亮液。",
+          "Fluid remains prominent higher along the patella."
+        ],
+        "normalNote": [
+          "上部隐窝较窄，沿边缘可见细线。",
+          "The upper recess is narrower with a fine rim."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              11,
+              54,
+              17,
+              54
+            ],
+            [
+              87,
+              52,
+              83,
+              50
+            ],
+            [
+              50,
+              26,
+              50,
+              24
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected",
+    "extra": [
+      "effusion"
+    ]
+  },
+  {
+    "id": "pcl",
+    "direct": [
+      "pcltear"
+    ],
+    "related": [
+      "pclavulsion"
+    ],
+    "title": [
+      "后交叉韧带 · 股骨端脱离",
+      "PCL detached at the femur"
+    ],
+    "note": [
+      "只取原图 A 例第一行。沿髁间窝后缘找弯曲暗带，白箭头为原文标记。",
+      "Only subject A, first row. Follow the posterior dark curve. The white arrow is original."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Wilson et al.",
+      "url": "https://doi.org/10.1186/s40634-019-0188-2",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 1 A-i · PD FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "i-1",
+        "ref": 9,
+        "caseAt": [
+          68,
+          48
+        ],
+        "normalAt": [
+          60,
+          49
+        ],
+        "caseNote": [
+          "白箭头所指的股骨端看不到整齐相连的暗带。",
+          "The arrow marks loss of the smooth dark connection at the femur."
+        ],
+        "normalNote": [
+          "股骨后下方有弧形暗边进入窝内。",
+          "A dark curved margin enters the notch."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              22,
+              49,
+              22,
+              39
+            ],
+            [
+              69,
+              72,
+              68,
+              66
+            ],
+            [
+              42,
+              65,
+              43,
+              57
+            ]
+          ]
+        }
+      },
+      {
+        "label": "i-2",
+        "ref": 10,
+        "caseAt": [
+          65,
+          53
+        ],
+        "normalAt": [
+          59,
+          50
+        ],
+        "caseNote": [
+          "向下追踪时，预期弯曲的部位呈杂乱灰影。",
+          "The expected curve is replaced by mixed signal."
+        ],
+        "normalNote": [
+          "后方弯曲的暗带较清楚，可沿弧线追踪。",
+          "A curved posterior band is easier to trace."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              21,
+              49,
+              21,
+              39
+            ],
+            [
+              69,
+              72,
+              68,
+              67
+            ],
+            [
+              41,
+              65,
+              41,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "i-3",
+        "ref": 11,
+        "caseAt": [
+          65,
+          57
+        ],
+        "normalAt": [
+          58,
+          55
+        ],
+        "caseNote": [
+          "靠近胫骨后方可见亮影，不能把它当作完整韧带。",
+          "Bright signal near the posterior tibia does not trace an intact ligament."
+        ],
+        "normalNote": [
+          "在胫骨后方找向下转折的暗带末段。",
+          "Look for the end of the band curving down toward the tibia."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              20,
+              50,
+              21,
+              40
+            ],
+            [
+              69,
+              72,
+              69,
+              66
+            ],
+            [
+              40,
+              65,
+              40,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "ramp",
+    "direct": [
+      "mmramp"
+    ],
+    "related": [],
+    "title": [
+      "内侧半月板后角 · 连接处撕裂",
+      "Medial posterior horn · ramp lesion"
+    ],
+    "note": [
+      "白箭头是论文标记。看黑色后角与后面关节囊相接的角落。",
+      "Original arrows indicate the peripheral corner where the posterior horn meets the capsule."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Taneja et al.",
+      "url": "https://doi.org/10.1186/s13244-021-01080-9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 5 a–c · T2 FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "a",
+        "ref": 5,
+        "caseAt": [
+          66,
+          60
+        ],
+        "normalAt": [
+          63,
+          59
+        ],
+        "caseNote": [
+          "箭头尖下方可见细亮缝，靠近后角上表面。",
+          "A fine cleft lies just under the arrow near the superior surface."
+        ],
+        "normalNote": [
+          "后角为深色楔形，上缘贴着弧面。",
+          "The dark posterior wedge follows the curved surface."
+        ],
+        "fit": {
+          "type": "m",
+          "points": [
+            [
+              20,
+              63,
+              33,
+              64
+            ],
+            [
+              67,
+              62,
+              70,
+              66
+            ],
+            [
+              47,
+              66,
+              50,
+              62
+            ]
+          ]
+        }
+      },
+      {
+        "label": "b",
+        "ref": 4,
+        "caseAt": [
+          66,
+          56
+        ],
+        "normalAt": [
+          65,
+          61
+        ],
+        "caseNote": [
+          "后角外周与后方组织之间仍见亮线。",
+          "A bright line separates the peripheral horn from tissue behind it."
+        ],
+        "normalNote": [
+          "后缘暗角与周围组织紧密相接。",
+          "The dark corner closely meets adjacent tissue."
+        ],
+        "fit": {
+          "type": "m",
+          "points": [
+            [
+              21,
+              61,
+              33,
+              65
+            ],
+            [
+              67,
+              59,
+              70,
+              66
+            ],
+            [
+              48,
+              61,
+              50,
+              62
+            ]
+          ]
+        }
+      },
+      {
+        "label": "c",
+        "ref": 3,
+        "caseAt": [
+          73,
+          55
+        ],
+        "normalAt": [
+          68,
+          61
+        ],
+        "caseNote": [
+          "亮线到达后角上缘，注意它与后方关节囊的关系。",
+          "The line reaches the upper margin next to the capsule."
+        ],
+        "normalNote": [
+          "对照后角仍为紧凑的暗三角。",
+          "The posterior horn remains a compact dark triangle."
+        ],
+        "fit": {
+          "type": "m",
+          "points": [
+            [
+              24,
+              60,
+              34,
+              65
+            ],
+            [
+              75,
+              60,
+              70,
+              66
+            ],
+            [
+              52,
+              60,
+              50,
+              62
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "ml",
+    "direct": [
+      "ml"
+    ],
+    "related": [
+      "mlposterior"
+    ],
+    "title": [
+      "外侧半月板 · 后角撕裂",
+      "Lateral meniscus · posterior horn tear"
+    ],
+    "note": [
+      "只取术前一排，比较后角内的亮线。该病例未用来判定放射状撕裂或后根断裂。",
+      "Preoperative row only. Inspect bright lines in the posterior horn. This example does not establish a radial or root tear."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Ebert et al.",
+      "url": "https://doi.org/10.1016/j.jor.2025.08.015",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 3 1A–1E · T2 FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "1A",
+        "ref": 20,
+        "caseAt": [
+          72,
+          44
+        ],
+        "normalAt": [
+          68,
+          56
+        ],
+        "caseNote": [
+          "虚线箭头下的后角有一小块较亮的灰影。",
+          "A paler focus sits beneath the dashed arrow."
+        ],
+        "normalNote": [
+          "后角外缘较暗，呈紧凑的小楔形。",
+          "The outer horn appears as a compact dark wedge."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              12,
+              50,
+              30,
+              62
+            ],
+            [
+              80,
+              51,
+              70,
+              63
+            ],
+            [
+              53,
+              41,
+              53,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "1B",
+        "ref": 19,
+        "caseAt": [
+          76,
+          46
+        ],
+        "normalAt": [
+          68,
+          55
+        ],
+        "caseNote": [
+          "三角标记下方出现短亮线。",
+          "A short bright line appears below the arrowhead."
+        ],
+        "normalNote": [
+          "后角暗区上缘清楚。",
+          "The upper border of the horn is distinct."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              12,
+              50,
+              30,
+              62
+            ],
+            [
+              80,
+              51,
+              70,
+              63
+            ],
+            [
+              53,
+              42,
+              53,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "1C",
+        "ref": 18,
+        "caseAt": [
+          78,
+          45
+        ],
+        "normalAt": [
+          68,
+          55
+        ],
+        "caseNote": [
+          "亮线伸进后角，使暗色轮廓不均匀。",
+          "The line extends into the horn, interrupting its dark appearance."
+        ],
+        "normalNote": [
+          "看后角内部，颜色相对均匀。",
+          "The interior of the horn looks more uniform."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              10,
+              50,
+              29,
+              63
+            ],
+            [
+              81,
+              51,
+              70,
+              63
+            ],
+            [
+              53,
+              42,
+              53,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "1D",
+        "ref": 17,
+        "caseAt": [
+          81,
+          44
+        ],
+        "normalAt": [
+          65,
+          55
+        ],
+        "caseNote": [
+          "长箭头指向外周的液体样亮缝。",
+          "The long arrow indicates a peripheral fluid-like cleft."
+        ],
+        "normalNote": [
+          "亮线主要在关节面，后角保留暗色。",
+          "The surface is bright but the horn remains dark."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              10,
+              50,
+              29,
+              63
+            ],
+            [
+              81,
+              51,
+              70,
+              63
+            ],
+            [
+              53,
+              42,
+              53,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "1E",
+        "ref": 16,
+        "caseAt": [
+          82,
+          43
+        ],
+        "normalAt": [
+          64,
+          55
+        ],
+        "caseNote": [
+          "靠近后缘仍有裂隙样亮影，联合前面几层看。",
+          "The cleft persists posteriorly. Compare the preceding slices."
+        ],
+        "normalNote": [
+          "后角逐渐变窄，轮廓仍较平整。",
+          "The posterior horn narrows with a smooth outline."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              10,
+              50,
+              29,
+              63
+            ],
+            [
+              81,
+              51,
+              70,
+              63
+            ],
+            [
+              53,
+              42,
+              53,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "deep",
+    "direct": [
+      "mcldeep",
+      "marrow"
+    ],
+    "related": [],
+    "title": [
+      "内侧副韧带深层损伤与股骨内侧髁水肿",
+      "Deep MCL injury and medial femoral edema"
+    ],
+    "note": [
+      "同一病例的两个相邻层面。a 用黄箭头定位韧带间的液体，b 用星号定位附着点旁的骨内水肿。",
+      "Adjacent planes in one case. The yellow arrows in a locate fluid between ligament layers. The star in b marks marrow edema by the attachment."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Willinger et al.",
+      "url": "https://doi.org/10.1007/s00167-021-06514-x",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 1 a–b · PD FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "a",
+        "ref": 13,
+        "caseAt": [
+          13,
+          46
+        ],
+        "normalAt": [
+          18,
+          48
+        ],
+        "caseNote": [
+          "黄箭头之间有亮缝，将浅层和深层暗带隔开。",
+          "Fluid between the yellow arrows separates the superficial and deep bands."
+        ],
+        "normalNote": [
+          "股骨内侧暗带靠近骨面，层间没有同样宽的亮缝。",
+          "The medial band lies close to bone without a broad fluid cleft."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              15,
+              62,
+              25,
+              66
+            ],
+            [
+              91,
+              56,
+              83,
+              62
+            ],
+            [
+              51,
+              50,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "b",
+        "ref": 14,
+        "caseAt": [
+          16,
+          47
+        ],
+        "normalAt": [
+          22,
+          49
+        ],
+        "caseNote": [
+          "星号旁的亮区转到股骨内侧髁骨内，是伴随水肿。",
+          "The asterisk marks associated edema inside the medial condyle."
+        ],
+        "normalNote": [
+          "对照附着点旁的骨髓暗且较均匀。",
+          "Marrow near the attachment is relatively uniform."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              18,
+              61,
+              24,
+              66
+            ],
+            [
+              92,
+              56,
+              84,
+              62
+            ],
+            [
+              52,
+              49,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "superficial",
+    "direct": [],
+    "related": [
+      "mcltear"
+    ],
+    "title": [
+      "内侧副韧带浅层胫骨端损伤",
+      "Superficial MCL injury at the tibia"
+    ],
+    "note": [
+      "本组为胫骨侧Ⅱ度损伤，不能代表条目所述的近端完全撕裂。蓝箭头指浅层。",
+      "This grade II tibial injury differs from a complete proximal tear. Blue arrows mark the superficial layer."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Willinger et al.",
+      "url": "https://doi.org/10.1007/s00167-021-06514-x",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 2 a–b · PD FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "a",
+        "ref": 12,
+        "caseAt": [
+          25,
+          86
+        ],
+        "normalAt": [
+          26,
+          84
+        ],
+        "caseNote": [
+          "蓝箭头指向胫骨旁浅层，周围可见高信号。",
+          "Blue arrows indicate high signal around the superficial tibial portion."
+        ],
+        "normalNote": [
+          "胫骨内侧长暗带与骨缘大致平行。",
+          "A long dark band parallels the tibial edge."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              19,
+              54,
+              25,
+              65
+            ],
+            [
+              91,
+              52,
+              81,
+              62
+            ],
+            [
+              55,
+              43,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "b",
+        "ref": 13,
+        "caseAt": [
+          33,
+          87
+        ],
+        "normalAt": [
+          27,
+          84
+        ],
+        "caseNote": [
+          "胫骨侧亮影延续，上方黄箭头另指深层损伤。",
+          "Tibial signal persists. Yellow arrows above show deep injury."
+        ],
+        "normalNote": [
+          "沿胫骨内侧向下看，暗带周围没有同样大片亮影。",
+          "No comparable broad bright zone surrounds the distal band."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              20,
+              63,
+              25,
+              66
+            ],
+            [
+              91,
+              59,
+              83,
+              62
+            ],
+            [
+              55,
+              48,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "mdisc",
+    "direct": [],
+    "related": [
+      "mmhorizontal"
+    ],
+    "title": [
+      "盘状内侧半月板 · 体部水平撕裂",
+      "Discoid medial meniscus · horizontal body tear"
+    ],
+    "note": [
+      "原图为特殊的盘状半月板，裂隙在体部。与常规后角水平撕裂位置不同。",
+      "This horizontal tear involves a discoid body, not the usual posterior horn location."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Hodge et al.",
+      "url": "https://doi.org/10.7759/cureus.113879",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 1 A–C",
+    "mirrored": true,
+    "frames": [
+      {
+        "label": "A",
+        "ref": 11,
+        "caseAt": [
+          37,
+          57
+        ],
+        "normalAt": [
+          29,
+          60
+        ],
+        "caseNote": [
+          "关节间的暗带较宽，向膝中心伸得更远。",
+          "A broad dark band extends farther centrally."
+        ],
+        "normalNote": [
+          "内侧暗楔向中心逐渐变尖。",
+          "The medial wedge tapers centrally."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              24,
+              61,
+              26,
+              64
+            ],
+            [
+              78,
+              64,
+              78,
+              61
+            ],
+            [
+              51,
+              51,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "ref": 12,
+        "caseAt": [
+          36,
+          57
+        ],
+        "normalAt": [
+          28,
+          61
+        ],
+        "caseNote": [
+          "宽带在中层仍连续，内部有细横线。",
+          "A thin line crosses the persistent broad slab."
+        ],
+        "normalNote": [
+          "暗色组织较局限，内缘较薄。",
+          "The dark tissue is shorter with a fine inner margin."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              23,
+              61,
+              25,
+              65
+            ],
+            [
+              77,
+              64,
+              81,
+              62
+            ],
+            [
+              50,
+              51,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "C",
+        "ref": 13,
+        "caseAt": [
+          40,
+          57
+        ],
+        "normalAt": [
+          28,
+          61
+        ],
+        "caseNote": [
+          "靠近游离缘可见横向亮缝，注意它在暗带内部。",
+          "A horizontal cleft approaches the free edge inside the band."
+        ],
+        "normalNote": [
+          "参考侧楔形变窄，亮线主要贴在表面。",
+          "The wedge narrows, with bright signal mostly on the surface."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              23,
+              61,
+              25,
+              66
+            ],
+            [
+              77,
+              64,
+              83,
+              62
+            ],
+            [
+              50,
+              51,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "ldisc",
+    "direct": [],
+    "related": [
+      "mlhorizontal"
+    ],
+    "title": [
+      "盘状外侧半月板 · 水平撕裂",
+      "Discoid lateral meniscus · horizontal tear"
+    ],
+    "note": [
+      "原文描述体部水平撕裂。此组展示形态和裂隙，未证实伴发囊肿。",
+      "The article describes a horizontal body tear. This series does not establish an associated cyst."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Lu et al.",
+      "url": "https://doi.org/10.3390/bioengineering13091063",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 1 a–c",
+    "mirrored": true,
+    "frames": [
+      {
+        "label": "a",
+        "ref": 11,
+        "caseAt": [
+          71,
+          57
+        ],
+        "normalAt": [
+          73,
+          59
+        ],
+        "caseNote": [
+          "外侧半月板是伸向中心的较宽暗条。",
+          "The lateral meniscus forms a broad central extension."
+        ],
+        "normalNote": [
+          "外侧半月板呈较短的暗楔。",
+          "The lateral meniscus forms a shorter wedge."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              25,
+              60,
+              26,
+              64
+            ],
+            [
+              79,
+              60,
+              78,
+              61
+            ],
+            [
+              51,
+              50,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "b",
+        "ref": 12,
+        "caseAt": [
+          71,
+          54
+        ],
+        "normalAt": [
+          72,
+          59
+        ],
+        "caseNote": [
+          "中间层仍能看到较厚暗条，内有细横线。",
+          "A fine line runs inside the broad midbody."
+        ],
+        "normalNote": [
+          "靠中心的边缘薄，和软骨分界清楚。",
+          "The inner edge is thin and distinct from cartilage."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              25,
+              60,
+              25,
+              65
+            ],
+            [
+              79,
+              60,
+              81,
+              62
+            ],
+            [
+              51,
+              50,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "c",
+        "ref": 13,
+        "caseAt": [
+          70,
+          54
+        ],
+        "normalAt": [
+          72,
+          59
+        ],
+        "caseNote": [
+          "后一层仍见宽的体部，横向信号延续。",
+          "The broad body and horizontal signal persist posteriorly."
+        ],
+        "normalNote": [
+          "正常暗楔在内缘收窄，未见同样宽的组织桥。",
+          "The wedge tapers without the broad tissue bridge."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              25,
+              60,
+              25,
+              66
+            ],
+            [
+              79,
+              60,
+              83,
+              62
+            ],
+            [
+              51,
+              50,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "oa",
+    "direct": [
+      "oa"
+    ],
+    "related": [],
+    "title": [
+      "骨关节炎 · 内侧关节间隙",
+      "Osteoarthritis · medial joint space"
+    ],
+    "note": [
+      "公开病例只标明骨关节炎。比较内侧间隙和骨缘形态，不能用两人的非负重片测量狭窄程度。",
+      "Source diagnosis is osteoarthritis. Compare the medial rim and space qualitatively across unloaded exams."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Ptrump16",
+      "url": "https://commons.wikimedia.org/wiki/File:Knee_MRI_osteoarthritis_t2_tse_fs_cor_320.ogg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "figure": "T2 FS · 8–13",
+    "mirrored": true,
+    "frames": [
+      {
+        "label": "8",
+        "ref": 9,
+        "caseAt": [
+          28,
+          62
+        ],
+        "normalAt": [
+          33,
+          60
+        ],
+        "caseNote": [
+          "先找内侧平台前缘，骨面间的细线较窄。",
+          "Find the thin line between surfaces at the anterior medial rim."
+        ],
+        "normalNote": [
+          "前缘的弧形覆盖层较清楚。",
+          "The curved surface layer is distinct anteriorly."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              13,
+              63,
+              30,
+              62
+            ],
+            [
+              70,
+              63,
+              73,
+              62
+            ],
+            [
+              41,
+              56,
+              50,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "9",
+        "ref": 10,
+        "caseAt": [
+          20,
+          60
+        ],
+        "normalAt": [
+          29,
+          60
+        ],
+        "caseNote": [
+          "平台边缘有小台阶样转折。",
+          "A small step is visible at the plateau margin."
+        ],
+        "normalNote": [
+          "对照边缘转折较平滑。",
+          "The reference rim curves smoothly."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              13,
+              63,
+              28,
+              63
+            ],
+            [
+              70,
+              63,
+              76,
+              61
+            ],
+            [
+              41,
+              56,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "10",
+        "ref": 11,
+        "caseAt": [
+          16,
+          59
+        ],
+        "normalAt": [
+          26,
+          60
+        ],
+        "caseNote": [
+          "内侧骨缘向外突出，沿关节线看更清楚。",
+          "The medial rim projects outward along the joint line."
+        ],
+        "normalNote": [
+          "对应骨缘接近圆弧。",
+          "The corresponding rim is rounded."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              13,
+              63,
+              26,
+              64
+            ],
+            [
+              70,
+              63,
+              78,
+              61
+            ],
+            [
+              41,
+              56,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "11",
+        "ref": 12,
+        "caseAt": [
+          22,
+          60
+        ],
+        "normalAt": [
+          28,
+          60
+        ],
+        "caseNote": [
+          "内侧两骨面贴近，外侧可见较亮间隙。",
+          "Medial surfaces are close, with a brighter lateral space."
+        ],
+        "normalNote": [
+          "两骨面之间仍有可辨的覆盖层。",
+          "A surface layer is distinct between the bones."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              13,
+              63,
+              25,
+              65
+            ],
+            [
+              70,
+              63,
+              81,
+              62
+            ],
+            [
+              41,
+              56,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "12",
+        "ref": 13,
+        "caseAt": [
+          22,
+          60
+        ],
+        "normalAt": [
+          27,
+          61
+        ],
+        "caseNote": [
+          "接近髁间窝时内侧间隙仍显得窄。",
+          "The medial space remains thin near the notch."
+        ],
+        "normalNote": [
+          "内侧覆盖层仍有清楚的细弧。",
+          "A fine medial arc persists."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              13,
+              63,
+              25,
+              66
+            ],
+            [
+              70,
+              63,
+              83,
+              62
+            ],
+            [
+              41,
+              56,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "13",
+        "ref": 14,
+        "caseAt": [
+          20,
+          61
+        ],
+        "normalAt": [
+          29,
+          61
+        ],
+        "caseNote": [
+          "向后观察内侧平台，骨缘起伏仍可见。",
+          "The medial rim remains uneven posteriorly."
+        ],
+        "normalNote": [
+          "后方边缘与覆盖层较平顺。",
+          "The posterior margin and surface appear smoother."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              13,
+              63,
+              24,
+              66
+            ],
+            [
+              70,
+              63,
+              84,
+              62
+            ],
+            [
+              41,
+              56,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "medialbucket",
+    "direct": [
+      "mmbucket"
+    ],
+    "related": [],
+    "title": [
+      "内侧半月板桶柄样撕裂",
+      "Medial bucket-handle tear"
+    ],
+    "note": [
+      "原图为同一左膝术前的相邻两层。看关节前部异常的角状暗带。",
+      "Two successive preoperative sections of one left knee. Look for the abnormal anterior horn-like band."
+    ],
+    "plane": "axial",
+    "reference": "normal-ax",
+    "source": {
+      "author": "Pereira et al.",
+      "url": "https://doi.org/10.1055/s-0045-1809336",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 5 A–B · T2 SPAIR",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "A",
+        "ref": 6,
+        "caseAt": [
+          42,
+          32
+        ],
+        "normalAt": [
+          42,
+          32
+        ],
+        "caseNote": [
+          "白箭头下方有突入前方的暗影，星号标出 V 形征。",
+          "A protruding dark band is visible below the arrow. The star marks a V sign."
+        ],
+        "normalNote": [
+          "前缘弧线较平滑，没有相同的角状突起。",
+          "The anterior curve is smoother without the same projection."
+        ],
+        "fit": {
+          "type": "t",
+          "points": [
+            [
+              19,
+              52,
+              23,
+              51
+            ],
+            [
+              83,
+              53,
+              88,
+              56
+            ],
+            [
+              49,
+              69,
+              54,
+              66
+            ]
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "ref": 7,
+        "caseAt": [
+          38,
+          23
+        ],
+        "normalAt": [
+          40,
+          29
+        ],
+        "caseNote": [
+          "下一层 V 形征消失，箭头下的角状暗影仍在。",
+          "The V sign disappears but the horn-like band persists."
+        ],
+        "normalNote": [
+          "对照前部轮廓随层面变圆，没有向前的长暗角。",
+          "The anterior contour rounds without an elongated horn."
+        ],
+        "fit": {
+          "type": "t",
+          "points": [
+            [
+              16,
+              51,
+              21,
+              51
+            ],
+            [
+              88,
+              53,
+              87,
+              55
+            ],
+            [
+              49,
+              70,
+              54,
+              65
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "root",
+    "direct": [
+      "mlroot"
+    ],
+    "related": [],
+    "title": [
+      "外侧半月板后根撕裂",
+      "Lateral posterior root tear"
+    ],
+    "note": [
+      "原文为术前连续两个矢状面，间隔 10 毫米。看虚线内缺少正常暗三角的“幽灵征”。",
+      "The two preoperative sagittal planes are 10 mm apart. Look for a missing wedge inside the dotted outline."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Tamura et al.",
+      "url": "https://doi.org/10.1155/2022/9776388",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 3 c–d · pre-op",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "c",
+        "ref": 16,
+        "caseAt": [
+          72,
+          59
+        ],
+        "normalAt": [
+          64,
+          55
+        ],
+        "caseNote": [
+          "白箭头上方的虚线内仅见淡影，暗色后角不清。",
+          "A pale ghost replaces the dark posterior wedge above the arrow."
+        ],
+        "normalNote": [
+          "在关节后部找紧贴胫骨的暗楔。",
+          "Find the dark posterior wedge against the tibia."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              21,
+              60,
+              43,
+              61
+            ],
+            [
+              82,
+              62,
+              70,
+              63
+            ],
+            [
+              54,
+              55,
+              56,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "d",
+        "ref": 19,
+        "caseAt": [
+          78,
+          52
+        ],
+        "normalAt": [
+          68,
+          55
+        ],
+        "caseNote": [
+          "沿后根向外看，虚线区域内仍缺少正常的暗三角。",
+          "Farther out the outlined region still lacks a dark triangle."
+        ],
+        "normalNote": [
+          "靠外层后角轮廓变宽，三角形仍可辨。",
+          "The wedge broadens farther out but remains visible."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              18,
+              50,
+              42,
+              61
+            ],
+            [
+              84,
+              53,
+              70,
+              63
+            ],
+            [
+              52,
+              47,
+              56,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "tracking",
+    "direct": [
+      "maltracking"
+    ],
+    "related": [],
+    "title": [
+      "髌骨外移 · 伸膝位",
+      "Lateral maltracking in extension"
+    ],
+    "note": [
+      "仅取伸膝同一时刻的三个采集层，从上到下看。参考膝的屈伸角度可能不同。",
+      "Three acquired levels at the same instant in extension, top to bottom. Flexion angles may differ."
+    ],
+    "plane": "axial",
+    "reference": "normal-ax",
+    "source": {
+      "author": "Frings et al.",
+      "url": "https://doi.org/10.3390/diagnostics12112761",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 5 · t4 · 1–3",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "t4-1",
+        "ref": 16,
+        "caseAt": [
+          70,
+          26
+        ],
+        "normalAt": [
+          51,
+          16
+        ],
+        "caseNote": [
+          "看髌骨中心，位置偏向股骨外侧。",
+          "The patella sits toward the lateral edge of the femur."
+        ],
+        "normalNote": [
+          "髌骨较居中，后面薄亮弧跨过滑车中央。",
+          "The patella is more central above the bright trochlear arc."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              27,
+              53,
+              17,
+              54
+            ],
+            [
+              75,
+              49,
+              83,
+              50
+            ],
+            [
+              52,
+              33,
+              50,
+              24
+            ]
+          ]
+        }
+      },
+      {
+        "label": "t4-2",
+        "ref": 12,
+        "caseAt": [
+          67,
+          24
+        ],
+        "normalAt": [
+          51,
+          18
+        ],
+        "caseNote": [
+          "髌骨下部仍偏外，和滑车沟中心错开。",
+          "The lower patella remains offset from the groove."
+        ],
+        "normalNote": [
+          "参考侧髌骨后缘与滑车凹陷较相合。",
+          "The posterior outline follows the trochlear hollow more closely."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              22,
+              53,
+              17,
+              54
+            ],
+            [
+              76,
+              49,
+              83,
+              49
+            ],
+            [
+              50,
+              32,
+              50,
+              29
+            ]
+          ]
+        }
+      },
+      {
+        "label": "t4-3",
+        "ref": 8,
+        "caseAt": [
+          51,
+          32
+        ],
+        "normalAt": [
+          52,
+          29
+        ],
+        "caseNote": [
+          "再往下已接近髁间窝，不能用这一层测髌骨偏移。",
+          "The notch comes into view. This level cannot measure patellar offset."
+        ],
+        "normalNote": [
+          "在更低的层面髌骨同样逐渐离开画面。",
+          "The patella also leaves the plane inferiorly."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              21,
+              55,
+              17,
+              50
+            ],
+            [
+              76,
+              50,
+              81,
+              46
+            ],
+            [
+              50,
+              38,
+              51,
+              42
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "medroot",
+    "direct": [
+      "mmroot"
+    ],
+    "related": [
+      "mmradial"
+    ],
+    "title": [
+      "内侧半月板后根断裂与外突",
+      "Medial root tear and extrusion"
+    ],
+    "note": [
+      "从后根切到体部。白箭头指后根放射状裂口，红箭头指半月板体部向外突出。",
+      "Move from the posterior radial root tear at the white arrow to body extrusion at the red arrow."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Spinnato et al.",
+      "url": "https://doi.org/10.3390/clinpract15060109",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 6 a–b · PD FS",
+    "mirrored": true,
+    "frames": [
+      {
+        "label": "a",
+        "ref": 17,
+        "caseAt": [
+          35,
+          61
+        ],
+        "normalAt": [
+          38,
+          61
+        ],
+        "caseNote": [
+          "后根附着处可见亮缺口，与旁边深色半月板中断。",
+          "A bright defect interrupts the dark meniscus at its attachment."
+        ],
+        "normalNote": [
+          "靠髁间窝的后角呈较连续的暗影。",
+          "The horn is more continuous near the notch."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              17,
+              66,
+              24,
+              66
+            ],
+            [
+              74,
+              62,
+              85,
+              62
+            ],
+            [
+              41,
+              58,
+              51,
+              57
+            ]
+          ]
+        }
+      },
+      {
+        "label": "b",
+        "ref": 13,
+        "caseAt": [
+          22,
+          62
+        ],
+        "normalAt": [
+          27,
+          61
+        ],
+        "caseNote": [
+          "半月板体部伸到胫骨平台边缘以外。",
+          "The meniscal body extends past the plateau rim."
+        ],
+        "normalNote": [
+          "对照暗楔更靠近平台的覆盖范围内。",
+          "The dark wedge stays closer to the plateau."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              23,
+              66,
+              25,
+              66
+            ],
+            [
+              83,
+              62,
+              83,
+              62
+            ],
+            [
+              51,
+              56,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "flake",
+    "direct": [
+      "patelladislocation",
+      "osteochondral"
+    ],
+    "related": [],
+    "title": [
+      "髌骨脱位后 · 骨软骨片脱落",
+      "Osteochondral fragment after patellar dislocation"
+    ],
+    "note": [
+      "同一右膝。第一处星号标出脱落的碎片，下一张的双星号标出髌骨缺损区。",
+      "One right knee. A single star marks the displaced fragment and two stars the patellar donor site."
+    ],
+    "plane": "axial",
+    "reference": "normal-ax",
+    "source": {
+      "author": "Swietek et al.",
+      "url": "https://doi.org/10.1002/jeo2.70981",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 1 a–b",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "a",
+        "ref": 10,
+        "caseAt": [
+          31,
+          34
+        ],
+        "normalAt": [
+          29,
+          32
+        ],
+        "caseNote": [
+          "沿亮液内缘找暗色薄片，它和周围的软骨面分离。",
+          "A thin dark fragment is separated from the surface by fluid."
+        ],
+        "normalNote": [
+          "周围可以看到连续的弧面，没有相似游离片。",
+          "The curve continues without a similar isolated fragment."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              27,
+              51,
+              17,
+              53
+            ],
+            [
+              74,
+              51,
+              83,
+              48
+            ],
+            [
+              49,
+              31,
+              50,
+              34
+            ]
+          ]
+        }
+      },
+      {
+        "label": "b",
+        "ref": 13,
+        "caseAt": [
+          46,
+          20
+        ],
+        "normalAt": [
+          47,
+          18
+        ],
+        "caseNote": [
+          "双星号在髌骨内侧关节面缺损附近，位置已不同。",
+          "The double star marks the medial patellar defect at a different level."
+        ],
+        "normalNote": [
+          "髌骨后面的软骨轮廓较完整，表面相对平顺。",
+          "The cartilage behind the patella has a smoother contour."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              25,
+              50,
+              17,
+              54
+            ],
+            [
+              72,
+              50,
+              83,
+              50
+            ],
+            [
+              48,
+              30,
+              50,
+              27
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "baker",
+    "direct": [
+      "baker"
+    ],
+    "related": [],
+    "title": [
+      "腘窝囊肿 · 后内侧",
+      "Baker cyst · posteromedial recess"
+    ],
+    "note": [
+      "原文为一例破裂的腘窝囊肿。两张均取自右膝，观察后内侧的液体囊袋与邻近暗色组织。",
+      "A ruptured Baker cyst in one right knee. Follow the posteromedial fluid pocket between darker tissues."
+    ],
+    "plane": "axial",
+    "reference": "normal-ax",
+    "source": {
+      "author": "Kim et al.",
+      "url": "https://doi.org/10.5334/jbsr.3258",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 1 A–B · T2",
+    "mirrored": true,
+    "frames": [
+      {
+        "label": "A",
+        "ref": 12,
+        "caseAt": [
+          22,
+          76
+        ],
+        "normalAt": [
+          24,
+          77
+        ],
+        "caseNote": [
+          "关节后方有边界清楚的亮液囊袋，内侧较宽。",
+          "A defined bright pocket widens behind the medial joint."
+        ],
+        "normalNote": [
+          "对应后缘仅有较薄的间隙，未见类似饱满囊袋。",
+          "A thinner interval without a similarly full pocket."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              28,
+              70,
+              28,
+              75
+            ],
+            [
+              72,
+              67,
+              73,
+              67
+            ],
+            [
+              51,
+              56,
+              51,
+              58
+            ]
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "ref": 9,
+        "caseAt": [
+          21,
+          77
+        ],
+        "normalAt": [
+          22,
+          74
+        ],
+        "caseNote": [
+          "在原白箭头和三角之间可见亮液沿间隙延伸。",
+          "Fluid tracks between the original arrow and arrowhead."
+        ],
+        "normalNote": [
+          "后内侧轮廓相贴，没有同样宽的液体带。",
+          "The posteromedial margins remain close without a wide fluid band."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              28,
+              76,
+              28,
+              70
+            ],
+            [
+              72,
+              70,
+              71,
+              60
+            ],
+            [
+              51,
+              54,
+              51,
+              51
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "loose",
+    "direct": [
+      "chondromatosis"
+    ],
+    "related": [],
+    "title": [
+      "滑膜软骨瘤病 · 多发游离体",
+      "Synovial chondromatosis · loose bodies"
+    ],
+    "note": [
+      "红箭头由作者标出。先看髌骨上方的团块，再到髌骨下方找类似结节。",
+      "Follow the authors’ red arrows from the suprapatellar nodules to a second site below the patella."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Goyal et al.",
+      "url": "https://doi.org/10.7759/cureus.56901",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 2 A–B · T2",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "A",
+        "ref": 14,
+        "caseAt": [
+          21,
+          20
+        ],
+        "normalAt": [
+          17,
+          15
+        ],
+        "caseNote": [
+          "髌骨上方可见数个成串的暗色小结节。",
+          "Several dark nodules cluster above the patella."
+        ],
+        "normalNote": [
+          "髌骨上缘的组织边界较平整，未见同样结节串。",
+          "The superior margin is smoother without a similar cluster."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              29,
+              49,
+              21,
+              40
+            ],
+            [
+              72,
+              84,
+              70,
+              64
+            ],
+            [
+              49,
+              71,
+              41,
+              57
+            ]
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "ref": 12,
+        "caseAt": [
+          22,
+          70
+        ],
+        "normalAt": [
+          24,
+          55
+        ],
+        "caseNote": [
+          "髌骨下方也有圆形结节影，与上方病灶分开。",
+          "Rounded nodules also appear below the patella, separate from the upper group."
+        ],
+        "normalNote": [
+          "髌下区较均匀，没有相同成团的圆影。",
+          "The tissue below the patella is more uniform."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              27,
+              45,
+              22,
+              40
+            ],
+            [
+              68,
+              79,
+              70,
+              66
+            ],
+            [
+              42,
+              62,
+              41,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "patellar",
+    "direct": [],
+    "related": [
+      "cartPatella"
+    ],
+    "title": [
+      "髌骨软骨软化 · 治疗前",
+      "Patellar chondromalacia before treatment"
+    ],
+    "note": [
+      "原图只取同一患者治疗前第 3–5 层。可观察髌后软骨信号，不能当作全层裂隙病例。",
+      "Pretreatment slices 3–5 only. The source describes chondromalacia, not a documented full-depth fissure."
+    ],
+    "plane": "axial",
+    "reference": "normal-ax",
+    "source": {
+      "author": "Pak et al.",
+      "url": "https://doi.org/10.1371/journal.pone.0064569",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 2 A,C,E · T2",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "3/16",
+        "ref": 15,
+        "caseAt": [
+          68,
+          22
+        ],
+        "normalAt": [
+          65,
+          18
+        ],
+        "caseNote": [
+          "绿色箭头指向髌骨后方局部变亮的软骨带。",
+          "The green arrow indicates focal signal behind the patella."
+        ],
+        "normalNote": [
+          "参考侧上部亮带顺着关节面弯曲。",
+          "The superior band follows the curved joint."
+        ],
+        "fit": {
+          "type": "a",
+          "points": [
+            [
+              26,
+              69,
+              28,
+              75
+            ],
+            [
+              72,
+              71,
+              72,
+              68
+            ],
+            [
+              52,
+              24,
+              50,
+              25
+            ]
+          ]
+        }
+      },
+      {
+        "label": "4/16",
+        "ref": 13,
+        "caseAt": [
+          68,
+          22
+        ],
+        "normalAt": [
+          65,
+          19
+        ],
+        "caseNote": [
+          "同一区域亮弧厚薄有变化，看绿色箭头尖端。",
+          "The arc varies in thickness near the green arrow tip."
+        ],
+        "normalNote": [
+          "相应的软骨弧线连续，表面较平。",
+          "The corresponding arc is continuous with a smoother surface."
+        ],
+        "fit": {
+          "type": "a",
+          "points": [
+            [
+              26,
+              69,
+              28,
+              75
+            ],
+            [
+              72,
+              71,
+              72,
+              68
+            ],
+            [
+              52,
+              24,
+              50,
+              27
+            ]
+          ]
+        }
+      },
+      {
+        "label": "5/16",
+        "ref": 11,
+        "caseAt": [
+          68,
+          22
+        ],
+        "normalAt": [
+          65,
+          21
+        ],
+        "caseNote": [
+          "往下看局部信号仍不均匀，单靠亮度不能判断缺损深度。",
+          "Signal remains uneven. Brightness cannot measure depth."
+        ],
+        "normalNote": [
+          "下部关节面随滑车沟弯曲，边缘仍可追踪。",
+          "The lower surface curves with the groove and remains traceable."
+        ],
+        "fit": {
+          "type": "a",
+          "points": [
+            [
+              26,
+              69,
+              28,
+              74
+            ],
+            [
+              72,
+              71,
+              73,
+              65
+            ],
+            [
+              52,
+              24,
+              50,
+              31
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "plica",
+    "direct": [],
+    "related": [
+      "plica"
+    ],
+    "title": [
+      "髌下皱襞撕裂 · 斜矢状位",
+      "Infrapatellar plica tear · oblique sagittal"
+    ],
+    "note": [
+      "原图为斜矢状位，健康侧为常规矢状位，角度有差异。撕裂和单纯增厚的表现不同。",
+      "The case is oblique sagittal, the reference standard sagittal. A tear differs from isolated thickening."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Singh et al.",
+      "url": "https://doi.org/10.4102/sajr.v25i1.1973",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 8 a–b · oblique PD FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "a",
+        "ref": 11,
+        "caseAt": [
+          28,
+          53
+        ],
+        "normalAt": [
+          24,
+          51
+        ],
+        "caseNote": [
+          "原白箭头下有一小片不规则亮液，位于髌骨下方。",
+          "Irregular fluid lies just under the white arrow below the patella."
+        ],
+        "normalNote": [
+          "参考脂肪垫内没有相同形状的液体区。",
+          "No similar fluid pocket in the reference fat pad."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              29,
+              40,
+              21,
+              40
+            ],
+            [
+              80,
+              62,
+              69,
+              66
+            ],
+            [
+              54,
+              55,
+              40,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "b",
+        "ref": 12,
+        "caseAt": [
+          33,
+          57
+        ],
+        "normalAt": [
+          28,
+          53
+        ],
+        "caseNote": [
+          "沿皱襞方向出现更长的斜行亮线，边缘不整。",
+          "A longer oblique fluid line has uneven margins."
+        ],
+        "normalNote": [
+          "髌下组织纹理较细，未见同样的斜向亮缝。",
+          "Fine internal lines without a similarly broad cleft."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              25,
+              38,
+              22,
+              40
+            ],
+            [
+              77,
+              60,
+              70,
+              66
+            ],
+            [
+              50,
+              50,
+              41,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "lateral",
+    "direct": [],
+    "related": [
+      "lcltear"
+    ],
+    "title": [
+      "外侧副韧带 · 后外侧角撕脱伤",
+      "LCL injury with posterolateral avulsion"
+    ],
+    "note": [
+      "原文报道的是后外侧角撕脱伤伴韧带纤维不连续，与中段部分撕裂不同。",
+      "This posterolateral avulsion with LCL disruption differs from an isolated partial midsubstance tear."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Shahare et al.",
+      "url": "https://doi.org/10.7759/cureus.106046",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 2 A–B",
+    "mirrored": true,
+    "frames": [
+      {
+        "label": "A",
+        "ref": 14,
+        "caseAt": [
+          86,
+          48
+        ],
+        "normalAt": [
+          82,
+          49
+        ],
+        "caseNote": [
+          "看红箭头下端，外侧走行在关节线旁变得不清。",
+          "The lateral course becomes indistinct by the joint line."
+        ],
+        "normalNote": [
+          "参考侧外缘可见一条较细的暗带。",
+          "A thin dark band runs along the outer margin."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              7,
+              66,
+              24,
+              66
+            ],
+            [
+              80,
+              63,
+              84,
+              62
+            ],
+            [
+              39,
+              51,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "ref": 16,
+        "caseAt": [
+          90,
+          49
+        ],
+        "normalAt": [
+          82,
+          54
+        ],
+        "caseNote": [
+          "向后看，股骨旁的暗线未能连续追踪到腓骨方向。",
+          "The line cannot be followed smoothly toward the fibula."
+        ],
+        "normalNote": [
+          "接近腓骨头时外侧轮廓相对整齐。",
+          "The outer contour is more regular near the fibular head."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              10,
+              66,
+              24,
+              66
+            ],
+            [
+              82,
+              63,
+              85,
+              62
+            ],
+            [
+              41,
+              51,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "infraganglion",
+    "direct": [],
+    "related": [
+      "hoffa",
+      "ganglion"
+    ],
+    "title": [
+      "髌下脂肪垫内囊肿",
+      "Ganglion within the infrapatellar fat pad"
+    ],
+    "note": [
+      "此病例为髌下脂肪垫内囊肿，和脂肪垫弥漫性水肿、后交叉韧带旁囊肿的位置或形态不同。",
+      "This localized cyst is in the fat pad. It differs from diffuse edema and is away from the PCL."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Nikolopoulos et al.",
+      "url": "https://doi.org/10.1186/1752-1947-5-351",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "figure": "Fig. 2 C–D · T2",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "C",
+        "ref": 10,
+        "caseAt": [
+          43,
+          73
+        ],
+        "normalAt": [
+          28,
+          53
+        ],
+        "caseNote": [
+          "髌骨下方有多个连在一起的高信号小腔。",
+          "Multiple connected bright locules lie below the patella."
+        ],
+        "normalNote": [
+          "对照髌下区未见成簇小腔。",
+          "No similar cluster beneath the patella."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              26,
+              50,
+              12,
+              39
+            ],
+            [
+              85,
+              61,
+              41,
+              56
+            ],
+            [
+              12,
+              35,
+              5,
+              26
+            ]
+          ]
+        }
+      },
+      {
+        "label": "D",
+        "ref": 12,
+        "caseAt": [
+          38,
+          74
+        ],
+        "normalAt": [
+          25,
+          54
+        ],
+        "caseNote": [
+          "下一层几个小腔汇成较大亮区，周缘仍清楚。",
+          "The locules form a larger, sharply bounded bright area."
+        ],
+        "normalNote": [
+          "髌骨下方组织连续，轮廓没有同样隆起。",
+          "The tissue remains continuous without the same bulge."
+        ],
+        "fit": {
+          "type": "q",
+          "points": [
+            [
+              23,
+              50,
+              12,
+              41
+            ],
+            [
+              85,
+              77,
+              41,
+              56
+            ],
+            [
+              10,
+              35,
+              4,
+              26
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  },
+  {
+    "id": "segond",
+    "direct": [
+      "fracture"
+    ],
+    "related": [],
+    "title": [
+      "Segond 骨折 · 外侧小骨片",
+      "Segond fracture · lateral fragment"
+    ],
+    "note": [
+      "黄箭头指向胫骨外侧缘小骨片。只取原图下排两幅 MRI，第二幅略靠前。",
+      "Yellow arrows point to the small avulsed fragment. Only the two MRI panels are shown. The second lies more anteriorly."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Wang et al.",
+      "url": "https://doi.org/10.1007/s00256-026-05346-5",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 3 c–d · PD FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "c",
+        "ref": 13,
+        "caseAt": [
+          92,
+          65
+        ],
+        "normalAt": [
+          80,
+          66
+        ],
+        "caseNote": [
+          "紧贴外侧平台下缘有单独的小骨片影。",
+          "A separate small fragment lies just below the lateral rim."
+        ],
+        "normalNote": [
+          "平台边缘向下连续，未见同样分开的薄片。",
+          "The edge continues downward without a separate flake."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              22,
+              64,
+              25,
+              66
+            ],
+            [
+              89,
+              59,
+              83,
+              62
+            ],
+            [
+              54,
+              53,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "d",
+        "ref": 12,
+        "caseAt": [
+          90,
+          66
+        ],
+        "normalAt": [
+          79,
+          66
+        ],
+        "caseNote": [
+          "向前一层仍见骨片，外面有纵向组织覆盖。",
+          "The fragment remains visible beneath a longitudinal band."
+        ],
+        "normalNote": [
+          "对照外侧骨皮质线连续，靠外是薄的软组织。",
+          "The cortical line remains continuous beside the soft tissues."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              21,
+              64,
+              25,
+              65
+            ],
+            [
+              89,
+              59,
+              81,
+              62
+            ],
+            [
+              54,
+              53,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "aclpart",
+    "direct": [
+      "aclpartial"
+    ],
+    "related": [],
+    "title": [
+      "前交叉韧带部分撕裂与伴随骨挫伤",
+      "Partial ACL tear with bone bruising"
+    ],
+    "note": [
+      "只取受伤时的两个矢状面。第二张显示外侧骨挫伤，未切到 ACL。",
+      "Two sagittal views at injury. The second shows associated lateral bruises outside the ACL plane."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Grassi et al.",
+      "url": "https://doi.org/10.1002/jeo2.70194",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 7 a–b",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "a",
+        "ref": 12,
+        "caseAt": [
+          64,
+          44
+        ],
+        "normalAt": [
+          51,
+          52
+        ],
+        "caseNote": [
+          "黄箭头旁的前交叉韧带灰暗相间，斜带仍部分可辨。",
+          "The band near the yellow arrow is heterogeneous but partly visible."
+        ],
+        "normalNote": [
+          "沿前下到后上看，斜行暗带边缘较平顺。",
+          "Follow the smoother oblique border from front to back."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              27,
+              35,
+              22,
+              40
+            ],
+            [
+              82,
+              63,
+              70,
+              66
+            ],
+            [
+              46,
+              43,
+              41,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "b",
+        "ref": 19,
+        "caseAt": [
+          66,
+          77
+        ],
+        "normalAt": [
+          60,
+          66
+        ],
+        "caseNote": [
+          "已到外侧，两个星号指出股骨和胫骨内的骨挫伤。",
+          "The stars now mark lateral bruises of the femur and tibia."
+        ],
+        "normalNote": [
+          "外侧平台下方骨内相对均匀，此层也不显示 ACL。",
+          "Subchondral marrow is uniform. The ACL is out of plane."
+        ],
+        "fit": {
+          "type": "s",
+          "points": [
+            [
+              14,
+              39,
+              18,
+              42
+            ],
+            [
+              75,
+              68,
+              70,
+              63
+            ],
+            [
+              41,
+              56,
+              41,
+              59
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "chondral",
+    "direct": [
+      "cartilage"
+    ],
+    "related": [
+      "ocd"
+    ],
+    "title": [
+      "股骨内侧髁软骨缺损与移位软骨片",
+      "Medial condylar defect and displaced cartilage"
+    ],
+    "note": [
+      "先看股骨表面的缺口，再看移到关节前方的软骨片。该病例没有标注为剥脱性骨软骨炎。",
+      "Compare the defect with a displaced fragment in the anterior recess. The case is not labeled as osteochondritis dissecans."
+    ],
+    "plane": "sagittal",
+    "reference": "normal-sag",
+    "source": {
+      "author": "Nischal et al.",
+      "url": "https://doi.org/10.3390/life13020363",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 11 a,c · PD FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "a",
+        "ref": 5,
+        "caseAt": [
+          44,
+          45
+        ],
+        "normalAt": [
+          47,
+          60
+        ],
+        "caseNote": [
+          "白箭头下方的亮缺口打断股骨表面的覆盖层。",
+          "A bright gap breaks the femoral surface beneath the arrow."
+        ],
+        "normalNote": [
+          "关节软骨沿股骨弧面连续覆盖。",
+          "Cartilage forms a continuous arc over the condyle."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              19,
+              41,
+              23,
+              44
+            ],
+            [
+              77,
+              46,
+              73,
+              47
+            ],
+            [
+              45,
+              50,
+              50,
+              62
+            ]
+          ]
+        }
+      },
+      {
+        "label": "c",
+        "ref": 10,
+        "caseAt": [
+          32,
+          53
+        ],
+        "normalAt": [
+          32,
+          53
+        ],
+        "caseNote": [
+          "切到关节中央附近，白箭头标出前方隐窝内的移位软骨片。",
+          "Near the center the arrow marks displaced cartilage in the anterior recess."
+        ],
+        "normalNote": [
+          "参考侧前方隐窝没有相同的片状影。",
+          "No matching fragment appears in the anterior recess."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              27,
+              41,
+              21,
+              39
+            ],
+            [
+              70,
+              51,
+              68,
+              67
+            ],
+            [
+              38,
+              42,
+              41,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "cyclops",
+    "direct": [
+      "cyclops"
+    ],
+    "related": [],
+    "title": [
+      "前交叉韧带术后结节",
+      "Cyclops lesion after ACL surgery"
+    ],
+    "note": [
+      "两张均为同一术后膝的冠状位。第一张标结节，第二张看重建韧带。",
+      "Two coronal views of the same postoperative knee. Inspect the nodule, then the reconstructed ligament."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Singh et al.",
+      "url": "https://doi.org/10.1016/j.ijscr.2021.106554",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 1 A,C",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "A",
+        "ref": 11,
+        "caseAt": [
+          56,
+          44
+        ],
+        "normalAt": [
+          51,
+          58
+        ],
+        "caseNote": [
+          "髁间窝前部的测量线跨过结节样组织。",
+          "The measurement line crosses nodular tissue at the front of the notch."
+        ],
+        "normalNote": [
+          "参考侧中央间隙轮廓清楚，没有相应的团块。",
+          "The central space lacks a comparable nodule."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              16,
+              61,
+              26,
+              64
+            ],
+            [
+              89,
+              62,
+              78,
+              61
+            ],
+            [
+              46,
+              51,
+              51,
+              56
+            ]
+          ]
+        }
+      },
+      {
+        "label": "C",
+        "ref": 14,
+        "caseAt": [
+          47,
+          54
+        ],
+        "normalAt": [
+          50,
+          54
+        ],
+        "caseNote": [
+          "更靠后可见重建的韧带。下方明暗伪影来自术后区域。",
+          "The graft comes into view above postoperative artifact."
+        ],
+        "normalNote": [
+          "髁间组织下方为连续骨髓影，没有术后伪影。",
+          "Marrow below the notch is free from postoperative artifact."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              15,
+              61,
+              24,
+              66
+            ],
+            [
+              89,
+              62,
+              84,
+              62
+            ],
+            [
+              46,
+              51,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "sifk",
+    "direct": [],
+    "related": [
+      "sifk"
+    ],
+    "title": [
+      "胫骨内侧平台软骨下不全骨折",
+      "Medial tibial subchondral insufficiency fracture"
+    ],
+    "note": [
+      "同属软骨下不全骨折。本例位于胫骨侧，条目静态病例位于股骨侧。",
+      "This insufficiency fracture is tibial. The still example is femoral."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Vanhoenacker et al.",
+      "url": "https://doi.org/10.5334/jbr-btr.1206",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 12 A–B · T2 FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "A",
+        "ref": 17,
+        "caseAt": [
+          40,
+          57
+        ],
+        "normalAt": [
+          39,
+          60
+        ],
+        "caseNote": [
+          "先看原黑箭头，邻近的内侧半月板后根中断。",
+          "The black arrow indicates an associated medial root tear."
+        ],
+        "normalNote": [
+          "参考后角在靠近髁间窝处仍有暗色轮廓。",
+          "The reference horn remains dark near the notch."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              11,
+              60,
+              24,
+              66
+            ],
+            [
+              80,
+              61,
+              85,
+              62
+            ],
+            [
+              43,
+              49,
+              51,
+              57
+            ]
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "ref": 13,
+        "caseAt": [
+          21,
+          62
+        ],
+        "normalAt": [
+          29,
+          66
+        ],
+        "caseNote": [
+          "黑三角上方有软骨下暗线，周围骨髓发亮。",
+          "A subchondral dark line lies in bright marrow above the arrowhead."
+        ],
+        "normalNote": [
+          "同一区域下方较均匀，没有相似的暗线与亮斑组合。",
+          "No similar combination of a dark line and bright marrow."
+        ],
+        "fit": {
+          "type": "c",
+          "points": [
+            [
+              14,
+              60,
+              25,
+              66
+            ],
+            [
+              85,
+              61,
+              83,
+              62
+            ],
+            [
+              46,
+              49,
+              51,
+              56
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "prepatellar",
+    "direct": [],
+    "related": [
+      "prepatellar"
+    ],
+    "title": [
+      "髌前闭合性脱套伤积液",
+      "Prepatellar Morel-Lavallée collection"
+    ],
+    "note": [
+      "两层帮助辨认髌骨前方的位置。本例为创伤性积液，不能用它代表感染性滑囊炎或脓肿。",
+      "Use these images to locate fluid in front of the patella. This is a traumatic collection, not proof of infection or abscess."
+    ],
+    "plane": "axial",
+    "reference": "normal-ax",
+    "source": {
+      "author": "Retal et al.",
+      "url": "https://doi.org/10.7759/cureus.59129",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 4 A–B · PD FS",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "A",
+        "ref": 14,
+        "caseAt": [
+          51,
+          10
+        ],
+        "normalAt": [
+          50,
+          9
+        ],
+        "caseNote": [
+          "黑色星号位于髌骨前方的较厚液体层内。",
+          "The black star lies in a thick fluid layer anterior to the patella."
+        ],
+        "normalNote": [
+          "皮下到髌骨前缘的软组织带较薄。",
+          "The tissue layer over the patella is thinner."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              10,
+              58,
+              17,
+              54
+            ],
+            [
+              83,
+              53,
+              83,
+              50
+            ],
+            [
+              49,
+              22,
+              50,
+              26
+            ]
+          ]
+        }
+      },
+      {
+        "label": "B",
+        "ref": 16,
+        "caseAt": [
+          73,
+          14
+        ],
+        "normalAt": [
+          63,
+          10
+        ],
+        "caseNote": [
+          "原白箭头标出液体与血性成分的分界。",
+          "The original white arrow marks a fluid level."
+        ],
+        "normalNote": [
+          "对照前方未见同样的分层液体。",
+          "No comparable layering is seen anteriorly."
+        ],
+        "fit": {
+          "type": "f",
+          "points": [
+            [
+              10,
+              59,
+              17,
+              54
+            ],
+            [
+              83,
+              54,
+              83,
+              50
+            ],
+            [
+              49,
+              23,
+              50,
+              24
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "cyst",
+    "direct": [],
+    "related": [
+      "meniscalcyst"
+    ],
+    "title": [
+      "内侧半月板旁囊肿",
+      "Medial parameniscal cyst"
+    ],
+    "note": [
+      "同次检查在不同高度选层。囊肿在内侧，和本条外侧病例的位置相反。",
+      "Two levels of one scan. This cyst is medial, opposite the lateral example in the article."
+    ],
+    "plane": "axial",
+    "reference": "normal-ax",
+    "source": {
+      "author": "Vanka et al.",
+      "url": "https://doi.org/10.7759/cureus.119062",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "Fig. 1 B–C",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "B",
+        "ref": 12,
+        "caseAt": [
+          55,
+          29
+        ],
+        "normalAt": [
+          50,
+          21
+        ],
+        "caseNote": [
+          "上方先见髌股关节退变标记，尚未切到囊肿。",
+          "The upper plane marks patellofemoral change above the cyst."
+        ],
+        "normalNote": [
+          "先用髌骨与滑车的弧形界面确定方向。",
+          "Orient using the smooth patellofemoral arc."
+        ],
+        "fit": {
+          "type": "a",
+          "points": [
+            [
+              30,
+              73,
+              28,
+              75
+            ],
+            [
+              70,
+              72,
+              73,
+              67
+            ],
+            [
+              50,
+              30,
+              50,
+              29
+            ]
+          ]
+        }
+      },
+      {
+        "label": "C",
+        "ref": 6,
+        "caseAt": [
+          22,
+          64
+        ],
+        "normalAt": [
+          25,
+          60
+        ],
+        "caseNote": [
+          "到关节线内侧出现一串亮的小囊腔。",
+          "A cluster of bright locules comes into view medially."
+        ],
+        "normalNote": [
+          "参考侧内缘没有同样的成串液体影。",
+          "The medial edge lacks a similar fluid cluster."
+        ],
+        "fit": {
+          "type": "a",
+          "points": [
+            [
+              27,
+              75,
+              29,
+              66
+            ],
+            [
+              72,
+              79,
+              73,
+              72
+            ],
+            [
+              54,
+              36,
+              52,
+              34
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "selected"
+  },
+  {
+    "id": "arthritis",
+    "direct": [],
+    "related": [
+      "synovitis"
+    ],
+    "title": [
+      "类风湿关节炎 · 髌周增强影像",
+      "Rheumatoid arthritis · postcontrast views"
+    ],
+    "note": [
+      "原资料只给出类风湿关节炎病史，未逐层确认滑膜炎。增强与非增强图仅对照解剖位置，不能按亮度判断炎症。",
+      "Rheumatoid arthritis history only. Synovitis is not labeled. Use anatomical landmarks, not signal intensity across protocols."
+    ],
+    "plane": "coronal",
+    "reference": "normal",
+    "source": {
+      "author": "Daniel Gut",
+      "url": "https://doi.org/10.17632/425fcppvkn.1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "figure": "KNEE_1 · postcontrast 5–8",
+    "mirrored": false,
+    "frames": [
+      {
+        "label": "5",
+        "ref": 3,
+        "caseAt": [
+          41,
+          32
+        ],
+        "normalAt": [
+          49,
+          34
+        ],
+        "caseNote": [
+          "先找髌骨上缘，上方和周围组织的轮廓逐渐显露。",
+          "Locate the upper patellar border and surrounding tissue."
+        ],
+        "normalNote": [
+          "参考侧的髌骨主体为暗色，边缘弧形。",
+          "The reference patella has a dark center and curved rim."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              39,
+              36,
+              37,
+              34
+            ],
+            [
+              73,
+              35,
+              73,
+              32
+            ],
+            [
+              51,
+              48,
+              51,
+              47
+            ]
+          ]
+        }
+      },
+      {
+        "label": "6",
+        "ref": 4,
+        "caseAt": [
+          68,
+          32
+        ],
+        "normalAt": [
+          67,
+          36
+        ],
+        "caseNote": [
+          "髌骨侧方隐窝内出现小片不均匀亮影。",
+          "A small uneven bright area appears beside the patella."
+        ],
+        "normalNote": [
+          "同区参考可见较薄的弧形界面。",
+          "A thinner arc bounds the corresponding recess."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              37,
+              38,
+              37,
+              34
+            ],
+            [
+              73,
+              35,
+              74,
+              31
+            ],
+            [
+              51,
+              49,
+              51,
+              41
+            ]
+          ]
+        }
+      },
+      {
+        "label": "7",
+        "ref": 5,
+        "caseAt": [
+          65,
+          36
+        ],
+        "normalAt": [
+          67,
+          39
+        ],
+        "caseNote": [
+          "更靠后，髌旁软组织与关节边缘之间的亮区变宽。",
+          "The region beside the joint margin broadens posteriorly."
+        ],
+        "normalNote": [
+          "参考层也有亮区，不能跨序列直接比较亮度。",
+          "Signal is also bright here. Intensity is not directly comparable."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              38,
+              41,
+              38,
+              36
+            ],
+            [
+              73,
+              38,
+              74,
+              34
+            ],
+            [
+              52,
+              51,
+              52,
+              45
+            ]
+          ]
+        }
+      },
+      {
+        "label": "8",
+        "ref": 6,
+        "caseAt": [
+          63,
+          34
+        ],
+        "normalAt": [
+          64,
+          43
+        ],
+        "caseNote": [
+          "滑车逐渐占据中央，髌旁隐窝轮廓仍可见。",
+          "The trochlea enters centrally beside the recess."
+        ],
+        "normalNote": [
+          "参考侧进入滑车层面，关节轮廓较平顺。",
+          "The trochlear outline is smooth at the corresponding level."
+        ],
+        "fit": {
+          "type": "j",
+          "points": [
+            [
+              39,
+              42,
+              39,
+              40
+            ],
+            [
+              74,
+              40,
+              74,
+              37
+            ],
+            [
+              53,
+              51,
+              51,
+              45
+            ]
+          ]
+        }
+      }
+    ],
+    "sampling": "serial"
+  }
+]

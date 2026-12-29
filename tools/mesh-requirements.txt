@@ -1,0 +1,5 @@
+# Offline viewer users do not need Python. These pins are for rebuilding or testing meshes.
+numpy==2.4.3
+scipy==1.17.1
+trimesh==5.2.6
+manifold3d==4.0.0

@@ -1,0 +1,386 @@
+[
+  {
+    "id": "acl",
+    "title": [
+      "前交叉韧带的连续性",
+      "ACL continuity"
+    ],
+    "summary": [
+      "同一右膝的矢状位 PD 片。初查报告为完全撕裂，复查时作者描述韧带重新连续。单个病例不能预测其他人的恢复情况。",
+      "Sagittal PD views of one right knee. The authors reported a complete tear initially and an intact ACL on follow-up. This single case cannot predict recovery for others."
+    ],
+    "source": {
+      "author": "D. R. Baka, E. Thuo, V. Barshay & D. S. Yun (2025)",
+      "title": "A Rare Case of Spontaneous Healing of an Anterior Cruciate Ligament Tear",
+      "url": "https://doi.org/10.7759/cureus.80171",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Figs. 3, 6"
+    },
+    "panels": [
+      {
+        "file": "cureus-0017-00000080171-i03.jpg",
+        "box": [
+          135,
+          205,
+          420,
+          420
+        ],
+        "time": [
+          "伤后 10 天",
+          "Day 10"
+        ],
+        "text": [
+          "沿黄色箭头上方看，股骨与胫骨之间的斜行带显得模糊，难以从头到尾追踪。",
+          "Just above the yellow arrow, the oblique band between the bones is indistinct and difficult to trace end to end."
+        ],
+        "marks": [
+          [
+            50.71,
+            50.71,
+            "前交叉韧带区",
+            "ACL region"
+          ],
+          [
+            37.14,
+            21.67,
+            "股骨",
+            "Femur"
+          ],
+          [
+            43.57,
+            78.81,
+            "胫骨",
+            "Tibia"
+          ]
+        ]
+      },
+      {
+        "file": "cureus-0017-00000080171-i06.jpg",
+        "box": [
+          95,
+          187,
+          420,
+          420
+        ],
+        "time": [
+          "伤后 10.4 个月",
+          "Month 10.4"
+        ],
+        "text": [
+          "同一带颜色更暗，能沿着胫骨上缘向右上方追踪。仅凭这张片不能判断关节稳定性。",
+          "The band looks darker and can be followed from the tibia toward the upper right. This image alone cannot establish stability."
+        ],
+        "marks": [
+          [
+            49.29,
+            51.67,
+            "前交叉韧带区",
+            "ACL region"
+          ],
+          [
+            40.95,
+            23.1,
+            "股骨",
+            "Femur"
+          ],
+          [
+            42.38,
+            78.81,
+            "胫骨",
+            "Tibia"
+          ]
+        ]
+      }
+    ],
+    "side": "right"
+  },
+  {
+    "id": "cartPatella",
+    "title": [
+      "髌骨软骨裂隙",
+      "Patellar cartilage fissure"
+    ],
+    "summary": [
+      "同一右膝的横轴位 T2 片。两次图注都指出髌骨内侧面有全层软骨裂隙，具体位置见黄色箭头上方。",
+      "Axial T2 views of the same right knee. Both captions identify a full-thickness fissure in the cartilage of the medial patellar facet, just above the yellow arrow."
+    ],
+    "source": {
+      "author": "D. R. Baka, E. Thuo, V. Barshay & D. S. Yun (2025)",
+      "title": "A Rare Case of Spontaneous Healing of an Anterior Cruciate Ligament Tear",
+      "url": "https://doi.org/10.7759/cureus.80171",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Figs. 5, 8"
+    },
+    "panels": [
+      {
+        "file": "cureus-0017-00000080171-i05.jpg",
+        "box": [
+          157,
+          0,
+          400,
+          400
+        ],
+        "time": [
+          "伤后 10 天",
+          "Day 10"
+        ],
+        "text": [
+          "从髌骨下方的亮弧向右看，黄色箭头上方有细短亮线向软骨内延伸。",
+          "Follow the bright arc behind the kneecap to the right. A short bright line extends into the cartilage above the arrow."
+        ],
+        "marks": [
+          [
+            62.5,
+            39.75,
+            "髌骨软骨区",
+            "Patellar cartilage"
+          ],
+          [
+            43.25,
+            26.5,
+            "髌骨",
+            "Patella"
+          ],
+          [
+            47.25,
+            55.25,
+            "股骨滑车",
+            "Trochlea"
+          ]
+        ]
+      },
+      {
+        "file": "cureus-0017-00000080171-i08.jpg",
+        "box": [
+          157,
+          0,
+          400,
+          400
+        ],
+        "time": [
+          "伤后 10.4 个月",
+          "Month 10.4"
+        ],
+        "text": [
+          "箭头上方仍能看到细亮线。两侧更宽的白亮间隙不代表裂隙的宽度。",
+          "A thin bright line remains above the arrow. The brighter spaces to either side do not indicate the width of the fissure."
+        ],
+        "marks": [
+          [
+            64.75,
+            38.75,
+            "髌骨软骨区",
+            "Patellar cartilage"
+          ],
+          [
+            46,
+            26,
+            "髌骨",
+            "Patella"
+          ],
+          [
+            48,
+            54,
+            "股骨滑车",
+            "Trochlea"
+          ]
+        ]
+      }
+    ],
+    "side": "right"
+  },
+  {
+    "id": "ml",
+    "title": [
+      "外侧半月板的轮廓",
+      "Lateral meniscus contour"
+    ],
+    "summary": [
+      "同一左膝的冠状位 T2* 片。原作者描述红圈内半月板的形态与信号有改善。两次设备不同，不能用亮度估算恢复程度。",
+      "Coronal T2* views of one left knee. The author describes improved meniscal appearance inside the red circle. Different scanners were used, so brightness cannot quantify recovery."
+    ],
+    "source": {
+      "author": "Y. Wakabayashi (2026)",
+      "title": "Symptomatic Improvement Following Intra-articular Injection of Cultured Autologous Adipose-Derived Mesenchymal Stem Cells in Kellgren-Lawrence Grade 3 Knee Osteoarthritis: A Case Report With One-Year Follow-Up",
+      "url": "https://doi.org/10.7759/cureus.113830",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 1A, 1C"
+    },
+    "panels": [
+      {
+        "file": "cureus-0018-00000113830-i01.webp",
+        "box": [
+          84,
+          23,
+          420,
+          420
+        ],
+        "time": [
+          "治疗前 52 天",
+          "52 days before treatment"
+        ],
+        "text": [
+          "沿两块骨头的关节缝向右找到红圈。外侧半月板所在处深浅不一，轮廓较难分清。",
+          "Follow the joint space toward the red circle on the right. The meniscal region looks patchy and the border is hard to trace."
+        ],
+        "marks": [
+          [
+            72.38,
+            59.52,
+            "外侧半月板区",
+            "Lateral meniscus"
+          ],
+          [
+            58.1,
+            38.33,
+            "股骨外侧髁",
+            "Lateral condyle"
+          ],
+          [
+            60.48,
+            75.48,
+            "胫骨平台",
+            "Tibial plateau"
+          ]
+        ]
+      },
+      {
+        "file": "cureus-0018-00000113830-i01.webp",
+        "box": [
+          1155,
+          26,
+          420,
+          420
+        ],
+        "time": [
+          "治疗后 407 天",
+          "407 days after treatment"
+        ],
+        "text": [
+          "红圈内靠近关节缝的一段较暗，边缘较清楚。单次随访不能证实裂口已愈合。",
+          "A darker edge is visible inside the red circle by the joint space. This image cannot establish that the tear has healed."
+        ],
+        "marks": [
+          [
+            77.62,
+            63.1,
+            "外侧半月板区",
+            "Lateral meniscus"
+          ],
+          [
+            64.52,
+            43.1,
+            "股骨外侧髁",
+            "Lateral condyle"
+          ],
+          [
+            60.71,
+            78.81,
+            "胫骨平台",
+            "Tibial plateau"
+          ]
+        ]
+      }
+    ],
+    "side": "left"
+  },
+  {
+    "id": "marrow",
+    "title": [
+      "股骨髁的骨髓水肿",
+      "Femoral marrow edema"
+    ],
+    "summary": [
+      "同一膝的冠状位脂肪抑制 T2 片。对比股骨内侧髁中亮区的范围。原文未标明左右侧，也未将此例归为外伤性骨挫伤。",
+      "Coronal fat-suppressed T2 views of one knee. Compare the bright area in the medial femoral condyle. The authors specify neither the side nor a traumatic bone bruise."
+    ],
+    "source": {
+      "author": "G. Yurdakul et al. (2026)",
+      "title": "Clinical and Radiological Outcomes of Oral Bisphosphonate Therapy Combined with Conservative Treatment in Subchondral Bone Marrow Edema of the Knee: A Retrospective Cohort Study",
+      "url": "https://doi.org/10.3390/jcm15176529",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 2A, 2C"
+    },
+    "panels": [
+      {
+        "file": "jcm-15-06529-g002.webp",
+        "box": [
+          48,
+          296,
+          340,
+          340
+        ],
+        "time": [
+          "初查",
+          "Baseline"
+        ],
+        "text": [
+          "在关节间隙上方，股骨内有一团明显比周围骨髓更亮的信号。图注将其描述为软骨下骨髓水肿。",
+          "Above the joint space, a patch inside the femur is brighter than the surrounding marrow. The caption identifies subchondral marrow edema."
+        ],
+        "marks": [
+          [
+            56.76,
+            41.47,
+            "股骨内侧髁骨髓",
+            "Medial condyle marrow"
+          ],
+          [
+            40.88,
+            80.29,
+            "胫骨平台",
+            "Tibial plateau"
+          ],
+          [
+            37.35,
+            63.24,
+            "关节间隙",
+            "Joint space"
+          ]
+        ]
+      },
+      {
+        "file": "jcm-15-06529-g002.webp",
+        "box": [
+          839,
+          278,
+          340,
+          340
+        ],
+        "time": [
+          "3 个月后",
+          "3 months later"
+        ],
+        "text": [
+          "原来的大片亮区缩小为一小点。关节间隙内的亮线位于骨外，不计入骨髓水肿范围。",
+          "The large bright patch is now a small focus. The bright line within the joint space lies outside the bone and is separate from marrow edema."
+        ],
+        "marks": [
+          [
+            50.59,
+            44.41,
+            "股骨内侧髁骨髓",
+            "Medial condyle marrow"
+          ],
+          [
+            41.76,
+            74.12,
+            "胫骨平台",
+            "Tibial plateau"
+          ],
+          [
+            63.82,
+            71.76,
+            "关节间隙",
+            "Joint space"
+          ]
+        ]
+      }
+    ],
+    "side": "unknown"
+  }
+]

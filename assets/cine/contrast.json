@@ -1,0 +1,135 @@
+[
+  {
+    "id": "ra-pre",
+    "plane": "coronal",
+    "file": "ra-pre.webp",
+    "frames": 24,
+    "columns": 8,
+    "size": 320,
+    "source": {
+      "author": "Daniel Gut",
+      "url": "https://doi.org/10.17632/425fcppvkn.1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "ra-post",
+    "plane": "coronal",
+    "file": "ra-post.webp",
+    "frames": 24,
+    "columns": 8,
+    "size": 320,
+    "source": {
+      "author": "Daniel Gut",
+      "url": "https://doi.org/10.17632/425fcppvkn.1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "normal",
+    "plane": "coronal",
+    "file": "normal.webp",
+    "frames": 24,
+    "columns": 8,
+    "size": 320,
+    "order": [
+      "从前向后 · 冠状位重建",
+      "Anterior to posterior · coronal reformat"
+    ],
+    "peaks": {
+      "acl": 13,
+      "pcl": 16,
+      "lcl": 17,
+      "mcl": 12,
+      "fat": 5,
+      "ml": 15,
+      "mm": 14,
+      "cartFemur": 14,
+      "cartLat": 14,
+      "cartMed": 14,
+      "cartPatella": 4,
+      "femur": 13,
+      "tibia": 12,
+      "fibula": 18,
+      "patella": 3
+    },
+    "source": {
+      "author": "Barbieri et al. · 2022",
+      "url": "https://doi.org/10.5281/zenodo.7034725",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "normal-sag",
+    "plane": "sagittal",
+    "file": "normal-sag.webp",
+    "frames": 24,
+    "columns": 8,
+    "size": 320,
+    "order": [
+      "从内侧到外侧 · 矢状位选层",
+      "Medial to lateral · sagittal selection"
+    ],
+    "peaks": {
+      "acl": 13,
+      "pcl": 11,
+      "lcl": 21,
+      "mcl": 1,
+      "fat": 12,
+      "ml": 19,
+      "mm": 6,
+      "cartFemur": 15,
+      "cartLat": 17,
+      "cartMed": 6,
+      "cartPatella": 12,
+      "femur": 14,
+      "tibia": 14,
+      "fibula": 21,
+      "patella": 13
+    },
+    "source": {
+      "author": "Barbieri et al. · 2022",
+      "url": "https://doi.org/10.5281/zenodo.7034725",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "normal-ax",
+    "plane": "axial",
+    "file": "normal-ax.webp",
+    "frames": 24,
+    "columns": 8,
+    "size": 320,
+    "order": [
+      "从下向上 · 横轴位重建",
+      "Inferior to superior · axial reformat"
+    ],
+    "peaks": {
+      "acl": 7,
+      "pcl": 8,
+      "lcl": 7,
+      "mcl": 8,
+      "fat": 9,
+      "ml": 6,
+      "mm": 6,
+      "cartFemur": 10,
+      "cartLat": 6,
+      "cartMed": 6,
+      "cartPatella": 17,
+      "femur": 12,
+      "tibia": 4,
+      "fibula": 2,
+      "patella": 18
+    },
+    "source": {
+      "author": "Barbieri et al. · 2022",
+      "url": "https://doi.org/10.5281/zenodo.7034725",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  }
+]

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@HASH@@'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>爱膝 · OpenKnee Atlas</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 36 38" width="34" height="36" aria-hidden="true"><rect x="1" y="1" width="34" height="36" rx="11" fill="#08655e"/><g stroke="#e3faf1" stroke-width="2.25" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7c1 5-6 6-6 10 0 4 6 4 9 1 4 2 9 1 9-3 0-3-6-4-5-9M9 24q9-5 18-2M11 27l4 1v3m9-6-3 2v4"/></g></svg><b>爱膝</b><span>OpenKnee Atlas</span></div>
+ <nav id="nav" aria-label="Sections"></nav>
+ <div class="end"><button id="sources"></button><button id="lang"></button></div>
+</header>
+<main id="app">
+ <section id="library" hidden></section>
+ <section id="explore" hidden>
+  <aside id="catalog"><h2 id="catalogName"></h2><div id="parts"></div></aside>
+  <section id="scene">
+    <div id="modelhead"><div><div class="eyebrow" id="modeltype"></div><h1 id="modelname"></h1></div><div id="modeBar"></div></div>
+    <div id="render"><canvas id="model"></canvas><svg id="angles" aria-hidden="true"></svg><svg id="leaders" aria-hidden="true"></svg><div id="labels"></div><p id="gfx" hidden></p></div>
+    <div id="lockBar"></div><div id="adjust" hidden></div><svg id="orientation" viewBox="0 0 80 80" aria-hidden="true"></svg><div id="ruleBar"></div>
+    <div id="views"></div>
+    <div id="tools"></div>
+    <section id="motion" hidden></section>
+  </section>
+  <aside id="detail"></aside>
+ </section>
+ <section id="studies" hidden></section>
+ <section id="local" hidden></section>
+ <footer><div id="status"></div><div id="legal"></div></footer>
+</main>
+<dialog id="modal"><div class="dialoghead"><h2 id="dialogTitle"></h2><button id="close" aria-label="Close">×</button></div><div id="inside"></div></dialog>
+<noscript>JavaScript is required. 需要启用 JavaScript。</noscript>
+<script>@@JS@@</script>
+</body></html>

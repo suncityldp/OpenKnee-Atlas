@@ -1,0 +1,889 @@
+{
+  "anatomy": {
+    "ml": {
+      "name": [
+        "外侧半月板",
+        "Lateral meniscus"
+      ],
+      "group": 1,
+      "desc": [
+        "靠近腓骨的月牙形软垫，夹在股骨与胫骨之间。看右侧矢状位，靠近膝窝的后角呈暗三角。",
+        "This crescent sits between the femur and tibia on the fibular side. Look for the dark posterior horn at the right of the sagittal image."
+      ],
+      "angle": 28
+    },
+    "mm": {
+      "name": [
+        "内侧半月板",
+        "Medial meniscus"
+      ],
+      "group": 1,
+      "desc": [
+        "位于靠另一条腿的一侧。正常参考片上，后角比前角宽。沿胫骨上缘从前向后看。",
+        "On the inner side of the knee. Follow the top of the tibia to the back, where the posterior horn is broader in this reference."
+      ],
+      "angle": -28
+    },
+    "acl": {
+      "name": [
+        "前交叉韧带",
+        "Anterior cruciate ligament"
+      ],
+      "group": 2,
+      "desc": [
+        "从胫骨前部斜向股骨，位于关节中央。参考片的白箭头指向这条斜带。",
+        "A central band running obliquely from the front of the tibia to the femur. Follow the white arrow in the reference."
+      ],
+      "angle": 32
+    },
+    "pcl": {
+      "name": [
+        "后交叉韧带",
+        "Posterior cruciate ligament"
+      ],
+      "group": 2,
+      "desc": [
+        "在前交叉韧带后方。顺着参考片中两支箭头之间的弯曲暗带看向胫骨后缘。",
+        "Behind the ACL. Trace the curved dark band between the arrows toward the back of the tibia."
+      ],
+      "angle": 143
+    },
+    "mcl": {
+      "name": [
+        "内侧副韧带",
+        "Medial collateral ligament"
+      ],
+      "group": 2,
+      "desc": [
+        "沿膝内侧连接股骨与胫骨。参考片中，跨过关节缝的内侧暗带在画面右侧。",
+        "Joins the femur and tibia on the inner side. In this reference the medial band crosses the joint on the right of the image."
+      ],
+      "angle": -62
+    },
+    "lcl": {
+      "name": [
+        "外侧副韧带",
+        "Lateral collateral ligament"
+      ],
+      "group": 2,
+      "desc": [
+        "从股骨外侧连到腓骨头。参考片中 LCL 箭头指向韧带，FH 标出腓骨头。",
+        "Runs from the outer femur to the fibular head. Find LCL in the reference, then trace it toward FH."
+      ],
+      "angle": 68
+    },
+    "femur": {
+      "name": [
+        "股骨",
+        "Femur"
+      ],
+      "group": 0,
+      "desc": [
+        "大腿骨的下端分为两个圆钝的髁。观察下缘弧线与胫骨平台之间的间隙。",
+        "The lower end of the thigh bone forms two rounded condyles. Look for the joint space above the tibial plateau."
+      ],
+      "angle": 23
+    },
+    "tibia": {
+      "name": [
+        "胫骨",
+        "Tibia"
+      ],
+      "group": 0,
+      "desc": [
+        "小腿内侧较粗的骨头。上端的两个平台与股骨相对，外侧旁边另有一块较细的腓骨。",
+        "The larger shin bone. Its two plateaus face the femur. Look for the smaller fibula on the outer side."
+      ],
+      "angle": 32
+    },
+    "patella": {
+      "name": [
+        "髌骨",
+        "Patella"
+      ],
+      "group": 0,
+      "desc": [
+        "膝盖前方的小骨头，背面朝向股骨滑车。横轴位上方为髌骨，下方为滑车。",
+        "The kneecap sits at the front, facing the groove of the femur. In the axial view the patella is above the trochlea."
+      ],
+      "angle": -24
+    },
+    "cartFemur": {
+      "name": [
+        "股骨关节软骨",
+        "Femoral cartilage"
+      ],
+      "group": 3,
+      "desc": [
+        "覆盖股骨下端关节面。沿两个圆弧的下缘找紧贴骨面的薄层。",
+        "Covers the joint surface of the distal femur. Follow the thin layer along the two rounded condyles."
+      ],
+      "angle": -20
+    },
+    "cartMed": {
+      "name": [
+        "胫骨内侧平台软骨",
+        "Medial tibial cartilage"
+      ],
+      "group": 3,
+      "desc": [
+        "看内侧半月板下方，沿胫骨顶面的薄层向中央看。参考片的外侧在画面左边。",
+        "Find the layer along the top of the tibia just below the medial meniscus. Lateral is on the left in this reference."
+      ],
+      "angle": -28
+    },
+    "cartLat": {
+      "name": [
+        "胫骨外侧平台软骨",
+        "Lateral tibial cartilage"
+      ],
+      "group": 3,
+      "desc": [
+        "看外侧半月板下方，沿胫骨顶面的薄层向中央看。参考片的外侧在画面左边。",
+        "Find the layer along the top of the tibia just below the lateral meniscus. Lateral is on the left in this reference."
+      ],
+      "angle": 28
+    },
+    "cartPatella": {
+      "name": [
+        "髌骨软骨",
+        "Patellar cartilage"
+      ],
+      "group": 3,
+      "desc": [
+        "贴在髌骨背面，与股骨滑车相对。选「髌股近景」，看这两层软骨如何相邻。选「跟踪运动」，看髌骨软骨随髌骨滑动。",
+        "This layer lines the back of the kneecap, facing the femoral groove. Use Patellar view to see the two cartilage surfaces together, or Track motion to follow the kneecap."
+      ],
+      "angle": 86
+    },
+    "marrow": {
+      "name": [
+        "骨内信号",
+        "Bone marrow"
+      ],
+      "group": 4,
+      "desc": [
+        "比较关节缝上下两块骨头内部。不同扫描序列有不同亮度。",
+        "Look inside the bones above and below the joint line. Signal varies between sequences."
+      ],
+      "angle": 0
+    },
+    "fibula": {
+      "name": [
+        "腓骨",
+        "Fibula"
+      ],
+      "group": 0,
+      "desc": [
+        "小腿外侧较细的骨头。上端膨大的腓骨头在胫骨平台外下方，与外侧副韧带相连。屈膝时可对照胫骨一起观察。",
+        "The smaller bone on the outer side of the leg. Its head lies just below the lateral tibial plateau and anchors the lateral collateral ligament. Follow both bones during flexion."
+      ],
+      "angle": 124
+    },
+    "fat": {
+      "name": [
+        "髌下脂肪垫",
+        "Infrapatellar fat pad"
+      ],
+      "group": 5,
+      "desc": [
+        "髌骨下方的脂肪垫，屈伸时随髌骨和小腿一起移动。来自 SPL 独立分割，经四骨配准和避让修整。",
+        "Below the kneecap, this pad moves with the patella and shank. Segmented by SPL, aligned with four bones and trimmed for clearance."
+      ],
+      "angle": 49
+    },
+    "capsule": {
+      "name": [
+        "关节囊后部",
+        "Posterior capsule"
+      ],
+      "group": 5,
+      "desc": [
+        "膝后方的外层，连接股骨与胫骨附近。仅绘出后囊区域，依据 SPL 横断位 MRI 估计范围。选「分层」，看它与滑膜的位置关系。",
+        "The outer band at the back of the knee. Only the posterior region is shown, estimated from SPL axial MRI. Separate the layers to see the lining inside."
+      ],
+      "angle": 156
+    },
+    "synovium": {
+      "name": [
+        "滑膜后部示意",
+        "Synovial lining · schematic"
+      ],
+      "group": 5,
+      "desc": [
+        "后囊内侧的一层薄膜。此处只画出局部位置，原片看不清独立边界。厚度为教学示意，不能据此判断炎症。",
+        "Thin lining on the inside of the posterior capsule. Its boundary is indistinct on these scans. Only a local schematic is shown. Thickness does not indicate inflammation."
+      ],
+      "angle": -147
+    }
+  },
+  "sources": {
+    "ac": {
+      "file": "jbsr-100-1-1197-g1.jpg",
+      "author": "Parkar · 2016",
+      "title": "Imaging the Anterior and Posterior Cruciate Ligaments",
+      "url": "https://doi.org/10.5334/jbr-btr.1197",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "pc": {
+      "file": "jbsr-100-1-1197-g16.jpg",
+      "author": "Parkar · 2016",
+      "title": "Imaging the Anterior and Posterior Cruciate Ligaments",
+      "url": "https://doi.org/10.5334/jbr-btr.1197",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "men": {
+      "file": "RRP2016-8329296.001.jpg",
+      "author": "Lefevre et al. · 2016",
+      "title": "A Current Review of the Meniscus Imaging: Proposition of a Useful Tool for Its Radiologic Analysis",
+      "url": "https://doi.org/10.1155/2016/8329296",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "lat": {
+      "file": "41598_2021_92707_Fig1_HTML.jpg",
+      "author": "Hecker et al. · 2021",
+      "title": "Multiplanar reformation improves identification of the anterolateral ligament with MRI of the knee",
+      "url": "https://doi.org/10.1038/s41598-021-92707-w",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "pd": {
+      "file": "jcm-12-01916-g001.jpg",
+      "author": "Lopez Schmidt et al. · 2023",
+      "title": "Diagnostic Image Quality of a Low-Field (0.55T) Knee MRI Protocol Using Deep Learning Image Reconstruction Compared with a Standard (1.5T) Knee MRI Protocol",
+      "url": "https://doi.org/10.3390/jcm12051916",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "knee": {
+      "file": "jpm-14-00970-g002.jpg",
+      "author": "Osuala et al. · 2024",
+      "title": "Minimally Invasive Therapies for Knee Osteoarthritis",
+      "url": "https://doi.org/10.3390/jpm14090970",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "pat": {
+      "file": "tomography-12-00018-g004.png",
+      "author": "Sedaghat et al. · 2026",
+      "title": "Ultrashort Echo Time Double Echo Steady-State MRI for Quantitative Conductivity Mapping in the Knee: A Feasibility Study",
+      "url": "https://www.mdpi.com/2379-139X/12/2/18",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "spl-fat": {
+      "file": "spl-fat.webp",
+      "author": "Richolt, Jakab & Kikinis · SPL",
+      "title": "SPL Knee Atlas",
+      "url": "https://www.openanatomy.org/atlas-pages/atlas-spl-knee.html",
+      "license": "3D Slicer License §B",
+      "licenseUrl": "https://www.openanatomy.org/atlas-pages/slicer-license.html"
+    },
+    "spl-posterior": {
+      "file": "spl-posterior.webp",
+      "author": "Richolt, Jakab & Kikinis · SPL",
+      "title": "SPL Knee Atlas",
+      "url": "https://www.openanatomy.org/atlas-pages/atlas-spl-knee.html",
+      "license": "3D Slicer License §B",
+      "licenseUrl": "https://www.openanatomy.org/atlas-pages/slicer-license.html"
+    }
+  },
+  "refs": {
+    "ml": {
+      "src": "men",
+      "fig": "1c",
+      "plane": "sagittal",
+      "box": [
+        22,
+        403,
+        314,
+        316
+      ],
+      "marks": [
+        [
+          75,
+          55,
+          "后角",
+          "Posterior horn"
+        ],
+        [
+          54,
+          34,
+          "股骨",
+          "Femur"
+        ],
+        [
+          49,
+          75,
+          "胫骨",
+          "Tibia"
+        ]
+      ]
+    },
+    "mm": {
+      "src": "men",
+      "fig": "1b",
+      "plane": "sagittal",
+      "box": [
+        357,
+        16,
+        315,
+        332
+      ],
+      "marks": [
+        [
+          79,
+          54,
+          "后角",
+          "Posterior horn"
+        ],
+        [
+          50,
+          30,
+          "股骨",
+          "Femur"
+        ],
+        [
+          49,
+          75,
+          "胫骨",
+          "Tibia"
+        ]
+      ]
+    },
+    "acl": {
+      "src": "ac",
+      "fig": "1a",
+      "plane": "sagittal",
+      "box": [
+        2,
+        65,
+        227,
+        240
+      ],
+      "marks": [
+        [
+          57,
+          52,
+          "前交叉韧带区",
+          "ACL region"
+        ],
+        [
+          42,
+          26,
+          "股骨",
+          "Femur"
+        ],
+        [
+          54,
+          77,
+          "胫骨",
+          "Tibia"
+        ]
+      ]
+    },
+    "pcl": {
+      "src": "pc",
+      "fig": "16",
+      "plane": "sagittal",
+      "box": [
+        0,
+        200,
+        400,
+        400
+      ],
+      "marks": [
+        [
+          70,
+          47,
+          "后交叉韧带",
+          "PCL"
+        ],
+        [
+          35,
+          28,
+          "股骨",
+          "Femur"
+        ],
+        [
+          52,
+          85,
+          "胫骨",
+          "Tibia"
+        ]
+      ]
+    },
+    "mcl": {
+      "src": "pd",
+      "fig": "1D",
+      "plane": "coronal",
+      "box": [
+        392,
+        395,
+        368,
+        366
+      ],
+      "marks": [
+        [
+          78,
+          56,
+          "内侧韧带区",
+          "MCL region"
+        ],
+        [
+          62,
+          36,
+          "股骨",
+          "Femur"
+        ],
+        [
+          59,
+          71,
+          "胫骨",
+          "Tibia"
+        ]
+      ]
+    },
+    "lcl": {
+      "src": "lat",
+      "fig": "1e",
+      "plane": "coronal",
+      "box": [
+        205,
+        264,
+        234,
+        255
+      ],
+      "marks": [
+        [
+          86,
+          35,
+          "外侧韧带区",
+          "LCL region"
+        ],
+        [
+          65,
+          23,
+          "股骨",
+          "Femur"
+        ],
+        [
+          75,
+          78,
+          "腓骨头",
+          "Fibular head"
+        ]
+      ]
+    },
+    "femur": {
+      "src": "knee",
+      "fig": "2b",
+      "plane": "coronal",
+      "box": [
+        377,
+        8,
+        345,
+        448
+      ],
+      "marks": [
+        [
+          36,
+          42,
+          "股骨",
+          "Femur"
+        ],
+        [
+          45,
+          72,
+          "胫骨",
+          "Tibia"
+        ],
+        [
+          34,
+          60,
+          "关节缝",
+          "Joint space"
+        ]
+      ]
+    },
+    "tibia": {
+      "src": "knee",
+      "fig": "2b",
+      "plane": "coronal",
+      "box": [
+        377,
+        8,
+        345,
+        448
+      ],
+      "marks": [
+        [
+          50,
+          72,
+          "胫骨",
+          "Tibia"
+        ],
+        [
+          20,
+          80,
+          "腓骨头",
+          "Fibular head"
+        ],
+        [
+          42,
+          47,
+          "股骨",
+          "Femur"
+        ]
+      ]
+    },
+    "patella": {
+      "src": "pat",
+      "fig": "4A",
+      "plane": "axial",
+      "box": [
+        220,
+        37,
+        360,
+        290
+      ],
+      "marks": [
+        [
+          47,
+          28,
+          "髌骨",
+          "Patella"
+        ],
+        [
+          53,
+          57,
+          "股骨滑车",
+          "Trochlea"
+        ],
+        [
+          44,
+          46,
+          "髌后间隙",
+          "Joint space"
+        ]
+      ]
+    },
+    "cartFemur": {
+      "src": "pd",
+      "fig": "1D",
+      "plane": "coronal",
+      "box": [
+        392,
+        395,
+        368,
+        366
+      ],
+      "marks": [
+        [
+          35,
+          55,
+          "外髁软骨区",
+          "Lateral surface"
+        ],
+        [
+          66,
+          56,
+          "内髁软骨区",
+          "Medial surface"
+        ],
+        [
+          52,
+          74,
+          "胫骨",
+          "Tibia"
+        ]
+      ]
+    },
+    "cartMed": {
+      "src": "pd",
+      "fig": "1D",
+      "plane": "coronal",
+      "box": [
+        392,
+        395,
+        368,
+        366
+      ],
+      "marks": [
+        [
+          66,
+          58,
+          "内侧软骨区",
+          "Medial cartilage"
+        ],
+        [
+          73,
+          57,
+          "半月板",
+          "Meniscus"
+        ],
+        [
+          66,
+          74,
+          "胫骨",
+          "Tibia"
+        ]
+      ]
+    },
+    "cartLat": {
+      "src": "pd",
+      "fig": "1D",
+      "plane": "coronal",
+      "box": [
+        392,
+        395,
+        368,
+        366
+      ],
+      "marks": [
+        [
+          34,
+          58,
+          "外侧软骨区",
+          "Lateral cartilage"
+        ],
+        [
+          29,
+          57,
+          "半月板",
+          "Meniscus"
+        ],
+        [
+          34,
+          74,
+          "胫骨",
+          "Tibia"
+        ]
+      ]
+    },
+    "cartPatella": {
+      "src": "pat",
+      "fig": "4A",
+      "plane": "axial",
+      "box": [
+        220,
+        37,
+        360,
+        290
+      ],
+      "marks": [
+        [
+          50,
+          42,
+          "髌骨软骨区",
+          "Patellar cartilage"
+        ],
+        [
+          46,
+          27,
+          "髌骨",
+          "Patella"
+        ],
+        [
+          55,
+          57,
+          "股骨滑车",
+          "Trochlea"
+        ]
+      ]
+    },
+    "marrow": {
+      "src": "knee",
+      "fig": "2b",
+      "plane": "coronal",
+      "box": [
+        377,
+        8,
+        345,
+        448
+      ],
+      "marks": [
+        [
+          70,
+          46,
+          "股骨内侧髁骨髓",
+          "Medial condyle marrow"
+        ],
+        [
+          69,
+          72,
+          "胫骨平台",
+          "Tibial plateau"
+        ],
+        [
+          70,
+          62,
+          "关节间隙",
+          "Joint space"
+        ]
+      ]
+    },
+    "fibula": {
+      "src": "knee",
+      "fig": "2b",
+      "plane": "coronal",
+      "box": [
+        377,
+        8,
+        345,
+        448
+      ],
+      "marks": [
+        [
+          20,
+          80,
+          "腓骨头",
+          "Fibular head"
+        ],
+        [
+          50,
+          72,
+          "胫骨",
+          "Tibia"
+        ],
+        [
+          42,
+          47,
+          "股骨",
+          "Femur"
+        ]
+      ]
+    },
+    "fat": {
+      "src": "spl-fat",
+      "fig": "SPL · MPR",
+      "plane": "sagittal",
+      "box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "marks": [
+        [
+          29,
+          55,
+          "髌下脂肪垫",
+          "Infrapatellar pad"
+        ],
+        [
+          18,
+          25,
+          "髌骨",
+          "Patella"
+        ],
+        [
+          49,
+          69,
+          "胫骨",
+          "Tibia"
+        ]
+      ]
+    },
+    "capsule": {
+      "src": "spl-posterior",
+      "fig": "SPL · MPR",
+      "plane": "axial",
+      "box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "marks": [
+        [
+          30,
+          68,
+          "后囊区域",
+          "Capsular region"
+        ],
+        [
+          30,
+          53,
+          "股骨内侧髁",
+          "Medial condyle"
+        ],
+        [
+          67,
+          46,
+          "股骨外侧髁",
+          "Lateral condyle"
+        ]
+      ]
+    },
+    "synovium": {
+      "src": "spl-posterior",
+      "fig": "SPL · MPR",
+      "plane": "axial",
+      "box": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "marks": [
+        [
+          30,
+          68,
+          "后囊内侧定位",
+          "Inner capsule region"
+        ],
+        [
+          30,
+          53,
+          "股骨内侧髁",
+          "Medial condyle"
+        ],
+        [
+          67,
+          46,
+          "股骨外侧髁",
+          "Lateral condyle"
+        ]
+      ]
+    }
+  },
+  "coronalMeniscus": {
+    "src": "men",
+    "fig": "1a",
+    "plane": "coronal",
+    "box": [
+      22,
+      10,
+      313,
+      343
+    ],
+    "marks": [
+      [
+        12,
+        59,
+        "外侧半月板区",
+        "Lateral meniscus"
+      ],
+      [
+        28,
+        38,
+        "股骨外侧髁",
+        "Lateral condyle"
+      ],
+      [
+        29,
+        76,
+        "胫骨平台",
+        "Tibial plateau"
+      ]
+    ],
+    "text": [
+      "参考图中，外侧半月板在图左关节缝内，像一枚暗三角。病例图中外侧在画面右边，扫描序列也不同。",
+      "Find the dark triangle on the left of the reference. Lateral is on the right in the case images, which use a different sequence."
+    ]
+  }
+}

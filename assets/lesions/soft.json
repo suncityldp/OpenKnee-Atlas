@@ -1,0 +1,674 @@
+[
+  {
+    "id": "aclpartial",
+    "part": "acl",
+    "title": [
+      "前交叉韧带部分撕裂",
+      "Partial ACL tear"
+    ],
+    "plane": "sagittal",
+    "file": "soft-aclpartial.jpg",
+    "box": [
+      0,
+      99,
+      288,
+      288
+    ],
+    "marks": [
+      [
+        68.4,
+        44.79,
+        "后部纤维中断区",
+        "Posterior fiber gap"
+      ],
+      [
+        38.89,
+        24.65,
+        "股骨",
+        "Femur"
+      ],
+      [
+        50.35,
+        80.56,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "沿胫骨上缘向右上看，白箭头处斜行韧带变亮。图注指出后部纤维中断，前部仍有纤维连续。单张图看不出韧带还能承受多少力。",
+      "Follow the oblique band up and right from the tibia. At the white arrow, the authors describe disrupted posterior fibers with preserved anterior fibers. This view cannot measure strength."
+    ],
+    "source": {
+      "author": "A. P. Parkar (2016)",
+      "title": "Imaging the Anterior and Posterior Cruciate Ligaments",
+      "url": "https://doi.org/10.5334/jbr-btr.1197",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 3a"
+    }
+  },
+  {
+    "id": "pcltear",
+    "part": "pcl",
+    "title": [
+      "后交叉韧带完全撕裂",
+      "Complete PCL tear"
+    ],
+    "plane": "sagittal",
+    "file": "soft-pcl.jpg",
+    "box": [
+      1,
+      62,
+      162,
+      162
+    ],
+    "marks": [
+      [
+        76.54,
+        54.94,
+        "后交叉韧带断裂区",
+        "PCL disruption"
+      ],
+      [
+        47.53,
+        27.16,
+        "股骨",
+        "Femur"
+      ],
+      [
+        53.7,
+        80.25,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "白箭头上方的亮区打断了膝后方的深色弧线。图注将本例判为完全撕裂，实际松弛程度还需查体。",
+      "A bright gap above the white arrow interrupts the dark arc at the back of the knee. The caption describes complete disruption. Laxity requires an examination."
+    ],
+    "source": {
+      "author": "A. P. Parkar (2016)",
+      "title": "Imaging the Anterior and Posterior Cruciate Ligaments",
+      "url": "https://doi.org/10.5334/jbr-btr.1197",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 18a"
+    }
+  },
+  {
+    "id": "pclavulsion",
+    "part": "pcl",
+    "title": [
+      "后交叉韧带胫骨止点撕脱",
+      "PCL avulsion at the tibia"
+    ],
+    "plane": "sagittal",
+    "file": "soft-pcl.jpg",
+    "box": [
+      175,
+      79,
+      150,
+      150
+    ],
+    "marks": [
+      [
+        79.33,
+        65.33,
+        "胫骨止点撕脱区",
+        "Tibial avulsion"
+      ],
+      [
+        34,
+        27.33,
+        "股骨",
+        "Femur"
+      ],
+      [
+        42,
+        74,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "沿弧形韧带向右下追踪，白箭头指向它与胫骨后缘连接的地方。本例损伤在附着点，单张图无法准确量出移位。",
+      "Trace the curved ligament down and right. The white arrow points to an avulsion where it attaches to the back of the tibia. This image cannot reliably measure displacement."
+    ],
+    "source": {
+      "author": "A. P. Parkar (2016)",
+      "title": "Imaging the Anterior and Posterior Cruciate Ligaments",
+      "url": "https://doi.org/10.5334/jbr-btr.1197",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 18b"
+    }
+  },
+  {
+    "id": "mcltear",
+    "part": "mcl",
+    "title": [
+      "内侧副韧带近端完全撕裂",
+      "Complete proximal MCL tear"
+    ],
+    "plane": "coronal",
+    "file": "soft-mcltear.jpg",
+    "box": [
+      0,
+      20,
+      310,
+      310
+    ],
+    "marks": [
+      [
+        83.87,
+        40,
+        "股骨端撕裂区",
+        "Proximal MCL tear"
+      ],
+      [
+        62.9,
+        28.39,
+        "股骨",
+        "Femur"
+      ],
+      [
+        57.74,
+        73.23,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "看图右侧的红箭头，靠近股骨的深色带变得模糊，周围发亮。作者结合两个切面判断浅层和深层均完全撕裂，不能只凭亮度分级。",
+      "At the red arrow on the right, the dark band near the femur becomes indistinct amid bright signal. The authors show a complete tear of both layers in two planes. Brightness alone cannot grade a tear."
+    ],
+    "source": {
+      "author": "R. Cristiani et al. (2024)",
+      "title": "High prevalence of associated injuries in anterior cruciate ligament tears: A detailed magnetic resonance imaging analysis of 254 patients",
+      "url": "https://doi.org/10.1007/s00256-024-04665-9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 1a"
+    }
+  },
+  {
+    "id": "mcldeep",
+    "part": "mcl",
+    "title": [
+      "内侧副韧带深层撕裂",
+      "Deep MCL tear"
+    ],
+    "plane": "coronal",
+    "file": "soft-mcldeep.jpg",
+    "box": [
+      40,
+      140,
+      704,
+      704
+    ],
+    "marks": [
+      [
+        84.66,
+        45.6,
+        "深层撕裂区",
+        "Deep MCL tear"
+      ],
+      [
+        62.78,
+        30.82,
+        "股骨",
+        "Femur"
+      ],
+      [
+        61.65,
+        72.59,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "图右侧有一条长黑带。红箭头指向黑带与股骨之间较亮的细缝。图注定位在内侧副韧带深层与半月板相连的部分，不能据此推断整条韧带断裂。",
+      "On the right, the red arrow points between the long dark band and the femur. The authors localize the tear to the deep fibers connecting to the meniscus. This does not establish disruption of the entire ligament."
+    ],
+    "source": {
+      "author": "R. Cristiani et al. (2024)",
+      "title": "High prevalence of associated injuries in anterior cruciate ligament tears: A detailed magnetic resonance imaging analysis of 254 patients",
+      "url": "https://doi.org/10.1007/s00256-024-04665-9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 2"
+    }
+  },
+  {
+    "id": "lcltear",
+    "part": "lcl",
+    "title": [
+      "外侧副韧带中段部分撕裂",
+      "Partial midsubstance LCL tear"
+    ],
+    "plane": "coronal",
+    "file": "soft-lcltear.jpg",
+    "box": [
+      30,
+      12,
+      716,
+      716
+    ],
+    "marks": [
+      [
+        82.4,
+        54.75,
+        "韧带中段撕裂区",
+        "Mid-LCL tear"
+      ],
+      [
+        61.03,
+        38.83,
+        "股骨",
+        "Femur"
+      ],
+      [
+        83.52,
+        78.49,
+        "腓骨头",
+        "Fibular head"
+      ]
+    ],
+    "text": [
+      "从右下方腓骨头向上找，红箭头处韧带中段的深色轮廓不清。图注描述为部分撕裂，周围亮区的宽度不能当成撕裂的大小。",
+      "Follow the ligament up from the fibular head at lower right. The dark outline blurs at the red arrow. The caption describes a partial tear. The surrounding bright area does not measure tear size."
+    ],
+    "source": {
+      "author": "R. Cristiani et al. (2024)",
+      "title": "High prevalence of associated injuries in anterior cruciate ligament tears: A detailed magnetic resonance imaging analysis of 254 patients",
+      "url": "https://doi.org/10.1007/s00256-024-04665-9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 4"
+    }
+  },
+  {
+    "id": "mmhorizontal",
+    "part": "mm",
+    "title": [
+      "内侧半月板后角水平撕裂",
+      "Horizontal tear of the medial posterior horn"
+    ],
+    "plane": "sagittal",
+    "file": "soft-mmhorizontal.jpg",
+    "box": [
+      422,
+      55,
+      320,
+      320
+    ],
+    "marks": [
+      [
+        57.81,
+        53.75,
+        "后角水平裂隙",
+        "Horizontal cleft"
+      ],
+      [
+        41.88,
+        34.69,
+        "股骨",
+        "Femur"
+      ],
+      [
+        45,
+        67.19,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "看图右边白箭头下方的深色三角形，一条近乎横向的亮线把它分成上下两层。原图用多个切面展示该裂隙，单张片难以判断它延伸多远。",
+      "Look just below the white arrow on the right. A nearly horizontal bright line divides the dark triangle into upper and lower layers. Other slices are needed to trace its length."
+    ],
+    "source": {
+      "author": "I. Lopez Schmidt et al. (2023)",
+      "title": "Diagnostic Image Quality of a Low-Field (0.55T) Knee MRI Protocol Using Deep Learning Image Reconstruction Compared with a Standard (1.5T) Knee MRI Protocol",
+      "url": "https://doi.org/10.3390/jcm12051916",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 3B"
+    }
+  },
+  {
+    "id": "mmroot",
+    "part": "mm",
+    "title": [
+      "内侧半月板后根撕裂",
+      "Medial meniscus posterior root tear"
+    ],
+    "plane": "coronal",
+    "file": "soft-mmroot.jpg",
+    "box": [
+      6,
+      10,
+      340,
+      340
+    ],
+    "marks": [
+      [
+        38.53,
+        53.82,
+        "后根中断区",
+        "Posterior root gap"
+      ],
+      [
+        24.12,
+        36.18,
+        "股骨",
+        "Femur"
+      ],
+      [
+        26.47,
+        67.94,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "沿左侧关节缝向中央看，黑箭头上方的深色半月板在靠近胫骨固定点处中断。后根是这个固定点附近的一段，单张图无法判断所有伴随损伤。",
+      "Trace the joint line from the left toward the center. Above the black arrow the dark meniscus breaks off near its tibial anchor, the posterior root. This slice cannot show all associated injuries."
+    ],
+    "source": {
+      "author": "F. Vanhoenacker, N. De Vos & P. Van Dyck (2016)",
+      "title": "Common Mistakes and Pitfalls in Magnetic Resonance Imaging of the Knee",
+      "url": "https://doi.org/10.5334/jbr-btr.1206",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 12A"
+    }
+  },
+  {
+    "id": "mmradial",
+    "part": "mm",
+    "title": [
+      "内侧半月板后角放射状撕裂",
+      "Radial tear of the medial posterior horn"
+    ],
+    "plane": "coronal",
+    "file": "soft-mmradial.jpg",
+    "box": [
+      12,
+      2,
+      300,
+      300
+    ],
+    "marks": [
+      [
+        58.67,
+        54.33,
+        "后角内缘缺口",
+        "Inner-edge defect"
+      ],
+      [
+        69.33,
+        36.67,
+        "股骨",
+        "Femur"
+      ],
+      [
+        63.33,
+        71.67,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "白箭头上方，深色半月板朝关节中央的一端有个亮缺口。原文把裂口定位在后角内侧三分之一，需结合相邻切面判断范围。",
+      "Above the white arrow, a bright notch interrupts the inner edge of the dark meniscus. The authors locate this radial tear in the inner third of the posterior horn. Adjacent slices help define its extent."
+    ],
+    "source": {
+      "author": "F. Vanhoenacker, N. De Vos & P. Van Dyck (2016)",
+      "title": "Common Mistakes and Pitfalls in Magnetic Resonance Imaging of the Knee",
+      "url": "https://doi.org/10.5334/jbr-btr.1206",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 13A"
+    }
+  },
+  {
+    "id": "mmbucket",
+    "part": "mm",
+    "title": [
+      "内侧半月板桶柄样撕裂",
+      "Medial bucket-handle tear"
+    ],
+    "plane": "coronal",
+    "file": "soft-mmbucket.jpg",
+    "box": [
+      0,
+      5,
+      200,
+      200
+    ],
+    "marks": [
+      [
+        43,
+        55.5,
+        "移位的半月板碎片",
+        "Displaced fragment"
+      ],
+      [
+        25.5,
+        39.5,
+        "股骨",
+        "Femur"
+      ],
+      [
+        33.5,
+        73,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "看两块圆形股骨髁之间，白箭头指向移入中央凹槽的深色半月板片。图注称为桶柄样撕裂，是否出现膝盖卡住还要看实际症状。",
+      "Between the rounded femoral condyles, the white arrow points to a dark meniscal fragment displaced into the central notch. The image alone cannot tell whether the knee locks."
+    ],
+    "source": {
+      "author": "F. Vanhoenacker, N. De Vos & P. Van Dyck (2016)",
+      "title": "Common Mistakes and Pitfalls in Magnetic Resonance Imaging of the Knee",
+      "url": "https://doi.org/10.5334/jbr-btr.1206",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 15A"
+    }
+  },
+  {
+    "id": "mmramp",
+    "part": "mm",
+    "title": [
+      "内侧半月板后角与关节囊连接撕裂",
+      "Medial meniscus ramp lesion"
+    ],
+    "plane": "sagittal",
+    "file": "soft-mmramp.jpg",
+    "box": [
+      14,
+      92,
+      736,
+      736
+    ],
+    "marks": [
+      [
+        67.66,
+        50,
+        "后角与关节囊交界",
+        "Meniscocapsular tear"
+      ],
+      [
+        44.02,
+        32.2,
+        "股骨",
+        "Femur"
+      ],
+      [
+        46.06,
+        69.84,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "红箭头指向黑色三角形后方的亮缝。作者描述半月板后角与关节囊连接处撕裂。单凭一条亮线无法判断其他膝盖是否有同样损伤。",
+      "The red arrow points to a bright cleft behind the dark triangle. The authors describe a tear where the posterior horn meets the joint capsule. A bright line alone is insufficient to diagnose this injury in another knee."
+    ],
+    "source": {
+      "author": "R. Cristiani et al. (2024)",
+      "title": "High prevalence of associated injuries in anterior cruciate ligament tears: A detailed magnetic resonance imaging analysis of 254 patients",
+      "url": "https://doi.org/10.1007/s00256-024-04665-9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 5"
+    }
+  },
+  {
+    "id": "mlposterior",
+    "part": "ml",
+    "title": [
+      "外侧半月板后角放射状垂直撕裂",
+      "Radial-vertical tear of the lateral posterior horn"
+    ],
+    "plane": "sagittal",
+    "file": "soft-mlposterior.jpg",
+    "box": [
+      24,
+      137,
+      714,
+      714
+    ],
+    "marks": [
+      [
+        74.93,
+        57.28,
+        "后角近垂直裂隙",
+        "Posterior horn cleft"
+      ],
+      [
+        54.34,
+        37.39,
+        "股骨",
+        "Femur"
+      ],
+      [
+        59.1,
+        71.99,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "图右侧红箭头下方，黑色后角中有一道近乎竖直的细缝。图注称为放射状垂直撕裂，不能从这一层判断整个裂口的深度。",
+      "Just below the red arrow on the right, a thin near-vertical cleft interrupts the dark posterior horn. The authors describe a radial-vertical tear. One slice cannot establish its full depth."
+    ],
+    "source": {
+      "author": "R. Cristiani et al. (2024)",
+      "title": "High prevalence of associated injuries in anterior cruciate ligament tears: A detailed magnetic resonance imaging analysis of 254 patients",
+      "url": "https://doi.org/10.1007/s00256-024-04665-9",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 6"
+    }
+  },
+  {
+    "id": "mlhorizontal",
+    "part": "ml",
+    "title": [
+      "外侧半月板水平撕裂伴囊肿",
+      "Horizontal lateral meniscus tear with cyst"
+    ],
+    "plane": "coronal",
+    "file": "soft-mlhorizontal.jpg",
+    "box": [
+      9,
+      4,
+      380,
+      380
+    ],
+    "marks": [
+      [
+        81.32,
+        68.68,
+        "水平裂隙",
+        "Horizontal cleft"
+      ],
+      [
+        67.63,
+        50.53,
+        "股骨",
+        "Femur"
+      ],
+      [
+        62.11,
+        80.53,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "图右侧的白色小三角指向半月板内的横向细缝。更靠外的黑箭头指向相连的圆亮小囊肿，这个亮点的大小不能用来估算裂口长度。",
+      "On the right, the white arrowhead points to a horizontal cleft in the meniscus. Farther out, the black arrow marks a small connected cyst. Its size does not indicate tear length."
+    ],
+    "source": {
+      "author": "F. Vanhoenacker, N. De Vos & P. Van Dyck (2016)",
+      "title": "Common Mistakes and Pitfalls in Magnetic Resonance Imaging of the Knee",
+      "url": "https://doi.org/10.5334/jbr-btr.1206",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 29"
+    }
+  },
+  {
+    "id": "mlroot",
+    "part": "ml",
+    "title": [
+      "外侧半月板后根撕裂的裂隙征",
+      "Cleft sign of a lateral meniscus posterior root tear"
+    ],
+    "plane": "coronal",
+    "file": "soft-mlroot.jpg",
+    "box": [
+      195,
+      24,
+      160,
+      160
+    ],
+    "marks": [
+      [
+        67.5,
+        51.88,
+        "后根裂隙征",
+        "Root cleft sign"
+      ],
+      [
+        78.75,
+        31.88,
+        "股骨",
+        "Femur"
+      ],
+      [
+        70.63,
+        75,
+        "胫骨",
+        "Tibia"
+      ]
+    ],
+    "text": [
+      "看橙色箭头尖端上方，靠近后根的深色半月板出现一条竖直亮缝。作者把它称为裂隙征，判断后根撕裂还要结合其他切面。",
+      "Above the orange arrowhead, a vertical bright gap crosses the dark tissue near the posterior root. The authors call this the cleft sign. Assessment of a root tear also requires other views."
+    ],
+    "source": {
+      "author": "A. Yoshihara et al. (2025)",
+      "title": "Combined use of cleft and truncated triangle signs helps improve the preoperative MRI diagnosis of lateral meniscus posterior root tears in patients with ACL injuries",
+      "url": "https://doi.org/10.1002/ksa.12597",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "figure": "Fig. 1b"
+    }
+  }
+]
