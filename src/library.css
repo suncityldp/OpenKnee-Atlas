@@ -853,3 +853,11 @@ body:has(#reading.focusedPair) {overflow:hidden}
 #pairError {font-size:12px;font-variant-numeric:tabular-nums;color:#c3d9da}
 #pairError.coarse {color:#ffd7a1}
 @media(max-width:640px) {#pairFit {gap:4px} #pairFit button {padding:4px 6px} #pairFit #pairOther {margin-left:0}}
+#pairMap {margin:8px 0;color:#bde6e3;font-size:13px}
+#pairMap summary {cursor:pointer;padding:6px 0;width:fit-content}
+#pairRows {display:grid;gap:4px}
+#pairRows button {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:9px;text-align:left;font:inherit;line-height:1.55;background:#142e38;color:#e7eff0;border:1px solid #314952}
+#pairRows button:is(:hover,:focus-visible,[aria-current]) {border-color:#8adacb;background:#21454b}
+#pairRows span {overflow-wrap:anywhere}
+#pairRows b {display:block;color:#ffc571;font-variant-numeric:tabular-nums}
+#pairRows span+span b {color:#7be8cd}

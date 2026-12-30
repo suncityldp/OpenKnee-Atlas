@@ -15,6 +15,14 @@ def check_pairs(page):
                 document.querySelector('#note'+s).textContent,el.dataset.layer];
     })"""
     base = page.evaluate(sample)
+    click('#pairMap summary')
+    click('#pairPlay')
+    loc('#pairRows button').last.click()
+    assert loc('#pairPlay').get_attribute('data-playing') == '0'
+    assert loc('#pairNext').is_disabled() and not loc('#pairRows').is_visible()
+    assert all(a[0] != b[0] and a[2:] != b[2:] for a,b in zip(base,page.evaluate(sample)))
+    click('#pairHome')
+    assert page.evaluate(sample) == base
     click('#pairZoom')
     closeup = page.evaluate(sample)
     assert all(a[0] != b[0] and a[1] != b[1] and a[2:] == b[2:] for a,b in zip(base,closeup))
@@ -74,9 +82,15 @@ def check_pairs(page):
         assert not loc('#example').is_visible()
         assert loc('#pairPrev').is_disabled()
         seen = [set(),set()]
+        assert loc('#pairRows button').count() == len(s['frames'])
         for j, f in enumerate(s['frames']):
             if j:
                 click('#pairNext')
+            assert loc('#pairRows [aria-current="step"]').count() == 1
+            row = loc('#pairRows button').nth(j)
+            assert row.get_attribute('aria-current') == 'step'
+            assert row.locator('span').all_text_contents() == [
+                '原图 '+str(f['label'])+f['caseNote'][0], '参考层 '+str(f['ref']+1)+f['normalNote'][0]]
             for i, (img, pin, note, layer) in enumerate(page.evaluate(sample)):
                 assert img not in seen[i] and 'data-pin' in pin
                 seen[i].add(img)
@@ -96,9 +110,15 @@ def check_pairs(page):
         click('#pairHome')
         assert ('相关病例' in loc('#pairTitle').inner_text()) == bool(s.get('different'))
         tested.add(s['id'])
+        assert loc('#pairRows button').count() == len(s['frames'])
         for j, f in enumerate(s['frames']):
             if j:
                 click('#pairNext')
+            assert loc('#pairRows [aria-current="step"]').count() == 1
+            row = loc('#pairRows button').nth(j)
+            assert row.get_attribute('aria-current') == 'step'
+            assert row.locator('span').all_text_contents() == [
+                '原图 '+str(f['label'])+f['caseNote'][0], '参考层 '+str(f['ref']+1)+f['normalNote'][0]]
             for i, (img, pin, note, layer) in enumerate(page.evaluate(sample)):
                 assert 'data-pin' in pin and note == f[['caseNote','normalNote'][i]][0]
                 assert layer == str([f['label'], f['ref']+1][i])

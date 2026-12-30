@@ -54,6 +54,10 @@ function pairTools(e) {
         <small id="pairError"></small>
         <button id="pairOther" hidden></button>
       </div>
+      <details id="pairMap" hidden>
+        <summary>${tr('逐层差异与图号','Compare individual layers')}</summary>
+        <div id="pairRows"></div>
+      </details>
       <div id="pairCards" class="libImages">${card('Case')}${card('Normal')}</div>
       <small id="pairFoot"></small>
     </section>`;
@@ -152,6 +156,10 @@ function bindPairs(e, enter) {
     $('pairIndex').value = (i+1) + ' / ' + track.frames.length;
     $('pairPrev').disabled = !i;
     $('pairNext').disabled = i === track.frames.length-1;
+    if (!local) {
+      $('pairRows').querySelector('[aria-current]')?.removeAttribute('aria-current');
+      $('pairRows').children[i].setAttribute('aria-current','step');
+    }
     const matrix = !local && aligned ? f.fit.matrix : null;
     const windowFit = matrix && zoom ? crop : null;
     if (!local) {
@@ -173,7 +181,7 @@ function bindPairs(e, enter) {
       const pos = j ? f.ref : i;
       const layer = j ? f.ref+1 : f.label;
       host.dataset.layer = layer;
-      $('layer'+key).textContent = (j ? tr('参考层 ','Ref ') : local ? tr('本机层 ','Slice ') : tr('原图 ','Panel ')) + layer;
+      $('layer'+key).textContent = j ? tr('参考层 ','Ref ') + layer : local ? tr('本机层 ','Slice ') + layer : frameLabel(f);
       if (!j && local) {
         const buf = sheets[0][pos], side = Math.max(buf.width,buf.height);
         canvas.width = canvas.height = side;
@@ -210,10 +218,36 @@ function bindPairs(e, enter) {
     run(false);
     draw(Math.min(Math.max(0,i),track.frames.length-1));
   }
+  function frameLabel(frame) {
+    return tr('原图 ','Panel ') + frame.label;
+  }
+  function populateMap(frames) {
+    $('pairRows').replaceChildren(...frames.map((f,i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      for (const [heading, note] of [[frameLabel(f),f.caseNote],[tr('参考层 ','Ref ')+(f.ref+1),f.normalNote]]) {
+        const side = document.createElement('span'), title = document.createElement('b');
+        title.textContent = heading;
+        side.append(title,t(note));
+        button.append(side);
+      }
+      button.onclick = () => {
+        seek(i);
+        $('pairMap').open = false;
+        $('pairMap').querySelector('summary').focus({preventScroll:true});
+        $('pairMap').scrollIntoView({block:'nearest'});
+      };
+      return button;
+    }));
+    $('pairMap').hidden = false;
+  }
   async function start(s, slot) {
     enter();
     const ticket = ++version;
     panel.dataset.ready = '0';
+    $('pairMap').hidden = true;
+    $('pairMap').open = false;
+    $('pairRows').replaceChildren();
     $('pairFit').hidden = true;
     $('pairOther').hidden = !!slot || choices.length < 2;
     if (!slot && choices.length > 1) {
@@ -257,6 +291,7 @@ function bindPairs(e, enter) {
           result[1].width!==ref.columns*ref.size || result[1].height!==Math.ceil(ref.frames/ref.columns)*ref.size)
         throw Error('Incorrect paired MRI dimensions');
       sheets = result;
+      if (!local) populateMap(s.frames);
       $('pairFit').hidden = !!local;
       $('pairCards').hidden = $('pairDeck').hidden = false;
       $('pairFoot').textContent = (s.mirrored ? tr('病例已水平镜像以统一方向。','Case mirrored horizontally. ') : '') +
