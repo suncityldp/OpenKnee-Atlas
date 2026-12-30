@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Licenses](NOTICE.md) · [Local import](docs/IMPORT.md) · [Contribute](CONTRIBUTING.md)
 
-**0.7.2** · An offline, bilingual viewer for knee anatomy. Find a structure in the whole left knee, locate it on MRI, then follow it through walking, running, squatting or skiing. You can explore all the examples without personal scans.
+**0.8.0** · An offline, bilingual viewer for knee anatomy. Find a structure in the whole left knee, locate it on MRI, then follow it through walking, running, squatting or skiing. You can explore all the examples without personal scans.
 
 ![Lateral meniscus in the whole knee, with its MRI reference](docs/preview.png)
 
@@ -23,7 +23,7 @@ Open `dist/index.html`. WebGL enables the 3D view. The MRI tabs remain usable wi
 
 Select one of 17 surfaces. The [SPL infrapatellar fat pad](docs/REGISTRATION.md) was registered using four bones and trimmed for clearance (approximately 18.7% volume reduction). [Posterior capsule and lining](docs/LAYERS.md) are limited patches. The former is an MRI-guided estimate and the latter is schematic. Use **Cutaway** to view the lining. Direct links use `#fat-motion`, `#capsule-motion` and `#synovium`.
 
-[Paired MRI](docs/PAIRS.md) contains 34 curated sets with 107 paired views. 11 of the 37 articles have serial panels, 12 have same-exam selections with uncertain adjacency and 14 offer an explicitly labeled related case. These last 14 retain the original still by default. Both images, pointers and captions advance together. Toggle three-point 2D similarity alignment, landmarks or the original view. Fit residuals describe the selected landmarks only. Other anatomy may still differ. Imported volumes do not receive this alignment. Try `#paired/acl`, `#paired/bruise` or `#paired/mmramp`.
+[Paired MRI](docs/PAIRS.md) contains 34 curated sets with 107 paired views. 11 of the 37 articles have serial panels, 12 have same-exam selections with uncertain adjacency and 14 offer an explicitly labeled related case. These last 14 retain the original still by default. Both images, pointers and captions advance together. Zoom both sides in a fixed window throughout playback. The [reading list](docs/PAIRS.md#延伸阅读--further-reading) adds 22 external references without bundling restricted media. Toggle three-point 2D similarity alignment, landmarks or the original view. Fit residuals describe the selected landmarks only. Other anatomy may still differ. Imported volumes do not receive this alignment. Try `#paired/acl`, `#paired/bruise` or `#paired/mmramp`.
 
 ![Paired comparison of an effusion and a separate healthy knee](docs/paired.png)
 

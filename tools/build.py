@@ -111,6 +111,14 @@ def review_pairs(tracks, ids, references):
                     and all(len(set(column)) == len(lines) for column in zip(*lines)), 'Missing individual layer notes')
     require(extras <= {i for row in tracks for i in row['direct']}, 'No primary series')
     require(linked == set(ids) and len(unique) == len(tracks), 'Missing paired series')
+    # The reviewed source table is independent of the UI data. Check every series,
+    # including related cases and alternatives that do not affect the headline totals.
+    credits = [line.strip('|').split(' | ') for line in read('docs/PAIRS.md').splitlines()
+               if line.startswith('| `pair-')]
+    expected = {(f"`pair-{r['id']}.webp`", r['sampling'], 'yes' if r['mirrored'] else 'no',
+                 ' → '.join(f['label'] for f in r['frames'])) for r in tracks}
+    actual = {(v[0].strip(), v[2], v[3], v[5].strip()) for v in credits if len(v) == 6}
+    require(len(credits) == len(tracks) and actual == expected, 'Unreviewed panel order or sampling')
 
 
 def dataset():

@@ -50,6 +50,7 @@ function pairTools(e) {
           <button id="pairRaw" aria-pressed="false">${tr('看原图','Original')}</button>
         </div>
         <button id="pairPoints" aria-pressed="false">${tr('显示配准点','Landmarks')}</button>
+        <button id="pairZoom" aria-pressed="false">${tr('双侧局部放大','Zoom both')}</button>
         <small id="pairError"></small>
         <button id="pairOther" hidden></button>
       </div>
@@ -70,6 +71,15 @@ function pairPointer([x,y],color) {
 function mapNormal([x,y], [a,b,tx,ty]) {
   return [a*x-b*y+tx,b*x+a*y+ty];
 }
+// Use one fixed window for the whole run. Following the pin independently
+// on each side would conceal residual offsets and make anatomy jump during playback.
+function pairWindow(frames) {
+  const pins = frames.flatMap(f=>[f.caseAt, mapNormal(f.normalAt, f.fit.matrix)]);
+  const bounds = [0,1].map(i=>[Math.min(...pins.map(p=>p[i])),Math.max(...pins.map(p=>p[i]))]);
+  const side = Math.min(100, Math.max(46,...bounds.map(([lo,hi])=>hi-lo+16)));
+  const scale = 100/side;
+  return [scale,0,...bounds.map(([lo,hi])=>-scale*Math.max(0,Math.min(100-side,(lo+hi-side)/2)))];
+}
 function fitMarker(point,i) {
   const [x,y]=point;
   return `<g data-fit="${i+1}" transform="translate(${x},${y})" stroke="#e4f7ff" stroke-width=".42">
@@ -78,9 +88,9 @@ function fitMarker(point,i) {
 }
 function bindPairs(e, enter) {
   const main = pairedTrack(e.id);
-  const extra = DATA.paired.find(s=>s.extra?.includes(e.id));
+  const choices = [main, ...DATA.paired.filter(s=>s.extra?.includes(e.id))];
   const buffer = document.createElement('canvas');
-  let aligned=true, points=false;
+  let aligned=true, points=false, zoom=false, crop;
   const panel = $('paired'), range = $('pairSeek'), play = $('pairPlay');
   const sides = ['Case','Normal'];
   const reader = $('reading');
@@ -143,7 +153,11 @@ function bindPairs(e, enter) {
     $('pairPrev').disabled = !i;
     $('pairNext').disabled = i === track.frames.length-1;
     const matrix = !local && aligned ? f.fit.matrix : null;
+    const windowFit = matrix && zoom ? crop : null;
     if (!local) {
+      $('pairZoom').setAttribute('aria-pressed',!!windowFit);
+      $('pairZoom').textContent = windowFit
+        ? tr('还原全图','Full field')+' · '+windowFit[0].toFixed(1)+'×' : tr('双侧局部放大','Zoom both');
       const [raw,fit]=f.fit.error;
       $('pairError').textContent = aligned
         ? tr('三点拟合误差 ', 'Landmark RMS ') + raw.toFixed(1)+'% → '+fit.toFixed(1)+'%' + tr(' 画宽',' of width')
@@ -164,19 +178,25 @@ function bindPairs(e, enter) {
         const buf = sheets[0][pos], side = Math.max(buf.width,buf.height);
         canvas.width = canvas.height = side;
         canvas.getContext('2d').drawImage(buf,(side-buf.width)/2,(side-buf.height)/2);
-      } else if (j && matrix) {
-        drawSlice(buffer,sheets[j],ref,pos);
-        const [a,b,tx,ty]=matrix;
+      } else if ((j && matrix) || windowFit) {
+        drawSlice(buffer,sheets[j],j ? ref : {size:320,columns:track.frames.length},pos);
         canvas.width = canvas.height = ref.size;
         const ctx=canvas.getContext('2d');
         ctx.fillStyle='#000';
         ctx.fillRect(0,0,ref.size,ref.size);
         ctx.save();
-        ctx.setTransform(a,b,-b,a,tx*ref.size/100,ty*ref.size/100);
+        for (const transform of [windowFit,j && matrix]) {
+          if (!transform) continue;
+          const [a,b,tx,ty]=transform;
+          ctx.transform(a,b,-b,a,tx*ref.size/100,ty*ref.size/100);
+        }
         ctx.drawImage(buffer,0,0);
         ctx.restore();
       } else drawSlice(canvas,sheets[j],j ? ref : {size:320,columns:track.frames.length},pos);
-      const position = p => j && matrix ? mapNormal(p,matrix) : p;
+      const position = p => {
+        const q = j && matrix ? mapNormal(p,matrix) : p;
+        return windowFit ? mapNormal(q,windowFit) : q;
+      };
       const point = j ? f.normalAt : f.caseAt;
       const label = !showPins ? '' : point ? pairPointer(position(point),colors[j])
           : (!j && local ? markerSvg(f.pins) : '');
@@ -195,14 +215,16 @@ function bindPairs(e, enter) {
     const ticket = ++version;
     panel.dataset.ready = '0';
     $('pairFit').hidden = true;
-    $('pairOther').hidden = !extra;
-    if (extra) {
-      const alt = s===main ? extra : main;
+    $('pairOther').hidden = !!slot || choices.length < 2;
+    if (!slot && choices.length > 1) {
+      const alt = choices[(choices.indexOf(s)+1)%choices.length];
       $('pairOther').textContent = (alt.different ? tr('相关病例 · ','Related · ') : tr('换看 ','Switch to ')) + planeName(alt.plane) + ' · ' + sampleName(alt);
       $('pairOther').onclick = () => start(alt);
     }
     local = slot;
     track = s;
+    zoom = false;
+    crop = local ? null : pairWindow(s.frames);
     ref = DATA.contrast.find(v=>v.id===track.reference);
     panel.dataset.track = track.id;
     panel.hidden = false;
@@ -251,8 +273,9 @@ function bindPairs(e, enter) {
   }
   if ($('pairView')) $('pairView').onclick = () => start(pairedTrack(e.id));
   $('pairAlign').onclick = () => { aligned=true; draw(index); };
-  $('pairRaw').onclick = () => { aligned=false; draw(index); };
-  $('pairPoints').onclick = () => { points=!points; draw(index); };
+  $('pairRaw').onclick = () => { aligned=false; zoom=false; draw(index); };
+  $('pairZoom').onclick = () => { zoom=!zoom; aligned=true; points=false; draw(index); };
+  $('pairPoints').onclick = () => { points=!points; zoom=false; draw(index); };
   play.onclick = () => run(!timer);
   $('pairHome').onclick = () => seek(0);
   $('pairNext').onclick = () => seek(index+1);

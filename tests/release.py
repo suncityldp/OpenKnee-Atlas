@@ -42,7 +42,8 @@ def verify(folder):
     original = index.read_bytes()
     for fault in ('Plane mismatch', 'Missing or repeated layer', 'Missing individual layer notes',
                   'Missing paired series', 'Bad layer marker', 'Bad registration landmarks',
-                  'Degenerate registration', 'Check registration geometry', 'Unexpected alternate series'):
+                  'Degenerate registration', 'Check registration geometry', 'Unexpected alternate series',
+                  'Unreviewed panel order or sampling'):
         tracks = json.loads(original)
         track = next(v for v in tracks if 'acl' in v['direct'])
         first, second = track['frames'][:2]
@@ -60,6 +61,8 @@ def verify(folder):
             first['fit']['points'][1] = first['fit']['points'][0]
         elif fault == 'Check registration geometry':
             first['fit']['points'][2][:2] = [99, 2]
+        elif fault == 'Unreviewed panel order or sampling':
+            first['label'], second['label'] = second['label'], first['label']
         elif fault == 'Unexpected alternate series':
             track['extra'] = ['acl']
         else:

@@ -847,7 +847,7 @@ body:has(#reading.focusedPair) {overflow:hidden}
 #pairFit {display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:7px 0 11px}
 #pairFit [role=group] {display:flex;border-radius:8px;background:#081b22;padding:2px}
 #pairFit button {font-size:12px;line-height:1.5;border-radius:6px;color:#c8e1e2;background:none;border:1px solid transparent;padding:4px 9px}
-#pairFit #pairPoints,#pairFit #pairOther {border-color:#42636a}
+#pairFit #pairZoom,#pairFit #pairPoints,#pairFit #pairOther {border-color:#42636a}
 #pairFit #pairOther {margin-left:auto;color:#8de2d6}
 #pairFit button[aria-pressed=true] {background:#295054;color:#adffed}
 #pairError {font-size:12px;font-variant-numeric:tabular-nums;color:#c3d9da}

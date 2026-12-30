@@ -15,8 +15,17 @@ def check_pairs(page):
                 document.querySelector('#note'+s).textContent,el.dataset.layer];
     })"""
     base = page.evaluate(sample)
+    click('#pairZoom')
+    closeup = page.evaluate(sample)
+    assert all(a[0] != b[0] and a[1] != b[1] and a[2:] == b[2:] for a,b in zip(base,closeup))
+    click('#pairNext')
+    assert all(a[0] != b[0] and a[2] != b[2] for a,b in zip(closeup,page.evaluate(sample)))
+    click('#pairHome')
+    assert page.evaluate(sample) == closeup
+    assert loc('#pairZoom').get_attribute('aria-pressed') == 'true'
     click('#pairRaw')
     raw = page.evaluate(sample)
+    assert loc('#pairZoom').get_attribute('aria-pressed') == 'false'
     assert raw[0] == base[0] and raw[1][0] != base[1][0] and raw[1][1] != base[1][1]
     assert raw[1][2:] == base[1][2:]
     click('#pairPoints')
